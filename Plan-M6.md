@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `7a05897`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ba5a616`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -450,6 +450,11 @@ Fixed so far:
   show` do too; viewing and streaming stay free, as the guides now say.
   The library list says how many of the caller's own uploads wait for
   approval there.
+- **C2, C16**: a purchase says what was bought and what is left; one
+  that gives only what the caller has already is not sold again; a
+  balance on screen follows credits given or taken while it shows. The
+  ledger says "taken" (thea-admin) and thea-conf's **Take** says how much
+  was really taken.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
