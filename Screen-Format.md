@@ -1,4 +1,4 @@
-*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `ba5a616`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `e85a967`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS screen format, version 1 (draft)
 
@@ -294,7 +294,7 @@ A timer runs its actions after `after` seconds; 0 means at once. A screen may ha
 
 The names are the value names of [`expressions.md`](Expressions) §3. Formatting: `{user.balance:thousands}`, `{user.last_call_at:date}`, `{user.last_call_at:relative}`, `{bbs.users:thousands}`, `{bbs.files:count(file)}` (the full list is in [`expressions.md`](Expressions) §4). An unknown placeholder shows as itself and is logged.
 
-**Text that keeps time.** A `Text` item using a placeholder that changes on its own, any `time.*` or `date.*` name, or `{session.minutes_on}`, is filled in again just after each whole minute while the screen is shown, and the board sends the new text (`Patch::SetText`). The rest of the screen stays as it was drawn: conditions (`If(when: "time.hour < 12", …)`), captions and tips are worked out once, when the screen is shown.
+**Text that keeps time.** A `Text` item using a placeholder that changes on its own, any `time.*` or `date.*` name, `{session.minutes_on}` or `{session.time_left}`, is filled in again just after each whole minute while the screen is shown, and the board sends the new text (`Patch::SetText`). The rest of the screen stays as it was drawn: conditions (`If(when: "time.hour < 12", …)`), captions and tips are worked out once, when the screen is shown.
 
 ## 11. Actions
 

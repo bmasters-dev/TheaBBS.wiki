@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `ba5a616`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `e85a967`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -85,7 +85,8 @@ Under the list:
 - **Profile fields…** opens the fields members fill in about themselves
   (the sysop guide, section 5): the fields in order, with **↑** **↓**,
   **Change** and **Remove…**, and a form to add one: **Key** (how screens
-  name it; it can't change later), **Name**, **Kind** (a line of text, a
+  name it; it can't change later), **Name** (shown over the box and over
+  each answer in Search, so "Age" rather than "Your age"), **Kind** (a line of text, a
   paragraph, a number, a date, yes or no, a choice from a list),
   **Choices** for a list, **Help** (a line under the field), and **Who
   sees it** (every member, or only you). A change that some members'
