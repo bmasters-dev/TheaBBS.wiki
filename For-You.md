@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `ec13fa6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `4aec4e9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -8,6 +8,14 @@ Items are deleted as they're done (tell Claude, which keeps this file).
 
 ## To do
 
+- [ ] **Say "release it" for v0.6.0 (D-77).** Every finding of the
+  guide test is fixed, the version is 0.6.0, the changelog has its
+  section, and `scripts/release.sh build` made and tried
+  `theabbs-0.6.0-linux-x86_64.tar.gz`. Publishing tags `v0.6.0` and
+  makes a public GitHub release, so I am waiting for your word. You
+  may first like to restart your own board on the new build: it adds
+  migration 0027 by itself, and copy the new starter footer (see the
+  optional item below).
 - [ ] **Pin the welcome in Discussions (D-78).** I posted "Welcome to
   TheaBBS" in Announcements
   (https://github.com/bmasters-dev/TheaBBS/discussions/83), but GitHub
