@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ddf6203`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `a6fdbdc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -426,6 +426,15 @@ Fixed so far:
   (thea-admin's broadcasts are logged too). A second report after
   **Looks fine** stays possible on purpose: the sysop looked at the
   earlier ones.
+- **C12, C13, C18, C19, C23, C24, C27**: allowances have people's names
+  everywhere ("bytes downloaded per week", "free start (files)", and
+  thea-admin's `template show` formats amounts); a refusal in Transfers
+  wraps instead of being cut off; thea-conf keeps a new invitation's code
+  (with its number) until you leave the page; a member refused at login
+  as expired is told the sysop hears of it, and a sysop who is on does;
+  Profile fields' **Change** brings its form into view and moving a field
+  says so; an import keeps your place on Documents and screens; the
+  starter Sysop notes name thea-conf.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
