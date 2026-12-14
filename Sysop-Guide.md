@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `e85a967`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `c938df2`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 
@@ -822,10 +822,13 @@ power (section 7), so you can give a helper just one:
 - **Activity log** (`admin.monitor`): what happened on the board, newest
   first, chosen by kind, member and how many days; new entries appear
   within a second (section 17).
-- **Waiting for approval**: new members to **Approve** or **Turn away**
-  (`admin.users`; turning away removes the account), uploads in the
-  libraries you moderate to **Approve**, or **Turn down** with the reason
-  typed at the top (`admin.files`), and **Reported** profiles, each with
+- **Waiting for approval**: new members, with the real name they gave,
+  when they joined and where they called from, to **Approve** or **Turn
+  away** (`admin.users`; turning away removes the account); uploads in
+  the libraries you moderate, with their titles, to **Open** in a Files
+  window (to look at or download first), **Approve**, or **Turn down**
+  with the reason typed at the top (`admin.files`; the reason goes in
+  the activity log too); and **Reported** profiles, each with
   its picture, what the member wrote and every report, with **Looks
   fine**, **Hide it**, **Remove the picture** and **Clear what they
   wrote** (`admin.users`).

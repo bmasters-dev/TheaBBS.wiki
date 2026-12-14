@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `e85a967`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `c938df2`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -94,10 +94,10 @@ Under the list:
   a choice taken off the list) asks first, then clears those answers.
 - **Reports…** opens the reported profiles: **Reports that hide a
   profile** (3 at first; 0 means reports never hide anything by
-  themselves), then each reported or hidden profile with its picture and
-  every reason, and **Looks fine** (shown again, reports cleared),
-  **Hide**, **Remove picture** and **Clear words** (where they are, their
-  line and their fields).
+  themselves), then each reported or hidden profile with its picture,
+  every reason and what the member wrote, and **Looks fine** (shown
+  again, reports cleared), **Hide**, **Remove picture** and **Clear
+  words** (where they are, their line and their fields).
 
 ## 4. Templates and flags
 
