@@ -27,6 +27,8 @@
 
 - [Decisions](Decisions)
 - [Roadmap](Roadmap)
+- [Changelog](Changelog)
+- [Releasing](Releasing)
 - [Plan M0 M1](Plan-M0-M1)
 - [Plan M2](Plan-M2)
 - [Plan M3](Plan-M3)

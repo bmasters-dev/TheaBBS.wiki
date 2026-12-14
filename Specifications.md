@@ -1,4 +1,4 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `dad70a0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `ed5fd4d`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS specifications
 
@@ -23,6 +23,7 @@ The files in the repository are the master copy. The wiki is published from them
 | [`terminal.md`](Terminal-Design) | The design of the graphical terminal, `thea-term` |
 | [`sysop.md`](Sysop-Design) | The design of installing and running a board and building screens |
 | [`roadmap.md`](Roadmap) | Milestones M0 to M8 |
+| [`releasing.md`](Releasing) | Versions and how a release is made; what changed is in the top [`CHANGELOG.md`](Changelog) |
 | [`plan-m0-m1.md`](Plan-M0-M1) | Work plan for M0 and M1: foundations, screens on screen (done) |
 | [`plan-m2.md`](Plan-M2) | Work plan for M2: the first call (done) |
 | [`plan-m3.md`](Plan-M3) | Work plan for M3: who you are (done) |

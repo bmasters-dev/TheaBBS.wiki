@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `dad70a0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `ed5fd4d`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -58,6 +58,13 @@ libgstreamer-plugins-base1.0-dev`), and playing needs the plugins (`gstreamer1.0
 
 `TheaBBS.sh` builds everything, sets up a board in `~/myboard` and calls it: the quickest way
 to try it.
+
+## Versions and releases
+
+Versions are `0.MILESTONE.FIX` while TheaBBS is alpha: 0.6.0 ends milestone M6, 0.6.1 fixes
+it. Every program answers `--version`. [Releases](https://github.com/bmasters-dev/TheaBBS/releases)
+come with a ready-to-run build for x86-64 Linux; what changed is in [CHANGELOG.md](Changelog),
+and how a release is made in [`docs/releasing.md`](Releasing).
 
 ## Commits
 
