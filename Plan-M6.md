@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f262875`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `168d693`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -131,6 +131,12 @@ can't show (KDE's dialogs, full screen, sound) is in [`FOR-YOU.md`](For-You).
 - **Done when**: a call test buys a template with a `Purchase` button,
   and a purchase without enough credits is refused before anything
   changes.
+- **Done** (2026-12-14): the ledger (0022, `thea_store::credits`),
+  `Purchase` with a confirmation, file prices with a confirmation and an
+  uploader's share (D-73), and `thea-admin credits`, `credits
+  give|take`, `library price`, `file price`, `file uploader` and
+  `template balance`. Screens read the balance as `user.balance`, the
+  name [`expressions.md`](Expressions) already had, not `user.credits`.
 
 ## 6.4 Moderation windows in the terminal (D-64)
 

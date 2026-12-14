@@ -1,4 +1,4 @@
-*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `f262875`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `168d693`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS accounts, security and limits (draft)
 
@@ -90,7 +90,7 @@ Allowances come in full, with **unlimited** defaults (**D-15**):
 
 ## 6. Credits
 
-A balance of whole points per user, changed only by ledger entries: starting balance from a template, sysop grants, add-ons (game prizes, with the `users.credits` capability), file prices, and `Purchase` actions on screens. No real money (**D-14**). A purchase spends points: a screen offers "VIP for a month, 50 credits" with `Purchase(item: "VIP month", price: 50, then: [ApplyTemplate(…)])`. The server asks the caller to confirm, writes the ledger entry, then runs the `then` actions.
+A balance of whole points per user (`user.balance` on screens), changed only by ledger entries: starting balance from a template, sysop grants, add-ons (game prizes, with the `users.credits` capability), file prices (per library or per file, paid once, with a share for the uploader if the board gives one, D-73), and `Purchase` actions on screens. No real money (**D-14**). A purchase spends points: a screen offers "VIP for a month, 50 credits" with `Purchase(item: "VIP month", price: 50, then: [ApplyTemplate(…)])`. The server asks the caller to confirm, writes the ledger entry, then runs the `then` actions.
 
 ## 7. Privacy and one account per person
 
