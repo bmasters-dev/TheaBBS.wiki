@@ -1,4 +1,4 @@
-*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `df0e7b7`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `132a8e3`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS data model (draft)
 
@@ -188,4 +188,4 @@ Entries made with `thea-admin` end "(by the sysop, with thea-admin)". Which kind
 ## 4. Migrations and backup
 
 - Schema changes are numbered migrations applied at server start; the server refuses to start on a database newer than itself.
-- `thea-admin backup` asks the running server for a snapshot made with SQLite's `VACUUM INTO`, which is safe while callers are online, then archives the directories. (sqlx has no binding for SQLite's backup API; `VACUUM INTO` needs none.)
+- `thea-admin backup` and `thea-conf` open the database alongside the running server and take a snapshot with SQLite's `VACUUM INTO` (`Store::snapshot`), which is safe while callers are online, then zip it with the board folder (`thea_server::backup`, sysop.md §2a). (sqlx has no binding for SQLite's backup API; `VACUUM INTO` needs none.)
