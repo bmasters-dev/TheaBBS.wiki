@@ -1,4 +1,4 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `9243ce1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `d7047e5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS specifications
 
