@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f6a9864`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `d75c647`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -349,6 +349,9 @@ Fixed so far:
   others, the sysop's Message to one caller, and flags and templates
   set by screens now all write an entry. `credits take` logs what was
   really taken, and says when that is less than asked (half of C16).
+- **A16** the sysop was not told of profile reports: whoever may look
+  after members, and is on, gets a notice for each report and for a
+  profile that reports hid.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
