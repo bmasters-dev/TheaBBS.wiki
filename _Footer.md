@@ -1,1 +1,1 @@
-TheaBBS · Apache License 2.0 · published from commit `d0d9365`
+TheaBBS · Apache License 2.0 · published from commit `25c2893`

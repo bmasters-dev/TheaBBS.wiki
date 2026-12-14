@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `d0d9365`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `25c2893`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -23,8 +23,10 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   (Scan reads the folder while the window stays usable), files, uploads
   waiting for approval, and chat rooms. One path I could only test in
   code: call as a member, upload into a library whose uploads wait for
-  approval, then approve or reject it on **Areas → Waiting files**. The
-  other pages say what is coming. Changes reach the running board
+  approval, then approve or reject it on **Areas → Waiting files**.
+  **Messages** (part 4) sends a broadcast to everyone on, or to one
+  member, and lists what callers left you when nobody answered a page.
+  The other pages say what is coming. Changes reach the running board
   within a second, except the settings file, which is read when the board
   starts (5 restarts it). Worth a look on KDE: the **Open board…**
   folder dialog, and whether it follows your colors.
