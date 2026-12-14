@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -95,7 +95,7 @@ can't show (KDE's dialogs, full screen, sound) is in [`FOR-YOU.md`](For-You).
 - **Done when**: a call test sees each kind written once, and a kind
   switched off is not written.
 
-## 6.2 Time, and the rest of allowances ([`ISSUES.md`](Issues-List) #63, #78)
+## 6.2 Time, and the rest of allowances (`ISSUES.md` #63, #78)
 
 - **Time**: minutes per call, day, week, month and ever counted while
   the caller is on ([`accounts.md`](Accounts) §5). Warnings at 5 minutes and 1
@@ -179,7 +179,7 @@ one window:
 - **Done when**: a test with a fast clock sees the nightly jobs run once
   each.
 
-## 6.7 Members' own settings ([`ISSUES.md`](Issues-List) #77, Q6)
+## 6.7 Members' own settings (`ISSUES.md` #77, Q6)
 
 - Change one's own password; see and forget remembered computers; log
   in as someone else from a remembered computer; "where I am" and an

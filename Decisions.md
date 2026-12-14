@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -394,7 +394,7 @@ These affect the first code. The rest can wait until their milestone.
 
 ### D-50 Mail attachments come in M5 (plan-m4.md Q3)
 - Mail in M4 (step 4.8) is sent without attachments. Attachments come in **M5**, with file transfers, since they are files and use the same transfer, resume and allowance code ([`e2e.md`](End-to-End-Encryption) §4: each encrypted with its own key, carried in the message).
-- The user's condition: **we must remember to go back and put them in.** So they are written into the M5 line of [`roadmap.md`](Roadmap) and kept open as [`ISSUES.md`](Issues-List) #33 until built, and M5's plan must list them as a step.
+- The user's condition: **we must remember to go back and put them in.** So they are written into the M5 line of [`roadmap.md`](Roadmap) and kept open as `ISSUES.md` #33 until built, and M5's plan must list them as a step.
 - **Decided 2026-12-13 by the user.**
 
 ### D-51 Mail details (found while building 4.8)

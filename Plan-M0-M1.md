@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m0-m1.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m0-m1.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m0-m1.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m0-m1.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Work plan: M0 (foundations) and M1 (screens on screen)
 
@@ -31,7 +31,7 @@ Status: draft, 2026-12-13. Built on the decisions in [`DECISIONS.md`](Decisions)
 
 ### 1.2 `thea-render`: drawing
 
-**Status: done 2026-12-13.** `Renderer::render` draws every item kind and fill kind (the named pattern bitmaps are placeholders, [`ISSUES.md`](Issues-List) #2), Raised/Flat/Hotspot/image buttons with hover, pressed and focus, fields (text, password, choice, check, multi-line) and cards. Returns the picture, control rectangles and warnings. Golden tests in `crates/thea-render/tests/golden/`; accept new pictures with `THEABBS_ACCEPT_GOLDEN=1 cargo test -p thea-render`. `ttf-parser` (via cosmic-text) is flagged unmaintained; ignored in `.cargo/audit.toml` with a review note.
+**Status: done 2026-12-13.** `Renderer::render` draws every item kind and fill kind (the named pattern bitmaps are placeholders, `ISSUES.md` #2), Raised/Flat/Hotspot/image buttons with hover, pressed and focus, fields (text, password, choice, check, multi-line) and cards. Returns the picture, control rectangles and warnings. Golden tests in `crates/thea-render/tests/golden/`; accept new pictures with `THEABBS_ACCEPT_GOLDEN=1 cargo test -p thea-render`. `ttf-parser` (via cosmic-text) is flagged unmaintained; ignored in `.cargo/audit.toml` with a review note.
 
 - Input: a `ResolvedScreen`, an asset source, a target size in pixels. Output: an RGBA image, plus the pixel rectangles of each control for hit testing.
 - Scale and center the canvas, fill the margins with the background ([`screen-format.md`](Screen-Format) §6.5).
@@ -54,7 +54,7 @@ Status: draft, 2026-12-13. Built on the decisions in [`DECISIONS.md`](Decisions)
 
 ### 1.4 Fonts and the starter screens
 
-**Status: done 2026-12-13.** Fonts: Cinzel, Great Vibes, Noto Sans Math, Noto Sans Symbols 2 and Noto Sans Symbols added (`assets/fonts/README.md`). Screens: all 15 plus `totp_setup` and a shared footer, in `starter/screens/` (`starter/README.md`). A test checks that every required screen exists, loads, checks clean and links only to screens that exist. Spec gaps found while drafting: [`ISSUES.md`](Issues-List) #15 to #17.
+**Status: done 2026-12-13.** Fonts: Cinzel, Great Vibes, Noto Sans Math, Noto Sans Symbols 2 and Noto Sans Symbols added (`assets/fonts/README.md`). Screens: all 15 plus `totp_setup` and a shared footer, in `starter/screens/` (`starter/README.md`). A test checks that every required screen exists, loads, checks clean and links only to screens that exist. Spec gaps found while drafting: `ISSUES.md` #15 to #17.
 
 - Collect the font files of D-26 with their licenses into `assets/fonts/`.
 - Draft the starter board's screens (`login`, `newuser`, `totp`, `change_password`, `welcome`, `main`, `files`, `forums`, `mail`, `chat`, `whoison`, `logoff`, `out_of_time`, `missing`, `error`) as `.screen` files, in a deliberately retro style at 1920 × 1080.

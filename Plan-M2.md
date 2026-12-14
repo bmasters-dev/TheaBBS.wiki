@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m2.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m2.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m2.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m2.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Work plan: M2 (first call)
 
@@ -39,7 +39,7 @@ these, the server answers with a dialog ("not on this board yet").
   password hash, created, last call, calls), `user_flags` (`sysop`),
   `auth_tokens` (remember-me tokens, stored as BLAKE3 hashes, single-use),
   `login_attempts`, `templates`, `settings`. Queries are checked at run time
-  by the tests, not at build time ([`ISSUES.md`](Issues-List) #19).
+  by the tests, not at build time (`ISSUES.md` #19).
 - Passwords: Argon2id (`argon2` crate) with parameters stored with the hash.
 - Login rate limit per address and per account ([`accounts.md`](Accounts) §2), in memory.
 - **Done when**: tests for handle rules (D-33), uniqueness ignoring case and
@@ -68,7 +68,7 @@ these, the server answers with a dialog ("not on this board yet").
   `time.*` and `date.*`. Conditions other than a known name are false until
   `thea-expr` (M3).
 - Form handler errors: the screen is sent again with `form.error` set and the
-  non-password fields kept ([`ISSUES.md`](Issues-List) #15).
+  non-password fields kept (`ISSUES.md` #15).
 - Assets by hash (`GetAsset`), from the screen packages.
 - Logging with `tracing`; passwords and tokens never logged.
 - **Done when**: an integration test starts a server in-process, connects a
@@ -78,7 +78,7 @@ these, the server answers with a dialog ("not on this board yet").
   `crates/thea-net` (async connection, TLS with aws-lc-rs and
   post-quantum key exchange, key pinning; `thea-term` uses it too) and
   `Folder` moved into `thea-screen`. Tests in
-  `crates/thea-server/tests/calls.rs`. Gaps: [`ISSUES.md`](Issues-List) #20 to #23.
+  `crates/thea-server/tests/calls.rs`. Gaps: `ISSUES.md` #20 to #23.
 
 ## 2.4 `thea-term`: the terminal — done
 
@@ -96,7 +96,7 @@ these, the server answers with a dialog ("not on this board yet").
 - As built: `crates/thea-term` (board list in `boards.ron`, owner-only;
   network thread; disk cache checked by hash), and `crates/thea-canvas`,
   the screen view `thea-view` now uses too. Resolved buttons carry a
-  `submit` flag so the terminal knows to send the form. Gaps: [`ISSUES.md`](Issues-List)
+  `submit` flag so the terminal knows to send the form. Gaps: `ISSUES.md`
   #24 to #26.
 
 ## 2.5 `thea-admin`: the first commands — done
@@ -112,7 +112,7 @@ these, the server answers with a dialog ("not on this board yet").
 - Talks to the database directly in M2; the local admin socket
   ([`architecture.md`](Architecture) §2) comes with M6.
 - As built: `init` takes `--name` and `--screens` (the starter board comes
-  from the source tree until packaging, as the fonts do, [`ISSUES.md`](Issues-List) #4);
+  from the source tree until packaging, as the fonts do, `ISSUES.md` #4);
   passwords come from standard input when it is not a terminal, for
   scripts. `init` with no folder says it comes with M8.
 

@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m3.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m3.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m3.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m3.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M3 work plan: who you are
 
@@ -36,7 +36,7 @@ enforces them yet.
   A comparison that fails at run time is `false` and is logged.
 - Placeholder formats ([`expressions.md`](Expressions) §4): `date`, `relative`,
   `thousands`, `upper`, `lower`, and a new one for counts, so the login
-  screen stops saying "1 members" ([`ISSUES.md`](Issues-List) #25): proposed
+  screen stops saying "1 members" (`ISSUES.md` #25): proposed
   `{bbs.users:count(member)}` → "1 member", "3 members" (question Q1).
 - Fuzz-style tests: random input never panics; parse → print → parse is
   stable.
@@ -52,7 +52,7 @@ enforces them yet.
   stand-ins.
 - `thea-view`: the Conditions panel lists the **names** a screen uses:
   a tick box for each flag and boolean, and an editable sample value for
-  the rest (this also covers [`ISSUES.md`](Issues-List) #18), with sensible sample
+  the rest (this also covers `ISSUES.md` #18), with sensible sample
   defaults (`user.handle` = "Ann", `bbs.name` = "Castle BBS").
 - **Done when**: the starter board checks clean with real type checking,
   and a deliberately wrong condition is reported with its place.
@@ -63,9 +63,9 @@ enforces them yet.
   history, `age`, `expires_at`, `days_left`, `template`, `flags`,
   `field.<key>`), `session.*` (`newuser`, `guest`, `local`, `expired`,
   `adult`, `minutes_on`, `address` for sysops), `client.*` including
-  `current` ([`ISSUES.md`](Issues-List) #23), `bbs.*`, `time.*` and `date.*`, `form.*`.
+  `current` (`ISSUES.md` #23), `bbs.*`, `time.*` and `date.*`, `form.*`.
   Allowance and credit names exist with "unlimited" and 0 until M6.
-- Time zones ([`ISSUES.md`](Issues-List) #21): a board setting `board.time_zone` (IANA
+- Time zones (`ISSUES.md` #21): a board setting `board.time_zone` (IANA
   name, default the server's), a user's own `time_zone` overriding it;
   `jiff` for the conversions.
 - **Done when**: a test screen showing every name resolves for a test
@@ -96,7 +96,7 @@ enforces them yet.
 ## 3.5 Joining (done)
 
 - Join modes (D-17): `open`, `approval`, `invite`, `closed`, a board
-  setting, visible to screens as `bbs.join_mode` ([`ISSUES.md`](Issues-List) #17).
+  setting, visible to screens as `bbs.join_mode` (`ISSUES.md` #17).
 - `approval`: the new account gets the `restricted` template;
   `thea-admin user approve <handle>` applies the new-user template.
 - `invite`: codes made with `thea-admin invite create [--uses n]
@@ -118,7 +118,7 @@ enforces them yet.
   for the system board in M8).
 - `totp_setup` screen: a QR code drawn by the server as an image asset
   (`Generated(plugin: "totp_qr")` becomes a built-in generator,
-  [`ISSUES.md`](Issues-List) #16), the secret as text for typing in, one code to confirm.
+  `ISSUES.md` #16), the secret as text for typing in, one code to confirm.
 - `totp` screen after the password. A remember-me token issued after a
   two-step login is a trusted device and skips the code (D-34).
 - `require_two_step` (`none`, `sysops`, `everyone`): a user who must have
@@ -155,7 +155,7 @@ a message sent just before a new screen was lost with the old screen.
 - The starter screens use the new pieces: counts with the new format,
   the join modes, a "games" flag toggled from a settings screen as the
   flag example, a restricted main menu for unapproved users.
-- The "Go" menu clash ([`ISSUES.md`](Issues-List) #24), decided before this step
+- The "Go" menu clash (`ISSUES.md` #24), decided before this step
   (question Q3).
 - The M3 "done when" check above, under Xvfb, with screenshots.
 

@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[Issues](https://github.com/bmasters-dev/TheaBBS/issues)**
+
 **Guides**
 
 - [Terminal Guide](Terminal-Guide)
@@ -32,5 +34,4 @@
 - [Plan M6](Plan-M6)
 - [Guide Test M4](Guide-Test-M4)
 - [Guide Test M5](Guide-Test-M5)
-- [Issues List](Issues-List)
 - [For You](For-You)

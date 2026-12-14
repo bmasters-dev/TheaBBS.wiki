@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m5.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m5.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m5.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m5.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M5 work plan: files
 
@@ -22,7 +22,7 @@ for what arrived; Ann mails Bob a letter with two attachments, and the
 board's attachment folder holds nothing readable; Bob saves them on
 another terminal home. Screenshots go to the sysop.
 
-Not in M5: counting **time** ([`ISSUES.md`](Issues-List) #63, with the rest of
+Not in M5: counting **time** (`ISSUES.md` #63, with the rest of
 allowances and usage in M6; download bytes and files are counted here,
 Q7), the sysop windows and file approval in the terminal (M6: the admin
 tool does it here), virus scanning (an add-on hook, M7; M5 leaves the
@@ -241,7 +241,7 @@ place for it), credits and file prices (M6).
   Call tests `search_finds_what_the_caller_may_see_and_opens_it` and
   `guests_search_without_members`.
 
-## 5.7 Mail attachments (D-50, [`ISSUES.md`](Issues-List) #33)
+## 5.7 Mail attachments (D-50, `ISSUES.md` #33)
 
 - In the letter editor, **Attach** adds files (up to the board's limit,
   Q6). Each is encrypted on the sender's computer with its own random
@@ -295,7 +295,7 @@ place for it), credits and file prices (M6).
   MiB"` by default, per board.
 - **Q5 Archive kinds.** Recommended: all seven listed, each through a
   maintained Rust crate that passes `cargo audit`; any that doesn't is
-  dropped and noted in [`ISSUES.md`](Issues-List).
+  dropped and noted in `ISSUES.md`.
 - **Q6 Attachments per letter.** Recommended: up to 10 files and 25 MiB
   together, set in `[mail]`.
 - **Q7 Download allowances in M5, not M6.** The roadmap puts allowances

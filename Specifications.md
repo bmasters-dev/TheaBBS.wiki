@@ -1,4 +1,4 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS specifications
 
@@ -9,7 +9,7 @@ The files in the repository are the master copy. The wiki is published from them
 | File | What it covers |
 |---|---|
 | [`DECISIONS.md`](Decisions) | Every decision, with the options, the recommendation and the answer |
-| [`ISSUES.md`](Issues-List) | Bugs, spec gaps and loose ends, until they move to GitHub's issue tracker |
+| `ISSUES.md` | Where the issues went: GitHub's issue tracker, with the same numbers |
 | [`FOR-YOU.md`](For-You) | What the sysop needs to do at the machine, and choices made on their behalf |
 | [`architecture.md`](Architecture) | The parts (server, terminal, admin tool), deployment on Debian 13, the Cargo workspace |
 | [`screen-format.md`](Screen-Format) | The `.screen` file format: items, buttons, conditions, actions, transitions |

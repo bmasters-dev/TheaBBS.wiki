@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m4.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m4.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m4.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m4.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M4 work plan: talk
 
@@ -491,7 +491,7 @@ Before M5 starts, two sessions:
   Recommendation: M5, since attachments are files and use the same
   transfer, resume and allowance code. **Decided 2026-12-13 by the user
   (D-50): M5, as long as we go back and put them in.** Tracked in
-  [`roadmap.md`](Roadmap) (M5) and [`ISSUES.md`](Issues-List) #33, so M5's plan starts from them.
+  [`roadmap.md`](Roadmap) (M5) and `ISSUES.md` #33, so M5's plan starts from them.
 
 ## Order
 

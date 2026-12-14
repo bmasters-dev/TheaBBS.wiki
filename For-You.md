@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `7fbbcc9`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -158,7 +158,7 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   guide to say so rather than keep half-files around. A download or
   upload the board refused now waits for **Retry**, even at your next
   call. Recorded in [`docs/tests/m5-guide-test.md`](Guide-Test-M5); what is left is
-  #72 to #78 in [`docs/ISSUES.md`](Issues-List).
+  #72 to #78 in `docs/ISSUES.md`.
 
 - **What Search covers (M5 step 5.6, D-58):** every document in your
   `documents/` folder can be found, because documents have no
@@ -241,7 +241,7 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   the server, and nothing left behind when the window closes.
 - **After the end-of-M4 test session (2026-12-13):** the report is in
   [`docs/tests/m4-guide-test.md`](Guide-Test-M4); fixes go in three batches, each logged
-  in [`ISSUES.md`](Issues-List) (#37 on). Choices in the first batch:
+  in `ISSUES.md` (#37 on). Choices in the first batch:
   - Members waiting for approval can't use Mail, Chat or paging (the
     guides already said so; the board didn't hold to it). Their **F5**
     leaves you a message, so they can still ask you for approval.
@@ -260,7 +260,7 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   screen, greets guests, and moves the mail button clear of the keys
   dialog), `starter/screens/main.screen` (tips name the keys) and
   `starter/documents/sysop.rtext`. What wasn't fixed is open in
-  [`ISSUES.md`](Issues-List) (#57 to #63), mostly for M5 and M6.
+  `ISSUES.md` (#57 to #63), mostly for M5 and M6.
 
 - **Mail attachments (M5 5.7, D-59):** I took the plan's recommendation:
   at most 10 files and 25 MiB together per letter, set in `[mail]` as
