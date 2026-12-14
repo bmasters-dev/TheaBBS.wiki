@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `5fc06a4`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `983e538`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -379,6 +379,9 @@ Fixed so far:
 - **A23** `help` anywhere on a thea-admin line printed the usage: only
   `help` as the command (or `--help`, `-h`) does now, so a field's help
   line or a broadcast can say "help".
+- **A24** a changed timetable gave a next run in the past and ran the
+  job at once: the next run counts from the change (and from turning a
+  job back on), never from the last run under the old timetable.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
