@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `d75c647`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `3a88627`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -352,6 +352,9 @@ Fixed so far:
 - **A16** the sysop was not told of profile reports: whoever may look
   after members, and is on, gets a notice for each report and for a
   profile that reports hid.
+- **A18** a changed profile field left answers the board then refused:
+  answers are checked again, those that no longer fit are cleared (and
+  thea-conf asks first), the rest are kept.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).

@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `d75c647`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `3a88627`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 
@@ -279,7 +279,8 @@ thea-admin user remove <handle> [--erase [--yes]]
 are** and **a line about them**, set on the Settings screen. You can add
 **profile fields** of your own: a line of text, a paragraph, a number, a
 date, yes or no, or a choice from a list, each seen by every member or
-only by you.
+only by you. Changing a field's kind or choices clears the answers that
+no longer fit it, and says how many.
 
 ```
 thea-admin profile-field list
