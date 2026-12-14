@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `4a954bc`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ddf6203`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -411,6 +411,21 @@ Fixed so far:
   program's: a member's refused flags now leave the box showing what is
   kept (B5), and the starter welcome screen no longer says areas are
   closed when a membership runs out (B11).
+- **C4, C8, C14–C18, C21, C22, C26** (part of the suggestions): a sent
+  message or a done turn-down clears the sysop's box; your own profile
+  in Search offers no Report or Write to; an empty report or broadcast
+  says why nothing happened; `user field <h> <key>` alone shows the
+  answer ("" clears it); `handles` lists the handles held after
+  removals, until when; the ledger says "given" and "taken"; `user
+  show` gives the last day itself and no longer blames reports for a
+  hand-hidden profile; invitations keep their numbers (`--days 0` is
+  no end date, and `invite create` says the number); `thea-server`
+  takes the board folder; `activity days` alone says the value; an
+  approval no longer shows the sysop's node as the member's, and
+  broadcasts and turn-aways are logged as pages and new-user entries
+  (thea-admin's broadcasts are logged too). A second report after
+  **Looks fine** stays possible on purpose: the sysop looked at the
+  earlier ones.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
