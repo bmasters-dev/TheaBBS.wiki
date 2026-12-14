@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `245d79b`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `8e8c615`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -8,6 +8,16 @@ Items are deleted as they're done (tell Claude, which keeps this file).
 
 ## To do
 
+- [ ] **Try your own settings (M6 step 6.7).** On your board, open
+  **Settings** from the main menu: fill in **About you** and Save, then
+  find yourself in Search (Write to … starts a letter). **Change your
+  password** asks for the one you use now. With "Remember this computer"
+  ticked at login, Settings lists the computers that remember you; the
+  terminal's board list then has **Someone else**, to log in as another
+  member without losing your remembered login. Your board's Settings
+  screen is a copy made when the board was set up: it gets the new
+  panels only if you copy `starter/screens/settings.screen` and
+  `starter/screens/password.screen` into `~/myboard/screens/`.
 - [ ] **Look at the Scheduled jobs page (M6 step 6.6).** In the
   configuration app (launcher, 7) there is a new **Scheduled jobs** page:
   five clean-up jobs that run at night by themselves. Nothing to set up;
