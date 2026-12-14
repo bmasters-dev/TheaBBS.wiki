@@ -1,8 +1,8 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/RetroBBS/blob/main/docs/README.md) in the repository (commit `0f17470`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
 
-# RetroBBS specifications
+# TheaBBS specifications
 
-These are the specifications, for building RetroBBS. The guides for the people who use it are [`guides/terminal.md`](Terminal-Guide) for callers and [`guides/sysop.md`](Sysop-Guide) for sysops (D-46), kept up to date at the end of each milestone. Every decision is in [`DECISIONS.md`](Decisions).
+These are the specifications, for building TheaBBS. The guides for the people who use it are [`guides/terminal.md`](Terminal-Guide) for callers and [`guides/sysop.md`](Sysop-Guide) for sysops (D-46), kept up to date at the end of each milestone. Every decision is in [`DECISIONS.md`](Decisions).
 
 The files in the repository are the master copy. The wiki is published from them (`scripts/wiki.py`, D-69): change a file, commit, then publish.
 
@@ -20,7 +20,7 @@ The files in the repository are the master copy. The wiki is published from them
 | [`content.md`](Content) | Documents, forums, mail, file libraries, chat, search |
 | [`e2e.md`](End-to-End-Encryption) | End-to-end encryption of private mail and private chat |
 | [`addons.md`](Add-ons) | Server-side add-ons in WebAssembly |
-| [`terminal.md`](Terminal-Design) | The design of the graphical terminal, `retroterm` |
+| [`terminal.md`](Terminal-Design) | The design of the graphical terminal, `thea-term` |
 | [`sysop.md`](Sysop-Design) | The design of installing and running a board and building screens |
 | [`roadmap.md`](Roadmap) | Milestones M0 to M8 |
 | [`plan-m0-m1.md`](Plan-M0-M1) | Work plan for M0 and M1: foundations, screens on screen (done) |

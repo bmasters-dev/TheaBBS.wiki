@@ -1,6 +1,6 @@
-*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/RetroBBS/blob/main/docs/expressions.md) in the repository (commit `0f17470`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/expressions.md) in the repository (commit `1c13d65`). Edit the file there: an edit made here is copied back before the next publish.*
 
-# RetroBBS expression language (draft)
+# TheaBBS expression language (draft)
 
 Status: draft, 2026-12-13, revised after review. Used by screen conditions (`If(when: …)`), permissions, chat room access and scheduled job conditions. Placeholders (`{…}` in text) use the same value names.
 
@@ -105,7 +105,7 @@ There are no line-speed or Caller ID facts; they have no meaning on the Internet
 
 ### 3.4 The board and the clock
 
-- `bbs.*`: `name`, `sysop` (the sysop's handle), `users`, `online`, `calls_today`, `files`, `messages`, `sysop_available` (inside paging hours, and a caller holding `admin.chat` is on and not on "do not disturb"), `join_mode` (`"open"`, `"approval"`, `"invite"` or `"closed"`), `guests` (the board takes guests), `hide_locked` (the sysop wants things a caller may not use yet hidden rather than grayed out; `retrobbs-admin locked`).
+- `bbs.*`: `name`, `sysop` (the sysop's handle), `users`, `online`, `calls_today`, `files`, `messages`, `sysop_available` (inside paging hours, and a caller holding `admin.chat` is on and not on "do not disturb"), `join_mode` (`"open"`, `"approval"`, `"invite"` or `"closed"`), `guests` (the board takes guests), `hide_locked` (the sysop wants things a caller may not use yet hidden rather than grayed out; `thea-admin locked`).
 - `time.*` and `date.*` in the **caller's** time zone: `time.now`, `time.hour`, `time.minute`, `date.today`, `date.weekday` (`"mon"`…`"sun"`), `date.day`, `date.month`, `date.year`.
 
 ### 3.5 Forms and add-ons
