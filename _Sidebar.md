@@ -6,6 +6,7 @@
 
 - [Terminal Guide](Terminal-Guide)
 - [Sysop Guide](Sysop-Guide)
+- [Configuration Guide](Configuration-Guide)
 
 **Specifications**
 

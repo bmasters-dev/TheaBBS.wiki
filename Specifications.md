@@ -1,8 +1,8 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `676f58e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `46f6c6a`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS specifications
 
-These are the specifications, for building TheaBBS. The guides for the people who use it are [`guides/terminal.md`](Terminal-Guide) for callers and [`guides/sysop.md`](Sysop-Guide) for sysops (D-46), kept up to date at the end of each milestone. Every decision is in [`DECISIONS.md`](Decisions).
+These are the specifications, for building TheaBBS. The guides for the people who use it are [`guides/terminal.md`](Terminal-Guide) for callers, [`guides/sysop.md`](Sysop-Guide) for sysops and [`guides/conf.md`](Configuration-Guide) for the configuration app (D-46), kept up to date at the end of each milestone. Every decision is in [`DECISIONS.md`](Decisions).
 
 The files in the repository are the master copy. The wiki is published from them (`scripts/wiki.py`, D-69): change a file, commit, then publish.
 
