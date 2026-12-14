@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `bac1744`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `c28cefc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -441,6 +441,9 @@ Fixed so far:
   member's activity-log entries read as by "a former member" instead of
   as the board's own (migration 0027 marks them), and `activity user`
   says so for a removed handle.
+- **C11**: the remembered computers mark "(this computer)", and Forget
+  the others / Forget them all ask first (a `Confirm` around the
+  `Submit` on the starter settings screen).
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).

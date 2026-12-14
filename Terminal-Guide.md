@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `bac1744`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `c28cefc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -503,8 +503,9 @@ on the starter board:
   then the new one twice. Other computers that remember you must log in
   again; this one carries on. Below, the **computers that remember you**,
   newest first, with what each terminal calls itself and the day it last
-  logged in. **Forget the others** (or **Forget them all**, when this
-  computer isn't remembered) makes them ask for the password again;
+  logged in; the one you are at says "(this computer)". **Forget the
+  others** (or **Forget them all**, when this computer isn't remembered)
+  asks first, then makes them ask for the password again;
   **Forget this one too** also forgets this computer.
 
 ## 16. Logging off
