@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `4631543`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `00f9403`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -94,6 +94,10 @@ can't show (KDE's dialogs, full screen, sound) is in [`FOR-YOU.md`](For-You).
 - Old rows are pruned by the scheduler (6.6; Q4).
 - **Done when**: a call test sees each kind written once, and a kind
   switched off is not written.
+- **Done** (2026-12-14): every kind the board can produce yet is written
+  and tested (`calls.rs`, `admin.rs`). `kicked` and `out_of_time` are
+  in the list now and get written by 6.5 and 6.2, which make them
+  happen. A bonus with an approval is the only `credit` so far.
 
 ## 6.2 Time, and the rest of allowances (`ISSUES.md` #63, #78)
 
