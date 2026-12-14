@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `67ccd4f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `245d79b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -235,6 +235,18 @@ one window:
   and checks each is mapped).
 
 ## 6.6 The scheduler
+
+**Progress.** Done. `thea_server::scheduler` runs five built-in jobs:
+pruning the activity log, folding time records older than 100 days into
+days (so "ever" allowances stay exact), applying end dates (the rule is
+now shared with login in `thea_server::expiry`), clearing unsent
+attachments, stray sealed files and half-done uploads, and clearing
+expired records (remember-me tokens, login attempts past the log's
+days, used-up invitations, held handles). Their timetables and last runs
+are in the `jobs` table (0024). `thea-conf` has a **Scheduled jobs** page
+and a "keep entries for" box on the Activity log page; `thea-admin` has
+`job list|on|off|at|run` and `activity days`. The done-when test walks a
+day on a fast clock in Chicago's time zone.
 
 - Built-in jobs on a simple timetable (Q5): prune the activity log and
   old usage rows, expire accounts, clean unsent attachments (now an
