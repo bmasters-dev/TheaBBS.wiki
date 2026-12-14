@@ -1,4 +1,4 @@
-*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `c28cefc`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `7a05897`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS add-ons (draft)
 
