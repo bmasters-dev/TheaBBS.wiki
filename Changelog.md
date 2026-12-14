@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `0c99605`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `09aeba5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 

@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `0c99605`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `09aeba5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -386,6 +386,9 @@ Fixed so far:
   still on hears it was forgotten, drops its token and offers "Forget
   them all"; a dead token tried at Connect is dropped, logged, and the
   caller told why the board asks for the password.
+- **A26** joining again with a handle whose old key file was on the
+  computer reused it silently: the terminal asks, "Keys from before on
+  this computer", and making new keys puts the old file aside.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).

@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `0c99605`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `09aeba5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -376,6 +376,12 @@ another computer. **Restore from the backup** brings those here (type the
 passphrase you chose there). **Keep this computer's keys** makes this
 computer's keys the ones others write to, and the other computer's stop
 working for new mail. **Later** decides nothing for now.
+
+**"Keys from before on this computer"** means this computer has keys
+for your handle on this board, but the board has none for your account:
+usually a new account with a handle used before. **Make new keys** puts
+the old file aside (renamed, beside the new one) and starts fresh; **Use
+the old keys** sends them to the board if they really are yours.
 
 **Window → Keys and safety numbers** shows the state of your keys, and
 offers **Change the key passphrase** (or **Back up my keys**, if the board
