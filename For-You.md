@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `00f9403`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `492cd1f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -307,3 +307,14 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   it). Entries older than 90 days get pruned once the scheduler arrives
   (6.6). I chose to write a page's target but not its note, and a mail's
   recipients but not its subject.
+
+- **Time limits work now (M6 6.2):** a template's minutes (per call,
+  day, week, month, ever) are really counted. Callers get a notice at 5
+  minutes and at 1 minute left. When time runs out they keep 2 minutes
+  to finish, then the Out of time screen (they can only log off or page
+  you), and the board hangs up 2 minutes later. Change it in
+  `thea-server.toml` under a new `[time]` section: `finish_minutes = 2`,
+  `stop_for_uploads = true`. Your board's file has no `[time]` section
+  yet, and the defaults apply until you add one. Watch for this: the
+  starter **guest** template allows 30 minutes a call, and that limit is
+  now real.
