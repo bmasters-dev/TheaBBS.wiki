@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `ed5fd4d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `8f13683`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -14,6 +14,7 @@ Answer in any form, for example "agree all except D-09: QUIC, D-17: invite".
 | D-66 | The code lives in its own repository, **`~/TheaBBS`**, with a fresh history; GitHub **bmasters-dev/TheaBBS** (issues, wiki), private at first and public since D-76; replaces D-07 | 2026-12-14 |
 | D-76 | The repository **is public** (switched by the sysop 2026-12-14); alpha notice, SECURITY.md, CONTRIBUTING.md (issues welcome, no pull requests yet) | 2026-12-14 |
 | D-77 | Versions **0.MILESTONE.FIX** (0.6.0 ends M6), one for all programs; tags, CHANGELOG.md, GitHub releases with a Linux build; first release v0.6.0 when M6 closes | 2026-12-14 |
+| D-78 | **GitHub Discussions** on, with GitHub's categories: questions (Q&A), ideas and boards (Show and tell) go there, bugs in issues; the new-issue page points the way | 2026-12-14 |
 | — | Screen files in **RON** | 2026-12-13 |
 | — | Canvas **1920 × 1080** by default, per-screen canvas allowed, background fills the margins | 2026-12-13 |
 | — | A dedicated **graphical terminal**, not a browser | 2026-12-13 |

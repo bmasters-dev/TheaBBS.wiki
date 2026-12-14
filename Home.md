@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `ed5fd4d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `8f13683`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -18,8 +18,9 @@ end, so not even the sysop can read them.
 <p align="center"><img src="docs/images/main-menu.png" width="800" alt="The main menu of a TheaBBS board in the terminal: eight big buttons for forums, files, mail, chat, who is on, house rules, bulletins and log off"></p>
 
 The guides and specifications are also on the [wiki](https://github.com/bmasters-dev/TheaBBS/wiki).
-Licensed under the [Apache License 2.0](https://github.com/bmasters-dev/TheaBBS/blob/main/LICENSE). Ideas and bug reports are welcome as issues;
-see [CONTRIBUTING.md](https://github.com/bmasters-dev/TheaBBS/blob/main/CONTRIBUTING.md), and [SECURITY.md](https://github.com/bmasters-dev/TheaBBS/blob/main/SECURITY.md) for security problems.
+Licensed under the [Apache License 2.0](https://github.com/bmasters-dev/TheaBBS/blob/main/LICENSE). Questions and ideas are welcome in
+[Discussions](https://github.com/bmasters-dev/TheaBBS/discussions), bugs in issues; see
+[CONTRIBUTING.md](https://github.com/bmasters-dev/TheaBBS/blob/main/CONTRIBUTING.md), and [SECURITY.md](https://github.com/bmasters-dev/TheaBBS/blob/main/SECURITY.md) for security problems.
 
 ## Layout
 
