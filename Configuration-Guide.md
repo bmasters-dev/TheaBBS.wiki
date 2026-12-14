@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `9314e48`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `ead28bc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -163,7 +163,10 @@ rooms**.
 ## 7. Documents and screens
 
 - **Screens**: the screens folder, with **Open thea-view** to see them
-  as callers do, and each screen with "checks clean" or its problems.
+  as callers do, and each screen with "checks clean" or its problems,
+  including names this board doesn't have: a template, chat room,
+  document, library, conference or profile field, or a placeholder
+  TheaBBS doesn't know.
 - **Documents**: each document, checked the same way.
 - **Import a document from Markdown**: **Choose…** a Markdown file, give
   the **Document name** screens will open it by, tick **write over one
