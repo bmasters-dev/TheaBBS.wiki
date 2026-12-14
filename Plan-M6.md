@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `a05c861`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ec13fa6`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -294,8 +294,8 @@ backups), and a new **configuration guide**, [`guides/conf.md`](Configuration-Gu
 page. Writing it found that thea-conf could not make invitations; the
 Board page now has an Invitations section. The test session's report
 is [`docs/tests/m6-guide-test.md`](Guide-Test-M6) (28 program bugs, 13 guide errors, 28
-suggestions); its findings are being fixed, most serious first, before
-v0.6.0 (D-77).
+suggestions); every finding is fixed (below), and v0.6.0 is ready
+(D-77).
 
 Fixed so far:
 - **A1** the terminal crashed when Upload was clicked: the screen's
