@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `132a8e3`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `1bbd9e1`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -581,3 +581,9 @@ These affect the first code. The rest can wait until their milestone.
 - **Asked** (step 6.3): when a member pays credits for a file another member uploaded, does the uploader earn some? Options: a share set by the board, off at first; no, prices only take credits out; or always the full price.
 - **Decision**: **a share, off at first**. `[files] credit_share_percent` (0 by default) of each price paid goes to the file's uploader, as a `share` row in the ledger. A member pays for a file once ever, so an uploader earns once per member, as with upload credit for bytes (D-61).
 - **With it**: prices are per library (`thea-admin library price`) or per file (`file price`, 0 takes the library's). The member is asked before paying; a resumed or repeated download is never charged again; the uploader and moderators checking pending uploads never pay. A balance that does not cover a price or a `Purchase` is refused before anything is written, and a spend never takes a balance below 0, even from two calls at once.
+
+### D-74 Removing a member (decided 2026-12-14)
+
+- **Asked** (#62, step 6.5): when the sysop removes a member, what happens to their posts, mail and uploads? Options: keep what they wrote for others, shown as by a former member, and delete the rest; delete everything they wrote; or only lock the account.
+- **Decision**: **keep what they wrote for others, with an erase option for data-protection requests**, "taking into consideration any legal requirements". **Remove** deletes the account row: posts, uploads and chat lines stay, unlinked, shown as by "a former member"; their own copies of mail, keys, flags, allowances, credits and sessions go; letters others hold stay with them. **Remove and erase**, for a member who asks for their data to be erased (the GDPR's right to erasure, and laws like it), also deletes their posts (each keeps its place in the thread, empty, as a moderator's delete does), uploads with their files, chat lines, the messages they left for the sysop, their activity-log entries and login records, and takes their name off letters others hold.
+- **With it**: either way the handle is held for 90 days (`retired_handles`, migration 0023), so nobody can join as them at once and pass for them; a join is told only that the handle is taken. `thea-admin handles allow` lets go of it sooner. The board's only sysop cannot be removed. A member who is on is logged off within a second. The log keeps "removed the member Ann", but an erasure is logged without the name. Backups made before a removal still hold the member (sysop.md §2a).
