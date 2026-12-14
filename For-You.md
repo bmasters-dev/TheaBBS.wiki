@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `8e8c615`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `39ace12`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -8,6 +8,14 @@ Items are deleted as they're done (tell Claude, which keeps this file).
 
 ## To do
 
+- [ ] **Try profile fields.** In the configuration app, **Members →
+  Profile fields…** (the button under the member list): add a few, for
+  example a choice of first computers that every member sees and a
+  birthday only you see. Then, in the terminal, **Settings → More about
+  you…** opens the About you window to fill them in, and Search finds
+  members by the fields everyone may see. The button is only on the new
+  Settings screen: copy `starter/screens/settings.screen` into
+  `~/myboard/screens/` (the item below says the same).
 - [ ] **Try your own settings (M6 step 6.7).** On your board, open
   **Settings** from the main menu: fill in **About you** and Save, then
   find yourself in Search (Write to … starts a letter). **Change your

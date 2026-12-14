@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `8e8c615`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `39ace12`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -25,4 +25,5 @@ Side projects, separate from TheaBBS:
 
 Notes for the ultra-modern edition, collected as decisions are made:
 
+- **Social features** (#82): profiles with pictures, friends and followers, and a wall each member posts on, as a BBS might have grown into had they lasted.
 - **Real payments** (PayPal and similar) for memberships or downloads (**D-14**); the user may run it for a model railroading board. TheaBBS keeps points only, and its points ledger ([`data-model.md`](Data-Model)) is kept separate so that a money ledger can sit beside it later rather than replace it.

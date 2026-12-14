@@ -1,4 +1,4 @@
-*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `8e8c615`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `39ace12`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS for the sysop: running the board and building screens (draft)
 
@@ -40,6 +40,10 @@ The board tidies up after itself. Five jobs run on their own, at night in the bo
 | Clear expired records | Deletes remember-me tokens past their date, login attempts older than the log keeps, used-up invitations, and holds on removed members' handles that ran out | daily at 03:40 |
 
 On `thea-conf`'s **Scheduled jobs** page each job has an on/off switch, its timetable (hourly, daily, weekly on a day, or monthly on a day from 1 to 28, at a time), when it runs next, how its last run went, and **Run now**. The same from the command line: `thea-admin job list`, `job on|off <job>`, `job at <job> daily at 03:15`, `job run <job>`. A job that was due while the board was stopped runs once when it starts. Every run writes a line in the activity log.
+
+## 2c. Profile fields
+
+Members can say more about themselves than where they are and a line: the sysop decides what. In `thea-conf`, **Members → Profile fields…** lists the fields in the order members see them, with ↑ ↓ to reorder, **Change** and **Remove…**, and a form to add one: a key (how screens name it, `user.field.<key>`), the name members see, the kind (a line of text, a paragraph, a number, a date, yes or no, or a choice from a list), a line of help, and who sees it (every member, in Search too, or only you). Members fill them in from **Settings → More about you…**; each member's answers are under **About them** in their details. From the command line: `thea-admin profile-field list`, `profile-field add <key> <kind> <name> [--choices a,b] [--shown-to members|sysop]`, `profile-field set|up|down|remove`, and `thea-admin user field <handle> <key> [<value>]`. The full rules are in [`accounts.md`](Accounts) §2.
 
 ## 3. Building screens without an editor
 
