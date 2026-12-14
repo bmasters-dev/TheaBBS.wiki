@@ -1,4 +1,4 @@
-*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `492cd1f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `51c283a`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS accounts, security and limits (draft)
 
@@ -82,8 +82,8 @@ Allowances come in full, with **unlimited** defaults (**D-15**):
 
 - **Time**: minutes per call, day, week, month and ever. The clock runs while the caller is connected. It can be stopped during uploads (setting). A warning comes at 5 minutes and 1 minute left. At zero the caller gets the board's "minimum time" (setting) to finish, then the `out_of_time` screen, then logoff.
 - **Downloads**: bytes and files per call, day, week, month and ever. A download that would exceed what is left is refused before it starts.
-- **Ratios**: download:upload by bytes and by files. Upload credit percentage: a successful upload adds that share of its size to the download allowance.
-- **Carry-over**: a percentage of unused daily, weekly and monthly bytes, with caps.
+- **Ratios** (D-72): download:upload by bytes and by files, N to 1 against the member's approved uploads, after a free start set on the template. Upload credit (D-61) is earned when others download a member's upload.
+- **Carry-over** (D-72): a percentage of unused daily, weekly and monthly download bytes carries into the next period, up to a cap; off until set.
 - **Periods** follow the board's time zone: days start at midnight, weeks on a board-set weekday, months on the 1st.
 - **Expiry**: an account past `expires_at` gets the board's expired template (or is refused), and `session.expired` is true.
 - **Applying a template** (`ApplyTemplate`, sysop action, new user, expiry): Absolute or Minimum, as in [`data-model.md`](Data-Model) §3.4.

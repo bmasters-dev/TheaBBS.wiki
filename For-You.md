@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `492cd1f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `51c283a`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -318,3 +318,13 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   yet, and the defaults apply until you add one. Watch for this: the
   starter **guest** template allows 30 minutes a call, and that limit is
   now real.
+
+- **Download ratios (D-72, your "free start" choice):** off until you set
+  them on a template, e.g. 3 to 1 after a free first 10 MB:
+  `thea-admin template allow Member ratio_bytes ever 3` and
+  `thea-admin template allow Member ratio_free_bytes ever 10485760`
+  (whole bytes for now; `10 MB` comes with the next part). Files work the
+  same with `ratio_files` and `ratio_free_files`. Only approved uploads
+  count. **Carry-over** of unused download bytes is off too: `[files]
+  carry_over_percent = 50` and `carry_over_cap_mib = 100` in
+  `thea-server.toml` turn it on.
