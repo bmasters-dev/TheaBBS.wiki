@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `d7047e5`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `4a954bc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -133,8 +133,9 @@ rooms**.
   callers see). Choose one for its **Title**, **Description**, **Order**,
   its libraries, and **Who may, in this conference** (read, write, start
   topics, delete).
-- **Libraries**: make one (name, title, conference, folder, **callers may
-  upload**). Choose one for its title and description, **Callers**
+- **Libraries**: make one (name, title, conference, **callers may
+  upload**); its folder is `files/<name>` in the board folder, to change
+  on the library's page. Choose one for its title and description, **Callers**
   (**Uploads**; **Uploads wait for approval**; **Shown as** a list or a
   gallery at first), **Who may, in this library** (view, download, upload
   and the rest, each a condition, empty to follow the conference),
@@ -205,8 +206,10 @@ now**.
   files too** to include the files of libraries inside the board folder.
   It works while the board runs.
 - **Backups in the folder** lists them, newest first, each with
-  **Restore…**. Restoring needs the board stopped (the button is grayed
-  out while it runs). It deletes nothing: what it replaces is moved to a
+  **Restore…**. Restoring needs the board stopped: the button is grayed
+  out if the board was running when you came to the page, and a restore
+  tried while it runs is refused either way ("the board in … is in
+  use"). It deletes nothing: what it replaces is moved to a
   `before-restore-<time>` folder in the board folder.
 - The two-step key, `keys/secret.key`, is never in a backup. Keep a copy
   of it somewhere apart, and copy backups off this computer now and then.
