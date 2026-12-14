@@ -1,10 +1,12 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `4aec4e9`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f293ec0`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
 What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaBBS is alpha
 (decision D-77): 0.6.0 is the end of milestone M6, 0.6.1 a fix to it, 0.7.0 the end of M7.
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
+
+## [Unreleased]
 
 ## [0.6.0] - 2026-12-14
 
@@ -57,6 +59,8 @@ program bugs, 13 guide errors and 28 suggestions), among them:
   follows credits given or taken.
 - Search follows a profile as it is hidden or shown, and sets field names apart.
 - The activity log names former members, keeps a turn-down's reason, and says what changed.
+- A screen with a clock no longer redraws in full when the minute turns just as the account
+  changes; only the clock moves.
 
 ## Before 0.6.0
 
