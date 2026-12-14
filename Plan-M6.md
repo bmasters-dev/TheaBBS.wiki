@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ae9fbd5`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f6a9864`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -292,7 +292,63 @@ ratios, carry-over, last days, removing members, profile fields,
 pictures and reports, credits, the activity log, scheduled jobs and
 backups), and a new **configuration guide**, [`guides/conf.md`](Configuration-Guide), page by
 page. Writing it found that thea-conf could not make invitations; the
-Board page now has an Invitations section. Next: the test session.
+Board page now has an Invitations section. The test session's report
+is [`docs/tests/m6-guide-test.md`](Guide-Test-M6) (28 program bugs, 13 guide errors, 28
+suggestions); its findings are being fixed, most serious first, before
+v0.6.0 (D-77).
+
+Fixed so far:
+- **A1** the terminal crashed when Upload was clicked: the screen's
+  hover handlers now wait when the view is busy drawing another window.
+- **A2** the terminal could crash after a window closed with the mouse
+  over the menu bar (a GTK 4.18 fault when the bar's items are rebuilt
+  under the mouse): the menu bar is now replaced whole.
+- **A3** fields on board screens dropped punctuation, on real keyboards
+  too: every printable key now types its character.
+- **A4** a library in a staff-only conference was open to everyone:
+  unset `view` and `upload` now follow the conference's own `read`.
+- **A5** closing a chat room left those inside talking: after a change
+  to the board, each caller is put out of rooms no longer open to them.
+- **A6** the only sysop could lose `sysop`: the store refuses any change
+  that leaves a board with no working sysop.
+- **A7** seven things that can't be undone acted at once: Turn away,
+  Turn down, Remove the picture and Clear what they wrote in the
+  terminal; Remove picture, Clear words, a member's picture and an
+  invitation's Revoke in thea-conf; and `user remove --erase`, which now
+  lists the files and asks for the handle (or `--yes`).
+- **A11** erasing left the member's name behind: other log entries and
+  the jobs' last results say "a former member", deleted rows are
+  overwritten (`secure_delete`), the terminal no longer calls an erased
+  member's letters a forgery, and thea-conf lists the files that go. The
+  sealed letters others hold keep their words: the board can't read or
+  change them, and the guide says so.
+- **A12** a stale Settings screen saved back what the sysop cleared:
+  clearing a profile (and removing a picture) is announced like an
+  account change, so open screens are drawn again.
+- **A13** members without keys never heard what became of an upload:
+  each board letter waiting for their keys is said once as a notice.
+- **C7** members are told when the sysop removes their picture or
+  clears what they wrote, from the terminal or thea-conf.
+- **A14** thea-conf's pages showed old values: each page is built again
+  from the board every time it is shown, and the status bar is cleared
+  (A28's red error that stayed).
+- **A8** restore put an unreadable database in place: a backup whose
+  database is not one is refused before anything is touched.
+- **A9** thea-conf went on changing the replaced database after a
+  restore made with thea-admin: it notices and opens the board again.
+- **A10** a purchase took the credits when what it gave could not be
+  given: such a purchase is refused before anything is spent.
+- **A17** a message after a flag or template change could vanish: it
+  now comes after the screen is drawn again.
+- **B10** the guide's month of VIP: a purchase has no end of its own.
+- **A15** changes missing from the activity log: thea-admin's
+  `permission`, `user flag`, `user template`, `template screens` and
+  `balance`, `file uploader`, `guests`, `handles`, `flag define` and
+  `activity keep all`; thea-conf's settings file, broadcast, deleted
+  messages and moved profile fields; a password change, Forget the
+  others, the sysop's Message to one caller, and flags and templates
+  set by screens now all write an entry. `credits take` logs what was
+  really taken, and says when that is less than asked (half of C16).
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).

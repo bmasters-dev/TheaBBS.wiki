@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `ae9fbd5`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `f6a9864`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 
@@ -213,7 +213,7 @@ thea-admin user two-step <handle> off
 thea-admin user expires <handle> <YYYY-MM-DD | never>
 thea-admin expired [<template> | refuse | keep]
 thea-admin user wait <handle>
-thea-admin user remove <handle> [--erase]
+thea-admin user remove <handle> [--erase [--yes]]
 ```
 
 - **password** sets a temporary password. The member picks a new one at
@@ -258,9 +258,20 @@ thea-admin user remove <handle> [--erase]
   you to erase their data (the GDPR, and laws like it, give people that
   right): it also deletes their posts (each keeps its place in the
   thread, empty), uploads and files, chat lines, the messages they left
-  you and their activity-log entries. Either way nobody may join with the
+  you and their activity-log entries; other entries that named them say
+  "a former member" instead, and what was deleted is overwritten in the
+  database file, not just marked free. Letters are sealed, so the board
+  can't change them: the copies others hold (the board's letters that
+  passed on the messages they left you too) keep what was written in
+  them, but the board no longer names the sender. It first lists the
+  files that will go and asks you to type the handle; a script gives
+  `--yes` instead.
+  Either way nobody may join with the
   handle for 90 days, so nobody can pass for them (`handles allow
-  <handle>` lets it go sooner). The board's only sysop can't be removed.
+  <handle>` lets it go sooner). The board's only sysop can't be removed,
+  and can't lose `sysop` either: taking the flag away, a template without
+  it, or sending them back to the waiting room is refused until someone
+  else is a sysop too.
   Backups made before still hold the member. Rooms, conferences,
   templates and flags can't be removed yet.
 
@@ -411,12 +422,13 @@ thea-admin conference order <name> <name> ...
   **Lock** (no more replies), **Rename**, **Move to** another
   conference, and **Change** and **Delete** on anyone's messages.
 - `permission list` also shows the file permissions (section 8). In the
-  list for one conference, `write` and `add_topic` without a value of
-  their own follow `read`.
+  list for one conference, a `write` or `add_topic` you haven't set shows
+  as `true`, but it follows `read` all the same.
 - For one conference: `read`, `write`, `add_topic`, `delete_own` and
   `delete_any`. A caller who may not `read` a conference never sees it.
   If `write` and `add_topic` aren't set, they follow `read`. So
-  `permission set read sysop --conference staff` makes a staff-only room.
+  `permission set read sysop --conference staff` makes a staff-only room,
+  and closes the conference's file libraries too (section 8).
 - A conference's **name** is what screens use
   (`OpenForums(conference: "main", …)`); its **title** is what callers
   see. The starter board's forums screen opens `main` (General). A new
@@ -482,7 +494,8 @@ thea-admin file remove <library> <name>
     uploader that many MiB of download allowance at once.
   - **Reject…** deletes it, with an optional **Reason**.
   - Either way the uploader gets a letter from the board, at once if they
-    are on, else at their next call.
+    are on, else at their next call. A member who hasn't set up keys yet
+    gets a notice with what happened; the letter waits for their keys.
   - On the command line: `file pending` (with any look-alikes),
     `file approve --bonus 50`, `file reject --reason "…"`.
 - **Switching moderation off.** Every library starts moderated. To let
@@ -503,7 +516,9 @@ thea-admin file remove <library> <name>
 - **Who may do what**, per library: `permission set <permission>
   <expression> --library <name>`, with `view`, `download`, `view_new`,
   `download_new`, `upload` and `replace`. Unset ones follow the
-  library's conference, then the whole board. A caller who may not
+  library's conference, then the whole board; an unset `view` or
+  `upload` also follows a `read` set for the library's conference, so a
+  library in a staff-only room is staff-only too. A caller who may not
   `view` a library never sees it, in the Files window or in Search.
   `view_new` and `download_new` let callers see and download uploads
   still waiting for approval (closed until you set them: only the
@@ -744,13 +759,17 @@ thea-admin file uploader <library> <name> <handle | nobody>
   pay goes to the file's uploader (`file uploader` sets who that is; files
   you put in the folder have nobody).
 - **Buying things on screens**: a `Purchase` button asks the caller to
-  confirm, spends the credits, then does what it says. For example, a
-  month of a better template:
-  `Button(…, actions: [Purchase(item: "VIP for a month", price: 50, then:
-  [ApplyTemplate(id: "VIP", mode: Absolute)]), …])`. The template needs
-  `template screens VIP on`. Give the VIP template a last day with
-  `expired` (section 5) if a month should end. Screens read the balance
-  as `{user.balance}`.
+  confirm, spends the credits, then does what it says. For example, VIP
+  membership:
+  `Button(…, actions: [Purchase(item: "VIP", price: 50, then:
+  [ApplyTemplate(id: "VIP", mode: Absolute), Message("You are VIP now.")]),
+  …])`. The template needs `template screens VIP on`, and a flag that a
+  purchase sets needs `flag define <flag> --screens`; until they have it,
+  the caller is told the purchase isn't ready and nothing is spent (the
+  board's log says what to set). A purchase has no end of its own: a
+  template has no last day, so to sell a month, give each buyer one with
+  `user expires <handle> <date>` and say in `expired` (section 5) what
+  happens after it. Screens read the balance as `{user.balance}`.
 
 ## 16. The Sysop menu in the terminal
 

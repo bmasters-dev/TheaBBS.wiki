@@ -37,4 +37,5 @@
 - [Plan M6](Plan-M6)
 - [Guide Test M4](Guide-Test-M4)
 - [Guide Test M5](Guide-Test-M5)
+- [Guide Test M6](Guide-Test-M6)
 - [For You](For-You)

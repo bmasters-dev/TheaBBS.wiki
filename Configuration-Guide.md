@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `ae9fbd5`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `f6a9864`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -28,7 +28,10 @@ The pages are listed on the left. Text boxes save when you press
 **Enter** or leave the box. A value the board would refuse (a
 misspelled time zone, an expression that doesn't parse) is refused with
 the reason in the status bar, and the box shows what is kept. Anything
-hard to undo asks first.
+hard to undo asks first. Each page is read again from the board every
+time you come to it, so it shows changes made with thea-admin, from the
+terminal or by the board itself; a page you stay on does not change by
+itself.
 
 ## 2. Board
 
@@ -156,8 +159,6 @@ rooms**.
   sysop", newest first, each with **Delete…**.
 
 ## 7. Documents and screens
-
-Read again each time you come to the page.
 
 - **Screens**: the screens folder, with **Open thea-view** to see them
   as callers do, and each screen with "checks clean" or its problems.
