@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `1bbd9e1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `67ccd4f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -139,6 +139,17 @@ can't show (KDE's dialogs, full screen, sound) is in [`FOR-YOU.md`](For-You).
   name [`expressions.md`](Expressions) already had, not `user.credits`.
 
 ## 6.4 Moderation windows in the terminal (D-64)
+
+**Progress.** Done. The terminal's **Sysop** menu has four windows,
+each shown only to a member holding its power: **Who is on (sysop)**
+(node, member, address, screen, windows, minutes on and left, with
+**Message** and **Disconnect**, never your own call), **Activity log**
+(newest first, filtered by kind, member and days, following new rows
+within a second), **Waiting for approval** (new members to approve or
+turn away, and pending uploads in libraries the sysop moderates) and
+**Broadcast**. A window closes when its power is taken away. Two call
+tests cover it, the first being the done-when below. Moderating topics
+and rooms stays where it was, in the Forums and Chat windows.
 
 A **Sysop** menu for members holding admin powers, each item its own
 desktop window, beside the caller's own windows:

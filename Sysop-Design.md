@@ -1,4 +1,4 @@
-*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `1bbd9e1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `67ccd4f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS for the sysop: running the board and building screens (draft)
 
@@ -17,7 +17,7 @@ sudo systemctl enable --now thea-server
 ## 2. Two places to work
 
 - **`thea-admin`** on the host, for things that need the machine: `init`, `backup`, `restore` (§2a), `check` (validate every screen, expression and add-on), `user` (create, reset password, set flags), `addon install|remove|list`, `import` (later: data from other boards), `logs`, `status`.
-- **The Sysop menu in the terminal**, for day-to-day work from anywhere: approving users and uploads, editing users, conferences, libraries and settings, monitoring callers, reading the activity log, broadcasting. Access follows the admin powers in [`accounts.md`](Accounts) §4.2. It does not need to run on the host.
+- **The Sysop menu in the terminal**, for day-to-day work from anywhere: who is on (with messages and disconnecting), the activity log, approving new members and uploads, and broadcasting. Setting the board up is the configuration app's job. Access follows the admin powers in [`accounts.md`](Accounts) §4.2. It does not need to run on the host.
 
 ## 2a. Backups
 

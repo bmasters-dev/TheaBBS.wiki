@@ -1,4 +1,4 @@
-*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `1bbd9e1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `67ccd4f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS terminal, `thea-term` (draft)
 
@@ -83,3 +83,10 @@ Because the Liberation fonts have the same metrics as the common Windows fonts, 
 ## 8. Sysop mode
 
 When the caller holds admin powers ([`accounts.md`](Accounts) §4.2), the terminal shows a **Sysop** menu with the work done while on the board (D-64): who is on and what each slot is doing, disconnecting a caller, the activity log, the upload and member approval queues, moderation, and broadcast. These are built-in windows fed by the protocol, not screens, each its own desktop window. Setting the board up (settings, areas, templates, accounts and the rest) is the configuration app's job, which works without a running board.
+
+The menu lists only the windows the board says the caller may open (`Powers`, [`protocol.md`](Protocol) §6), and changes while connected if the sysop's powers change:
+
+- **Who is on (sysop)**: one row per call with node, member, address, screen, open windows, minutes on and left; **Message…** sends a notice, **Disconnect…** asks for a reason first. The caller's own line has neither.
+- **Activity log**: newest first, filtered by kind, member and the last so many days; new rows appear at the top as they happen.
+- **Waiting for approval**: members to **Approve** or **Turn away**, and uploads to **Approve** or **Reject** with a reason.
+- **Broadcast**: a box and a Send button; everyone on gets it as a notice.
