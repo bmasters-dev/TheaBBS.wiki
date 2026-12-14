@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f8c3887`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `d0d9365`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -163,8 +163,12 @@ desktop window, beside the caller's own windows:
 flags** (templates with their flags, allowances, ratios, starting
 credits and screen use; flag definitions; the whole board's permissions
 and powers, checked as typed) and members' own flags. Allowances are set
-on templates only, as in the admin tool. Still to come: removing a
-member (#62) and the other pages.
+on templates only, as in the admin tool. Part 3 is done: **Areas**
+(conferences in order, libraries with their folders, scans in the
+background, files, prices and uploaders, uploads waiting for approval,
+chat rooms, and the permissions each conference and library sets for
+itself); removing a library, a file or a room's log asks first. Still
+to come: removing a member (#62) and the other pages.
 
 A GTK4 desktop program (Q8) for the board's own computer. It opens the board
 folder (the last one used, or one chosen), reads and writes the board's

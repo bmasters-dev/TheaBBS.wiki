@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `f8c3887`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `d0d9365`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -19,7 +19,12 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   **Templates and flags** (part 2) edits templates (flags, allowances
   typed as 30 min or 5 MB, ratios, starting credits), defines flags, and
   sets who may do what for the whole board; a condition turns red while
-  it is not one yet. The other pages say what is coming. Changes reach the running board
+  it is not one yet. **Areas** (part 3) has conferences, libraries
+  (Scan reads the folder while the window stays usable), files, uploads
+  waiting for approval, and chat rooms. One path I could only test in
+  code: call as a member, upload into a library whose uploads wait for
+  approval, then approve or reject it on **Areas → Waiting files**. The
+  other pages say what is coming. Changes reach the running board
   within a second, except the settings file, which is read when the board
   starts (5 restarts it). Worth a look on KDE: the **Open board…**
   folder dialog, and whether it follows your colors.
