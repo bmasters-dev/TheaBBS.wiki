@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `c938df2`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `a05c861`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 

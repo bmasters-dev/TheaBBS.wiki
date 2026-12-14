@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `c938df2`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `a05c861`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -469,6 +469,12 @@ Fixed so far:
   Files window on it); a turn-down's reason is in the activity log;
   thea-conf's Reports shows what the member wrote, and its **Reject…**
   question names the file.
+- **C3**: buttons no longer move under the pointer: the Sysop window's
+  status line always has its place, a reported profile's buttons are
+  always there (grayed when they don't apply) in both programs, a list
+  that changes after an action takes no clicks for 0.6 s (Waiting for
+  approval, thea-conf's Reports and Waiting files), and **Make an
+  invitation** comes before the invitations.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
