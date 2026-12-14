@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `ead28bc`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `c2eca33`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -367,6 +367,9 @@ Fixed so far:
   libraries, conferences, profile fields, and placeholder names against
   the built-in list), in thea-conf and in the board's log at start and
   on every reload.
+- **A21** the Waiting for approval window never refreshed: it follows
+  joins, uploads, decisions and reports as they happen (from other
+  windows and tools too), and choosing it again brings it up to date.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
