@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `b172368`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `df0e7b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -29,8 +29,9 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   **Documents and screens** (part 5) checks every screen and document
   and imports Markdown; worth trying its **Choose…** button, which opens
   KDE's file dialog (I never open file dialogs on my test screen).
-  **Statistics** (part 6) shows the `stats` numbers as tables. The other
-  pages say what is coming. Changes reach the running board
+  **Statistics** (part 6) shows the `stats` numbers as tables.
+  **Activity log** (part 7) reads the log, newest first, and chooses
+  which kinds it keeps. Backups is still to come. Changes reach the running board
   within a second, except the settings file, which is read when the board
   starts (5 restarts it). Worth a look on KDE: the **Open board…**
   folder dialog, and whether it follows your colors.

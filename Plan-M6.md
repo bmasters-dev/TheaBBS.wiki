@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `b172368`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `df0e7b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -176,7 +176,9 @@ imported as a document, the import and check now shared with
 `thea-admin` in `thea_server::documents`). Part 6 is done:
 **Statistics** (the `stats` numbers as tables: by period, then the most
 used files and most active members, for the whole board, one member or
-one file, over the last 7, 30 or 365 days or ever). Still to come:
+one file, over the last 7, 30 or 365 days or ever). Part 7 is done:
+**Activity log** (newest first, by kind, member and days, with the
+board running or stopped; which kinds it keeps). Still to come:
 removing a member (#62) and the other pages.
 
 A GTK4 desktop program (Q8) for the board's own computer. It opens the board
