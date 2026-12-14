@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `39ace12`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `676f58e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -272,8 +272,12 @@ Added on the sysop's request: **profile fields** the sysop defines
 member or only the sysop. Members fill them in from **More about you…**
 on Settings (the new About you window); Search shows and finds the ones
 the caller may see. `thea-conf` has Members → Profile fields…, and
-`thea-admin` has `profile-field` and `user field`. Profile pictures come
-next; friends, followers and a wall are a later wish (#82).
+`thea-admin` has `profile-field` and `user field`. Then **profile
+pictures**, seen at once, and **reports** (D-75): a Report… button on
+each member in Search; enough reports (3, a setting) hide the profile
+until the sysop looks, in Waiting for approval or `thea-conf`'s
+Reports…. Reports are stored by kind, for community moderation of other
+things later. Friends, followers and a wall are a later wish (#82).
 
 - Change one's own password; see and forget remembered computers; log
   in as someone else from a remembered computer; "where I am" and an
