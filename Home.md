@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `168d693`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `5a91622`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -21,6 +21,7 @@ meant to go public later.
 | `crates/thea-server` | The server |
 | `crates/thea-term` | The terminal callers use (GTK4) |
 | `crates/thea-admin` | Admin tool for the host |
+| `crates/thea-conf` | Configuration app for the host: the admin tool's work as pages (GTK4) |
 | `crates/thea-view` | Screen viewer for screen authors (GTK4) |
 | `crates/thea-screen` | Screen packages: types, loading, checking, resolving |
 | `crates/thea-render` | Screen renderer (tiny-skia + cosmic-text) |
