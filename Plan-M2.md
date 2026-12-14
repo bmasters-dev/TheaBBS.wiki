@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m2.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m2.md) in the repository (commit `46f6c6a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m2.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m2.md) in the repository (commit `2222fd5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Work plan: M2 (first call)
 

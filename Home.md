@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `46f6c6a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `2222fd5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -11,8 +11,15 @@ own. Inside are forums, mail, file libraries with a picture gallery, live chat,
 bulletins, search and add-ons. Private mail and private chat are sealed end to
 end, so not even the sysop can read them.
 
-Licensed under the [Apache License 2.0](https://github.com/bmasters-dev/TheaBBS/blob/main/LICENSE). The repository is private for now; it is
-meant to go public later.
+> **Alpha.** TheaBBS works end to end and runs a real board, but it is young: formats and
+> the database can still change between versions, and there is no release yet. Try it, and
+> expect rough edges.
+
+<p align="center"><img src="docs/images/main-menu.png" width="800" alt="The main menu of a TheaBBS board in the terminal: eight big buttons for forums, files, mail, chat, who is on, house rules, bulletins and log off"></p>
+
+The guides and specifications are also on the [wiki](https://github.com/bmasters-dev/TheaBBS/wiki).
+Licensed under the [Apache License 2.0](https://github.com/bmasters-dev/TheaBBS/blob/main/LICENSE). Ideas and bug reports are welcome as issues;
+see [CONTRIBUTING.md](https://github.com/bmasters-dev/TheaBBS/blob/main/CONTRIBUTING.md), and [SECURITY.md](https://github.com/bmasters-dev/TheaBBS/blob/main/SECURITY.md) for security problems.
 
 ## Layout
 
@@ -54,8 +61,10 @@ to try it.
 
 ## Commits
 
-After a fresh clone, run `scripts/check-names.sh --install` once. It installs the git hooks
-that refuse names which must stay out of the project (decision D-66).
+`scripts/check.sh` must pass before a commit. The maintainer also keeps a private list of
+names that must stay out of the project (decision D-66); with it,
+`scripts/check-names.sh --install` installs git hooks that refuse them. Without the list,
+the check says so and passes.
 
 ## License
 

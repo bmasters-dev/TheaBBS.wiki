@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `46f6c6a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `2222fd5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the sysop, when you are back at the machine
 
@@ -8,6 +8,14 @@ Items are deleted as they're done (tell Claude, which keeps this file).
 
 ## To do
 
+- [ ] **Two safety switches on GitHub, now that the repository is public
+  (D-76).** Both are still off (I checked):
+  1. **Settings → Code security**: turn on **Private vulnerability
+     reporting** (SECURITY.md sends people there), **Dependabot alerts**
+     and **Dependabot security updates**.
+  2. **Settings → Rules → Rulesets → New branch ruleset** for `main`:
+     block force pushes and deletion. Leave "require a pull request"
+     off, or my pushes stop working.
 - [ ] **Try pictures and reports (D-75).** In **Settings → More about
   you…**, **Choose a picture…** and pick any photo: it shows at once,
   and beside you in Search. From a second terminal, as another member,
