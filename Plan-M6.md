@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `a6fdbdc`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `bac1744`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -435,6 +435,12 @@ Fixed so far:
   Profile fields' **Change** brings its form into view and moving a field
   says so; an import keeps your place on Documents and screens; the
   starter Sysop notes name thea-conf.
+- **C5, C9, C10**: only a sysop can disconnect a sysop (a helper with
+  `admin.monitor` is told so); a member sent back to the waiting room
+  and approved again keeps their template and own flags; a removed
+  member's activity-log entries read as by "a former member" instead of
+  as the board's own (migration 0027 marks them), and `activity user`
+  says so for a removed handle.
 
 - Both guides brought up to date, with a third part, or a new guide, for
   `thea-conf`; then the test session (D-46).
