@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m5.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m5.md) in the repository (commit `d7d434f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m5.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m5.md) in the repository (commit `5fc06a4`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M5 work plan: files
 
