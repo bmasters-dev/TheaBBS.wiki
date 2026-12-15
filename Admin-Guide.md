@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `c94fa3f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -122,6 +122,25 @@ it again.
 `sudo apt remove theabbs` keeps the board;
 `sudo apt purge theabbs` deletes the board as well, backups and all, so
 copy the backups somewhere else first.
+
+**Undoing an update.** If a new version can't open the board (its
+database update fails, say), TheaBBS Board stops at once and its window
+says so, with the one command that undoes the update:
+
+```
+sudo theabbs-setup --undo-update
+```
+
+With the board's window closed, that puts back the version you had
+before (the package source keeps the last three), restores the board
+from the backup taken just before the update, and says what it did.
+What the restore replaced is kept in a `before-restore-<time>` folder,
+as with any restore (section 14). The version that failed isn't
+installed again, but the next newer one is, with your system's updates
+as usual. Running a board from the TheaBBS source folder instead? There
+is no package to go back to: the launcher's board window names the
+newest backup and the `thea-admin restore` command for it. Go back to
+the version you had first, then restore.
 
 **Turning updates off.** To keep TheaBBS where it is, put the line
 `Enabled: no` in `/etc/apt/sources.list.d/theabbs.sources` (don't
