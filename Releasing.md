@@ -1,4 +1,4 @@
-*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `f29f304`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `f8e27d6`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Versions and releases
 
@@ -39,13 +39,13 @@ on Debian 13, so it needs a Linux at least as new (glibc 2.41).
 1. While working, add what changes under `## [Unreleased]` in [`CHANGELOG.md`](Changelog).
    `scripts/check.sh` checks that a `-dev` version has that section, and a release version its
    own.
-2. To release, set the version in `Cargo.toml` (for example `0.6.0`), run
+2. To release, set the version in `Cargo.toml` and `addons/Cargo.toml` (for example `0.6.0`), run
    `cargo build --workspace` to update `Cargo.lock`, and rename `## [Unreleased]` to
    `## [0.6.0]` with the date (`## [0.6.0] - 2026-12-20`). Commit and push.
 3. `scripts/release.sh publish`. It refuses unless the tree is clean, on `main`, the same as on
    GitHub and not tagged yet; then it runs `scripts/check.sh`, builds and tries the tarball,
    tags, pushes the tag and makes the GitHub release.
-4. Set the next version (`0.7.0-dev`, or `0.6.1` straight away for a fix), add a new empty
+4. Set the next version in both files (`0.7.0-dev`, or `0.6.1` straight away for a fix), add a new empty
    `## [Unreleased]`, commit and push.
 
 `scripts/release.sh build` makes the tarball alone, in `target/dist/`, for any version, to try
