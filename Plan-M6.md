@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `6c12586`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `3032d2c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -195,7 +195,7 @@ runs, optionally with library files; the backups in a folder; **Restore**
 with the board stopped, setting aside what it replaces; the same as
 `thea-admin backup`, `backup list` and `restore`; `thea-server` now holds
 a lock on its board folder, so a second server or a restore is refused;
-the two-step key stays out of backups, sysop.md §2a). Every page is
+the two-step key stays out of backups, admin.md §2a). Every page is
 built. Part 9 is done: **removing a member** (#62, D-74, accounts.md
 §8): Remove keeps what they wrote for others, shown as by a former
 member; Remove and erase, for a data-protection request, deletes that

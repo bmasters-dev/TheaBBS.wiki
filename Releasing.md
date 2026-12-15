@@ -1,4 +1,4 @@
-*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `6c12586`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `3032d2c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Versions and releases
 
@@ -8,7 +8,7 @@ How TheaBBS is numbered and released (decision D-77).
 
 - **The programs** share one version, set once in the top `Cargo.toml` (`[workspace.package]`).
   While TheaBBS is alpha it is `0.MILESTONE.FIX`: **0.6.0** is the end of milestone M6,
-  **0.6.1** a fix to it, **0.7.0** the end of M7. **1.0.0** comes when the sysop calls
+  **0.6.1** a fix to it, **0.7.0** the end of M7. **1.0.0** comes when the admin calls
   TheaBBS stable. Between releases the version ends in `-dev` (`0.6.0-dev` is on its way to
   0.6.0). Every program answers `--version`, and the terminal tells the server its version
   when it calls.

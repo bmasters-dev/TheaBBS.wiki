@@ -5,7 +5,7 @@
 **Guides**
 
 - [Terminal Guide](Terminal-Guide)
-- [Sysop Guide](Sysop-Guide)
+- [Admin Guide](Admin-Guide)
 - [Configuration Guide](Configuration-Guide)
 - [Add on Guide](Add-on-Guide)
 
@@ -22,7 +22,7 @@
 - [End to End Encryption](End-to-End-Encryption)
 - [Add ons](Add-ons)
 - [Terminal Design](Terminal-Design)
-- [Sysop Design](Sysop-Design)
+- [Admin Design](Admin-Design)
 
 **Project**
 

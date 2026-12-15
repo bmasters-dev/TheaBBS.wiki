@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `6c12586`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `3032d2c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -65,6 +65,31 @@ The newest is first. While a version is being made, its notes collect under **Un
 - The add-on interface (still unreleased) says `visitor` for who is asking, a member's
   `username` and `admin`, `users-read.by-username`, `notify.visitor`, and the events
   `sign-in` and `sign-out`. Add-ons built for an earlier 0.7 test build must be rebuilt.
+- Everything the programs and the starter board say uses the new words: admin, username,
+  member (visitor where guests count), visit, sign in and out, chat request ("Ask the admin
+  to chat", "Invite someone to chat"), who's online, announcements, forum and connection.
+  The terminal's Sysop menu is the Admin menu. A new board's documents are `announcements`
+  and `admin`; on its main menu, News is key N and Sign out key S.
+- The database uses the new words too (migration 0032): `users.username` and `visits`,
+  `forums` (was `conferences`), `admin_messages`, `sign_in_attempts`, the allowance period
+  `visit` (was `call`; `user.allow.minutes.call` still reads), the permission scope `forum`,
+  the activity kinds `sign_in`, `sign_out`, `bad_sign_in`, `new_member`, `chat_request` and
+  `admin_chat_request` (`--kind login` still works), the settings `chat.hours`,
+  `board.new_member_template` and `board.reserved_usernames`, and the starter template
+  "new member". Updating a board renames all of these.
+- The source code uses the new words as well: types, functions, fields and comments say
+  admin, username, visitor, forum, connection, sign in and chat request. The protocol keeps
+  its old wire names, so a 0.6 terminal still talks to a newer server and the other way
+  around. Saved window sizes of the who's-online and admin windows carry over.
+- The guides and specifications use the new words. The admin guide is now [`guides/admin.md`](Admin-Guide)
+  (the wiki page "Admin Guide"), and the design notes [`docs/admin.md`](Admin-Design). The starter screens say
+  "first visit", the welcome post and the new `thea-server.toml` say forum, member and visit,
+  and the terminal's reconnect button says **Connect again**. The `hello` sample add-on's
+  value is `hello.sign_ins` (was `hello.logins`).
+
+### Fixed
+
+- `thea-conf` showed no forum-level permissions after the database update to 0032.
 
 ## [0.6.0] - 2026-12-14
 

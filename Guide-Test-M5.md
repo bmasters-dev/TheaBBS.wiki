@@ -1,9 +1,9 @@
-*This page is published from [`docs/tests/m5-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m5-guide-test.md) in the repository (commit `6c12586`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/tests/m5-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m5-guide-test.md) in the repository (commit `3032d2c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # End-of-M5 test session (D-46)
 
 Fable 5.2 at max effort worked through [`guides/terminal.md`](Terminal-Guide) and
-[`guides/sysop.md`](Sysop-Guide) on 2026-12-13 and 14, on a private test board, reading no
+[`guides/admin.md`](Admin-Guide) on 2026-12-13 and 14, on a private test board, reading no
 source code. It ran binaries built before D-60 to D-62, so statistics,
 moderation, earned credit and the moderation switch were left out. This is
 its report, kept as the list the fixes after it work from; `ISSUES.md`
