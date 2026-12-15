@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f8e27d6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `7499a94`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -9,6 +9,11 @@ The newest is first. While a version is being made, its notes collect under **Un
 ## [Unreleased]
 
 ### Added
+
+- **Add-ons, the first steps** (M7): add-ons are installed from a folder or a `.theaaddon`
+  file with `thea-conf`'s new Add-ons page or `thea-admin addon`, read out what they ask to
+  do, and run only once granted, in a sandbox, on the board's computer. New versions are
+  picked up without a restart. What add-ons can show callers comes next.
 
 - **Nightly backups**: a new scheduled job, on from the start, backs the board up every night
   at 04:00 and keeps the newest 7. The number kept, library files and the folder are set on

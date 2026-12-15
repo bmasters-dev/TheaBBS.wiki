@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `f8e27d6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `7499a94`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -227,3 +227,24 @@ now**.
   that folder too.
 - The two-step key, `keys/secret.key`, is never in a backup. Keep a copy
   of it somewhere apart, and copy backups off this computer now and then.
+
+## 12. Add-ons
+
+Games, forms and more, each in a sandbox that can do only what you
+grant it (the sysop guide, section 18).
+
+- **Install an add-on**: type the add-on's folder or its `.theaaddon`
+  file, or **Choose a file…**, then **Install**. A newer version
+  replaces the one installed.
+- Each add-on in the list shows its name and version, who made it, and
+  **It asks to:** what it wants to do, in words. Read that before you
+  grant it.
+- The line under it says how it is: **Off.**, **Waits for you to grant
+  it.**, **On.**, or why it isn't running.
+- **Grant what it asks** asks you once more, listing everything, then
+  grants it all. It is grayed out when there is nothing left to grant.
+- The **switch** turns it on or off; a running board follows within a
+  second.
+- **Settings** opens its own settings. Type a value and press Enter;
+  the add-on starts again with it.
+- **Remove…** deletes it, with its settings and everything it noted.

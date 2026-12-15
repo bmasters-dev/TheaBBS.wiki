@@ -1,4 +1,4 @@
-*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `f8e27d6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/sysop.md) in the repository (commit `7499a94`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS for the sysop: running the board and building screens (draft)
 
@@ -43,6 +43,10 @@ The board tidies up after itself, and backs itself up. Six jobs run on their own
 | Back up the board | Makes a backup as **Back up now** does and keeps the newest (7; section 2a) | daily at 04:00 |
 
 On `thea-conf`'s **Scheduled jobs** page each job has an on/off switch, its timetable (hourly, daily, weekly on a day, or monthly on a day from 1 to 28, at a time), when it runs next, how its last run went, and **Run now**. The same from the command line: `thea-admin job list`, `job on|off <job>`, `job at <job> daily at 03:15`, `job run <job>`. A job that was due while the board was stopped runs once when it starts. Every run writes a line in the activity log.
+
+## 2b2. Add-ons
+
+Add-ons ([`addons.md`](Add-ons), D-80) are installed into the board's `addons/` folder (`paths.addons`) with `thea-conf`'s **Add-ons** page or `thea-admin addon install`, from a folder or a `.theaaddon` file (a zip of the folder). Installing checks the add-on by loading it and lists what it asks to do in words; a new add-on is off with nothing granted. Granting gives it everything its `addon.toml` asks for; a running board starts what is on and granted within a second, one thread per add-on, and keeps it in step with the table `addons` and the folder. A new version waits until nobody has its window open, and one asking for more waits for a new grant while the old one runs on. Settings, and the notes an add-on keeps for the board and for members, are in the database (migration 0028); a member's notes go with the member.
 
 ## 2c. Profile fields
 
