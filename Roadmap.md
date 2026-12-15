@@ -1,8 +1,10 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `e0f9251`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `adc41ba`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
 Status: draft, 2026-12-13. A proposed order of work. Each milestone ends with something you can run and see. Nothing is scheduled by date.
+
+TheaBBS is for **small hobby boards** run on the admin's own computer, not for companies with network administrators (D-89): the board runs only while the admin has it open, and nothing of it starts or runs on its own. Every milestone stays in that range.
 
 | # | Milestone | You can… | Main pieces |
 |---|---|---|---|

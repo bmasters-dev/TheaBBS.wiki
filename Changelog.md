@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `e0f9251`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `adc41ba`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -11,7 +11,8 @@ The newest is first. While a version is being made, its notes collect under **Un
 ### Added
 
 - **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
-  board, as a hardened systemd service, with `thea-conf`, `thea-admin` and `sudo
+  board, which runs in a sandbox only while its window, **TheaBBS Board**, is open: nothing
+  starts with the computer (D-89); with `thea-conf`, `thea-admin` and `sudo
   theabbs-setup` to make the board or move one in with `--from`) and `theabbs-terminal`
   (which adds the package source itself, so a downloaded `.deb` keeps itself up to date,
   D-87), a one-line `install.sh`, and `scripts/apt-repo.sh` a signed package source for GitHub Pages, which
@@ -24,6 +25,9 @@ The newest is first. While a version is being made, its notes collect under **Un
   Closing that window stops the board cleanly and closes every TheaBBS program the launcher
   opened; the menu can be closed and opened again freely, and "Restart" keeps the terminals
   open. `thea-server` now stops cleanly on a hang-up (its window closing), as on Ctrl+C.
+- Jobs run only inside the running board. **Run now** in `thea-conf` and `thea-admin job
+  run` ask the board to run the job (built-in jobs included), and are refused while the board
+  is stopped, instead of running it themselves.
 - Every program makes new files readable and writable by their group and closed to others
   (umask 007). A board's private files (the database, keys, backups) stay their owner's
   alone, except in a board folder shared with a group (set-group-ID, as the packaged board

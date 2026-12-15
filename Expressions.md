@@ -1,4 +1,4 @@
-*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/expressions.md) in the repository (commit `e0f9251`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/expressions.md) in the repository (commit `adc41ba`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS expression language (draft)
 

@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `e0f9251`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `adc41ba`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M8 work plan: ready to live with
 
@@ -97,6 +97,12 @@ firewall rule (D-86).
   attaches them to the GitHub release.
 
 ## 8.2 The service
+
+*Replaced by D-89: no system service. The board runs only in its window (`theabbs-board`),
+inside the same sandbox, given to `systemd-run --user --pty` from
+`packaging/board/sandbox.conf`. Tried here: the server runs sandboxed, its log shows in the
+window, and closing the window stops it cleanly. What follows is the first plan, kept as
+written.*
 
 - `theabbs.service`: runs `thea-server` as `theabbs`, restarts on failure, logs to the
   journal, waits for the network.
