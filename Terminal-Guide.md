@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `0d176e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `3ec7f2b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -139,9 +139,13 @@ the sysop to turn it off for you: you can't turn it off yourself.
   A button for one may open it in a **window of its own**, titled with
   its name; on the starter board that is the **Games corner** (section
   15). Several callers can have the same add-on open at once and see
-  each other's moves. Close its window like any other. If the sysop has
-  one switched off, or it stops working, it says "That is not working
-  just now" and any window it had open closes. Add-on windows need this
+  each other's moves. Close its window like any other. Pressing a button
+  for one that is switched off says "That is not running on this board
+  just now." If the sysop switches it off while its window is open, the
+  window closes with a notice saying so; if it stops working, the window
+  closes with "… stopped working. Please try again in a minute." Notices
+  from an add-on start with its name ("Trivia: Bob won …"), and when one
+  gives or takes credits you get a notice with the reason. Add-on windows need this
   version of the terminal or later; an older one is told to update.
 
 **Time on the board.** A board can limit how long you are on: per call,
