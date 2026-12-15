@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `90dc7fd`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `846da84`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -31,6 +31,7 @@ Settled since: packages are `.deb` only (**D-82**), from one signed package sour
 3. **Where the terminal's updates come from.** D-11 decided that boards never send programs to callers, and that still looks right: a caller visits many boards, anyone can run one, and a board that could push a program would let one hacked board put software on every caller's computer. Recommended instead: the terminal fetches its own updates, signed, from the project's releases, and asks before installing. A board that needs a newer terminal already says so (`min_terminal`, protocol versions), and the terminal then offers its update right there. Protocol versions keep old and new terminals and boards talking ([`protocol.md`](Protocol) §4). This would change D-11 from "no self-updater" to "a signed self-updater from the project, never from a board".
 4. **Installing the terminal.** On Linux the `.deb` (D-82), which the desktop's software center can open with a double click; on Windows an installer. Callers are not expected to use a command line.
 5. **Signing.** Whose key signs releases, and where it is kept: the user's to hold, off the build machine.
+6. **The walled garden (D-84).** A board with it on never checks for updates; `thea-conf` says why and how to update by hand.
 
 ### M10: questions to settle before it starts
 
