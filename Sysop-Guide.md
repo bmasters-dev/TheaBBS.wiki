@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `92ed21f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `f00d3bb`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 
@@ -949,8 +949,13 @@ thea-admin addon remove <name>
 - **remove** deletes its files, its settings and everything it noted,
   for the board and for members.
 - Everything an add-on does that you would want to know about (credits
-  given, flags set, starting and stopping) is in the activity log, under
-  `addon` or `credit`.
+  given, flags set, letters sent, starting and stopping) is in the
+  activity log, under `addon` or `credit`. An add-on gives or takes at
+  most 1,000,000 credits at a time, and never takes a balance below
+  nothing.
+- An add-on allowed to send callers to screens (`screens.navigate`)
+  can't send them to the login screens or to `out_of_time`, and moves
+  only callers who are logged in.
 - **Events**: an add-on can ask to hear what members do: log in and
   off, join, upload, download, post (the conference and topic), get
   mail, talk in a chat room, have a flag changed or credits given. It
