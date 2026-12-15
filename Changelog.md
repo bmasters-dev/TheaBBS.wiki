@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `ae2e77d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `e7ceae2`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -47,7 +47,12 @@ The newest is first. While a version is being made, its notes collect under **Un
   group, groups fold away, and an eye and a lock hide an item on the builder's canvas or keep the
   mouse off it. With nothing selected, the panel changes the screen's own settings. Points of
   lines, polygons, curves and arcs have handles of their own (double-click adds or removes one),
-  gaps to the neighbors show while dragging, space+drag pans, and the rulers stay in view. Changes save by themselves, with undo and redo.
+  gaps to the neighbors show while dragging, space+drag pans, and the rulers stay in view. Changes save by themselves, with undo and redo. **Publish** checks a draft
+  against the board and puts it live in one step; the last 20 versions of each screen are kept
+  in `screen-history/`, listed with what changed and a picture, and any can be put back as a
+  draft. A draft can be published at a set time (by the board, while it's open; a time missed
+  while it was closed is caught up when it opens) or thrown away. The activity log has a new
+  kind, **screen**, for these.
 - **`thea-admin screen pack`, `screen unpack` and `screen check`** (M10): a screen turns into one
   file or a folder in place, and every screen (or one) is checked against the board.
 - **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
