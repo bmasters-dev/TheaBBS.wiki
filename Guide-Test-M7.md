@@ -1,4 +1,4 @@
-*This page is published from [`docs/tests/m7-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m7-guide-test.md) in the repository (commit `6017718`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/tests/m7-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m7-guide-test.md) in the repository (commit `d97ed51`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # End-of-M7 test session (D-46)
 

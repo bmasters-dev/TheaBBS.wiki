@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `6017718`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `d97ed51`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the admin, when you are back at the machine
 
@@ -14,6 +14,9 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   saved to a USB stick that then lives in a drawer, and a signing
   subkey left in `~/TheaBBS_Secrets`. Have a USB stick ready, and pick
   a passphrase you will keep somewhere safe; nobody can recover it.
+  (Claude then commits the *public* half as `packaging/apt/theabbs.asc`,
+  which the terminal package carries; until then the packages build
+  only with a test key.)
 - [ ] **For M8: building for the Raspberry Pi (arm64, D-86 question
   4).** The packages for ordinary PCs build here already. For arm64,
   the programs have to be linked against the arm64 versions of GTK and

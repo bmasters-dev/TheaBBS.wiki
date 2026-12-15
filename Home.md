@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `6017718`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `d97ed51`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -45,6 +45,16 @@ Licensed under the [Apache License 2.0](https://github.com/bmasters-dev/TheaBBS/
 | `guides/` | The members' and the admin's guides |
 | `docs/` | Specifications. Start with [`docs/README.md`](Specifications); every decision is in [`docs/DECISIONS.md`](Decisions) |
 | `scripts/check.sh` | Everything a change must pass |
+
+## Install
+
+From 0.8 on, on Debian 13 (amd64, or arm64 such as a Raspberry Pi 4 or 5). To run a board:
+
+    curl -fsSL https://bmasters-dev.github.io/TheaBBS/install.sh | sudo bash
+
+To visit boards, download `theabbs-terminal` from the
+[latest release](https://github.com/bmasters-dev/TheaBBS/releases/latest) and open it. Either
+way, TheaBBS then updates with your other packages. The admin guide, section 1, has the details.
 
 ## Build
 
