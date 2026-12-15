@@ -1,4 +1,4 @@
-*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `7499a94`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `b4275ec`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS add-ons (draft)
 
@@ -68,6 +68,8 @@ The host exposes functions grouped into **capabilities**. An add-on's manifest d
 There is no general file system or network access.
 
 **Items an add-on draws** (in its window or through `Generated`) carry only `Callback(name)` actions, which hand the click back to the add-on, plus `Goto`, `Back` and `Home` if it holds `screens.navigate`. The server rejects any other action in add-on items. An add-on that wants to set a flag or apply a template calls the host function, and the capability check applies there. Without this rule an add-on could hand out flags through a button.
+
+**Windows** (M7 step 7.2): a caller's window on an add-on is an `AddOn` slot ([`protocol.md`](Protocol) §6). The add-on knows each caller by a session number (their node) and draws a whole screen in the board's format with `ui.show(session, screen)`; the screen is checked against the rule above when drawn, then resolved for that caller like any screen (placeholders and `If` see the caller's facts). Menus, timers, `Include`, `Generated`, pictures and sounds are refused for now; the add-on's `tick`, once a second while any window is open, takes the place of timers. Since one instance serves everybody, drawing in another caller's window is how a game shows a move to the other players.
 
 ### 4.1 Interface draft
 
