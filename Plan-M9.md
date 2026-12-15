@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `c94fa3f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `aee3c62`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M9 work plan: easy to install, easy to keep up to date
 
@@ -82,3 +82,7 @@ Windows ("Whenever"); reaching a board without port forwarding (an idea in the r
 
 - The admin guide's install and update chapter; the terminal guide's install chapter (done
   in M8 and 9.1). A test session from the guides (D-46), on the VM, with M8's.
+- **Guides done** (2026-12-15): the admin guide has an **Updates** section (notices,
+  what's new, undoing, turning updates off); the setup's questions described as they are.
+  **The VM test session waits for the VM** (FOR-YOU.md); the work goes on to M10 meanwhile,
+  and M9 closes when that session has passed.
