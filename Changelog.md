@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f00d3bb`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `2b87ea3`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -23,6 +23,11 @@ The newest is first. While a version is being made, its notes collect under **Un
   `thea-admin job`. What add-ons change on the board (flags, credits, letters) is in the
   activity log; they give or take at most 1,000,000 credits at a time, and can't send callers
   to the login screens or keep them on the out-of-time screen.
+
+- **Two sample add-ons**: **Trivia**, a game for everyone on at once with credits for the
+  winner, and a **Poll** the sysop sets up. A new board has both installed but off; once
+  granted, members with the games corner on reach them from the main menu. A new guide,
+  *Writing add-ons*, is for people who make their own.
 
 - **Nightly backups**: a new scheduled job, on from the start, backs the board up every night
   at 04:00 and keeps the newest 7. The number kept, library files and the folder are set on
