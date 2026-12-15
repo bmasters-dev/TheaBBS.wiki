@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m3.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m3.md) in the repository (commit `adc41ba`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m3.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m3.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M3 work plan: who you are
 
