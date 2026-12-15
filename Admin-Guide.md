@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `8c39873`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `05eb826`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -1258,8 +1258,7 @@ stopped while you work.
   selected, ready to change: place and size, words, colors (type a
   name such as `gold` or `#ffcc00`, or pick from the swatch), fonts,
   pictures and icons from the screen's files (or **Add…** a new
-  one), what a button does (one action a line, such as `Back` or
-  `Go("games")`), and conditions, checked as you type, with a short
+  one), what a button does, and conditions, checked as you type, with a short
   note in red when something isn't right. Rest the pointer on a
   name for what it means. Select several items to change what they
   share at once; settings that differ say "(they differ)". **As
@@ -1268,6 +1267,32 @@ stopped while you work.
   Each change is one step for undo, however many times you clicked
   the same arrows. Click the canvas, or the gray around it, to give
   the keys back to the screen.
+- **What it does** (for a button or hotspot) is easiest with
+  **Choose…** beside it. It lists the steps the button takes, in
+  plain words ("Opens the screen games"); **Add a step…** shows
+  every kind of step under headings (going places, telling and
+  asking, flags, the board's windows, files, and points, add-ons and
+  forms), and once you choose one it asks only for what that step
+  needs, with the board's own screens, flags, forums, chat rooms,
+  libraries, documents, add-ons, sounds and templates in a list
+  beside each box. **It will:** says what the step does before you
+  press OK. **Ask yes or no first** and **Only if…** take steps of
+  their own for each answer. The box itself still takes the steps
+  typed as screen format, one a line, such as `Goto("games")` or
+  `Back`. (**Look when pointed at** and **Look when pressed** are
+  how the button looks, not what it does.)
+- Other fields that take screen format have a **Choose…** of their
+  own. The two looks offer lighter, darker, a line round it or a
+  wash of color (with a color picker). **Kind of field** offers a line
+  of text, several lines, a password, a number (smallest and
+  largest), a check box or a choice from a list (one choice a line).
+  **Shown when**, for a condition group, builds the condition from
+  tests: one of the member's flags, a fact (such as "the member is
+  approved" or "there is new mail") or a value compared (such as
+  "the member's visits is over 10"), all of which must hold or any
+  one. **Reads:** says the condition in words, under the screen
+  format it makes. A condition joined both ways, or with brackets, is
+  more than the helper shows: type it in the box instead.
 - **Items** lists everything in drawing order (lower in the list is
   drawn on top). Drag a row to a new place, or onto a condition
   group's **then** or **else**, to put it inside; select several and
