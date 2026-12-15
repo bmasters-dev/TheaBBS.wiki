@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f268bee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -46,6 +46,22 @@ The newest is first. While a version is being made, its notes collect under **Un
   at 04:00 and keeps the newest 7. The number kept, library files and the folder are set on
   `thea-conf`'s Backups page or with `thea-admin backup keep|library-files|folder`, and
   `thea-admin backup schedule` says what it does. Backups made by hand are never deleted.
+
+### Changed
+
+- **Modern words** (D-83): the names screens, permissions and jobs use now say `admin`,
+  `username`, `visits`, `new_member` and `connection`: `{user.username}`, `user.visits`,
+  `user.first_visit_at`, `user.last_visit_at`, `session.new_member`, `session.connection`,
+  `{bbs.admin}`, `bbs.admin_available`, `bbs.visits_today`, and the flag `admin`. The old
+  names still work and read as the new ones (`expressions.md` §3.6). Updating a board
+  renames its stored `sysop` flag to `admin`.
+- The built-in screens are `sign_in`, `sign_out`, `new_member` and `whos_online` (and their
+  form handlers `sign_in` and `new_member`); the actions `WhosOnline`, `ChatWithAdmin`,
+  `ChatWithMember` and `SignOut`; `OpenForums(forum: …)`. In `thea-server.toml` the admin's
+  name is `admin =`. `thea-admin` says `--admin`, `--forum`, `forum`, `usernames`,
+  `chat-hours`, `admin-messages` and `two-step admins`; a profile field is shown to
+  `admins`. The old names all still work, and a board's `login.screen` stays its sign-in
+  screen (`screen-format.md` §11).
 
 ## [0.6.0] - 2026-12-14
 

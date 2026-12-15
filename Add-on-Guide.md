@@ -1,4 +1,4 @@
-*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `f268bee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Writing add-ons
 
@@ -226,7 +226,7 @@ The `canvas` is the drawing's own size in units (100 to 4000 each way):
 the window opens at 720 × 480 points, or the size the member last gave
 it, and the drawing is scaled to fit, keeping its shape. Rust's `{:?}`
 writes a string the way RON reads it. The board resolves
-the screen for each caller, so placeholders such as `{user.handle}` and
+the screen for each caller, so placeholders such as `{user.username}` and
 `If` work in it.
 
 **The item rule.** Buttons an add-on draws may only use `Callback(name)`,
@@ -244,7 +244,7 @@ trivia shows a question to all its players at once.
 
 - **Values**: `{trivia.points}` in text, `trivia.points > 100` in
   conditions. A value you have no answer for (`None`) is blank.
-- **Functions**: `trivia.rank(user.handle)`.
+- **Functions**: `trivia.rank(user.username)`.
 - **Generated items**: `Generated(plugin: "poll", args: "1030 270 780")`
   puts the items `generate` returns (a RON list) on the screen. They
   follow the item rule; each `Callback` comes back to your window hook's

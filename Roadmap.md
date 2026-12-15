@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `f268bee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -40,6 +40,8 @@ Settled since: packages are `.deb` only (**D-82**), from one signed package sour
 3. **What the web windows are built with**: plain HTML, or the same Rust code drawn on a canvas.
 4. **Which browsers**: probably the current Firefox, Chrome-family and Safari, and phones if the screens can fit them.
 
+Decided 2026-12-14 (asked for by the user): **the admin can switch the web way in off.** Off, a browser sees only the board's welcome and how to download the terminal. On, it sees everything the web terminal can do, and a way to download the terminal too. Where that link goes is up to the admin: on the welcome screen, or, for anyone not in the terminal, in the sign-in menu. A `client.web` fact (true in a browser) lets a screen show it only there.
+
 ### Near the end: the showcase
 
 Asked for on 2026-12-14. Before TheaBBS goes out widely, design eye-catching demo screens together: a set that shows what the screen format can do, with pictures made with Flux.3, then screenshots of them in the README and on the GitHub page. To settle when it starts: which Flux.3 model and whether its licence lets its pictures ship in an Apache 2.0 repository and on boards; whether the demo screens become the starter board's (`starter/gen_starter.py` is out of date with the hand-edited screens, so that needs sorting first); and what the screenshots show.
@@ -61,7 +63,7 @@ What add-ons need for it, each its own capability the sysop grants: outgoing `ht
 
 ### Later: other languages, the way Leah does it
 
-Asked for on 2026-12-14; a to-do, not a milestone (issue #105). Modeled on the Leah app (`~/Leah_Dev`, `src/userlang.rs` and its spec's "The user's language"):
+Asked for on 2026-12-14; a to-do, not a milestone (issue #105). Modeled on the Leah app (its `src/userlang.rs` and its spec's "The user's language"):
 
 - **The language comes from the desktop** for the programs people run there (`thea-term`, `thea-conf`): `LC_ALL`, `LC_MESSAGES`, then `LANG`, with `C` or nothing counting as `en-US`, and a setting to choose another.
 - **Translations as gettext files** (`.po`, one per language), so translators use the usual tools; English stays the text in the code, and a missing translation falls back to it.

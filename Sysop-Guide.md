@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `f268bee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 
@@ -52,7 +52,7 @@ call them by name alone: either copy them to a folder on your `PATH`
 
 ```
 thea-admin init ~/myboard --name "Harbor Light BBS"
-thea-admin --config ~/myboard user create Sam --sysop
+thea-admin --config ~/myboard user create Sam --admin
 thea-server ~/myboard
 ```
 
@@ -62,7 +62,7 @@ thea-server ~/myboard
   **Lobby** and **Games room** chat rooms. It prints the board's **key**:
   publish it where your callers can check it, since their terminals show
   it in their board list.
-- `user create … --sysop` asks for the password twice and makes your
+- `user create … --admin` asks for the password twice and makes your
   account. The board's first sysop account also posts a **welcome topic**
   in General, signed by you, for the first callers to answer.
 - `thea-server` runs the board in the foreground and logs to the window it
@@ -95,7 +95,7 @@ a second. Changes to `thea-server.toml` itself need `thea-server` restarted.
 ```
 [board]
 name = "Harbor Light BBS"   # {bbs.name} on screens
-sysop = "Sysop"             # {bbs.sysop}: the name callers know you by
+admin = "Admin"             # {bbs.admin}: the name callers know you by
 
 [server]
 listen = ["0.0.0.0:28800"]  # addresses and ports to listen on
@@ -165,9 +165,9 @@ stop_for_uploads = true     # the clock stops while a caller uploads
 thea-admin access [local | internet]
 thea-admin join [open | approval | invite | closed]
 thea-admin guests [on | off]
-thea-admin two-step [none | sysops | everyone]
+thea-admin two-step [none | admins | everyone]
 thea-admin locked [gray | hide]
-thea-admin handles [reserve | allow <handle>]
+thea-admin usernames [reserve | allow <handle>]
 ```
 
 Each command with no value after it shows the current setting.
@@ -207,7 +207,7 @@ Each command with no value after it shows the current setting.
 
 ```
 thea-admin user list [<search>]
-thea-admin user create <handle> [--sysop]
+thea-admin user create <handle> [--admin]
 thea-admin user password <handle>
 thea-admin user show <handle>
 thea-admin user flag <handle> +<flag> -<flag> ...
@@ -424,16 +424,16 @@ thea-admin flag define <name> [--description <text>] [--screen-settable] [--ever
 
 ```
 thea-admin permission [list]
-thea-admin permission set <permission> <expression> [--conference <name>]
-thea-admin permission clear <permission> [--conference <name>]
-thea-admin conference [list]
-thea-admin conference create <name> <title> [--description <text>]
-thea-admin conference rename <name> <title> [--description <text>]
-thea-admin conference order <name> <name> ...
+thea-admin permission set <permission> <expression> [--forum <name>]
+thea-admin permission clear <permission> [--forum <name>]
+thea-admin forum [list]
+thea-admin forum create <name> <title> [--description <text>]
+thea-admin forum rename <name> <title> [--description <text>]
+thea-admin forum order <name> <name> ...
 ```
 
 - A permission is a **condition**: `sysop`, `sysop or cosysop`,
-  `flag.games`, `user.calls >= 10` and so on (see
+  `flag.games`, `user.visits >= 10` and so on (see
   [`docs/expressions.md`](Expressions)).
 - The admin powers (`admin.users`, `admin.files`, `admin.forums`,
   `admin.screens`, `admin.settings`, `admin.chat`, `admin.monitor`) are
@@ -448,10 +448,10 @@ thea-admin conference order <name> <name> ...
 - For one conference: `read`, `write`, `add_topic`, `delete_own` and
   `delete_any`. A caller who may not `read` a conference never sees it.
   If `write` and `add_topic` aren't set, they follow `read`. So
-  `permission set read sysop --conference staff` makes a staff-only room,
+  `permission set read sysop --forum staff` makes a staff-only room,
   and closes the conference's file libraries too (section 8).
 - A conference's **name** is what screens use
-  (`OpenForums(conference: "main", …)`); its **title** is what callers
+  (`OpenForums(forum: "main", …)`); its **title** is what callers
   see. The starter board's forums screen opens `main` (General). A new
   conference shows up by itself in the forum window's list of
   conferences, for everyone who may read it.
@@ -460,7 +460,7 @@ thea-admin conference order <name> <name> ...
 
 ```
 thea-admin library [list]
-thea-admin library create <name> <title> [--conference <name>] [--folder <path>]
+thea-admin library create <name> <title> [--forum <name>] [--folder <path>]
     [--description <text>] [--writable yes|no] [--view details|thumbnails]
 thea-admin library set <name> [--title <text>] [--description <text>] [--folder <path>]
     [--writable yes|no] [--view details|thumbnails]
@@ -481,8 +481,8 @@ thea-admin file remove <library> <name>
   a welcome note and a picture) and **Uploads** (`uploads`, which callers
   may upload to).
 - Libraries belong to a forum **conference** (`main` unless
-  `--conference` says otherwise). A screen opens the libraries of one
-  conference: `OpenLibraries(conference: "main", title: "Main
+  `--forum` says otherwise). A screen opens the libraries of one
+  conference: `OpenLibraries(forum: "main", title: "Main
   libraries")`. A new library shows up there by itself.
 - To add files, copy them into the folder and run `library scan`: new
   files come in approved, changed ones are checked again, and ones that
@@ -546,10 +546,10 @@ thea-admin file remove <library> <name>
   uploader and moderators see those); `replace` lets them replace or
   delete files (closed until set). `library show` lists them under "who
   may", apart from the library's own settings.
-- **Another conference.** `--conference <name>` puts a library in another
+- **Another conference.** `--forum <name>` puts a library in another
   conference. Screens open one conference's libraries at a time, and the
   starter files screen opens `main`'s: add a button with
-  `OpenLibraries(conference: "<name>", ...)` for another (callers' **New
+  `OpenLibraries(forum: "<name>", ...)` for another (callers' **New
   files** and Search cover every conference they may see anyway).
 - How much callers may download, stream and view is set per template
   (section 6).
@@ -592,8 +592,8 @@ thea-admin room create <name> <title> [--topic <text>]
 thea-admin room topic <name> <text>
 thea-admin room access <name> <expression | everyone>
 thea-admin room log <name> on|off
-thea-admin paging-hours [always | never | <from>-<to>]
-thea-admin sysop-messages [delete <number>]
+thea-admin chat-hours [always | never | <from>-<to>]
+thea-admin admin-messages [delete <number>]
 thea-admin broadcast "<text>" [--to <handle>]
 ```
 
@@ -607,7 +607,7 @@ thea-admin broadcast "<text>" [--to <handle>]
 - **Paging hours**, such as `18:00-23:00` in the board's time zone,
   decide when **Page the sysop** rings. Outside them, or when no one
   holding `admin.chat` is on, callers may leave a message instead. You
-  read those messages with `sysop-messages`, and they also arrive as
+  read those messages with `admin-messages`, and they also arrive as
   system mail to everyone with the `sysop` flag.
 - **Broadcast** shows a notice to everyone who is on, or to one member
   with `--to`. Callers who come later don't see it.
@@ -652,8 +652,8 @@ thea-admin doc check
 
 - Write a document in Markdown and `doc import` it. Headings, bold,
   italic, lists, quotes, links, tables and pictures all carry over.
-- Placeholders such as `{bbs.name}`, `{user.handle}` and
-  `{user.calls:thousands}` are filled in for each caller.
+- Placeholders such as `{bbs.name}`, `{user.username}` and
+  `{user.visits:thousands}` are filled in for each caller.
 - A **folder** of documents, such as `documents/bulletins/`, takes the
   place of the single document of that name (`bulletins.rtext` is then
   not used). It shows one of its documents at random each time it is
@@ -692,7 +692,7 @@ from (`starter/README.md` lists them).
   screens** page lists the same. (`thea-view` sees only the screens
   folder, so it can't tell.)
 - Screen actions open the windows: `OpenForums`, `Chat("lobby")`,
-  `Mail`, `WriteMail("{bbs.sysop}")`, `WhoIsOn`, `PageUser`, `Page`,
+  `Mail`, `WriteMail("{bbs.admin}")`, `WhosOnline`, `ChatWithMember`, `ChatWithAdmin`,
   `Document`, `OpenLibraries`, `Upload("uploads")`, `Search`,
   `Transfers`, and so on.
 - **Tooltips.** Give a button a `tip` and it shows when the mouse rests
@@ -700,12 +700,12 @@ from (`starter/README.md` lists them).
   button style, the invisible `Hotspot` over part of a picture included:
   `Button(rect: (150, 180, 160, 120), style: Hotspot, tip: "The tavern",
   actions: [Chat("lobby")])`. Tips can hold placeholders, such as
-  `tip: "Ask {bbs.sysop} to chat"`. Menu bar entries take a `tip` too.
+  `tip: "Ask {bbs.admin} to chat"`. Menu bar entries take a `tip` too.
 - **Add-ons on screens** (section 18). A button with
   `Plugin(name: "trivia")` opens the add-on's window. An add-on's values
   go in text and conditions like the board's own: `{trivia.points}`,
   `If(when: "poll.voted", ...)`, and its functions in conditions, as
-  `hello.shout(user.handle) == "HI"` (text can't call a function, and the
+  `hello.shout(user.username) == "HI"` (text can't call a function, and the
   check says so); `thea-admin addon show <name>` lists them.
   `Generated(plugin: "poll", args: "...")` puts items the add-on makes
   for each caller on the screen, and `Submit(to: "poll")` sends a form
