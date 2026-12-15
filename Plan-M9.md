@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M9 work plan: easy to install, easy to keep up to date
 
@@ -51,6 +51,11 @@ Windows ("Whenever"); reaching a board without port forwarding (an idea in the r
 
 - Each program carries the changelog of its own version. `thea-conf` remembers the last
   version it showed, and when it opens on a newer one shows what changed since, once.
+- **Done** (`crates/thea-conf/src/whats_new.rs`): the changelog is built into `thea-conf`;
+  the last version shown is kept per user in `~/.config/theabbs/thea-conf-last-version`.
+  The first run ever shows nothing (there's no earlier version to compare with). A
+  **What's new** button shows this version's notes again. Tried on Xvfb: shown on the first
+  open after going from 0.7.0, not on the next.
 
 ## 9.4 Undoing a bad update
 

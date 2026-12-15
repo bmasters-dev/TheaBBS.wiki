@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -116,6 +116,9 @@ Upgrades are safe: before a new version is unpacked, the package makes
 a backup of the board (section 14), and refuses to go on if it can't.
 If the board is open during an update, it goes on with the old version
 until you close its window and open it again.
+The next time you open `thea-conf` after an update, it shows what
+changed in the new version, once; **What's new** at the top right shows
+it again.
 `sudo apt remove theabbs` keeps the board;
 `sudo apt purge theabbs` deletes the board as well, backups and all, so
 copy the backups somewhere else first.

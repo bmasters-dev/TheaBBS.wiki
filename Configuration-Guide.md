@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -16,6 +16,9 @@ command for it. This guide says where to find it in the window.
   `thea-server.toml`). With no folder, it opens the board it had last
   time, or asks for one.
 - **Open board…** (top left) switches to another board folder.
+- **What's new** (top right) shows what changed in this version of
+  TheaBBS. After an update it opens by itself, once, the first time you
+  open `thea-conf`, with every change since the version you had.
 
 `thea-conf` runs on the board's own computer and works on the board's
 files directly. The board may be running or stopped: **changes reach a

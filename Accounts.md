@@ -1,4 +1,4 @@
-*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/accounts.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/accounts.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS accounts, security and limits (draft)
 

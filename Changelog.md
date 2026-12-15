@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `41952e0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `bbb08b7`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -13,6 +13,9 @@ The newest is first. While a version is being made, its notes collect under **Un
 - **Update notices** (M9, D-90): when a newer TheaBBS is installed while the board is open, the
   board says, once, to close it and open it again: in its window, to admins signed in, in the
   activity log, and as a bar in `thea-conf`. TheaBBS never looks for updates itself.
+- **What's new** (M9): `thea-conf` carries the changelog of its own version. The first time
+  it opens after an update it shows what changed since the version you had, once; the
+  **What's new** button shows this version's changes again.
 - **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
   board, which runs in a sandbox only while its window, **TheaBBS Board**, is open: nothing
   starts with the computer (D-89); with `thea-conf`, `thea-admin` and `sudo
