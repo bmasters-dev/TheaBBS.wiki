@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `05eb826`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -62,7 +62,12 @@ The newest is first. While a version is being made, its notes collect under **Un
   forums, rooms, documents, add-ons and sounds offered for each; the look fields are now
   **Look when pointed at** and **Look when pressed**. The looks, **Kind of field** and a
   condition's **Shown when** have a **Choose…** of their own: looks and field kinds from a list,
-  conditions built from tests (a flag, a fact, a value compared) and read back in words.
+  conditions built from tests (a flag, a fact, a value compared) and read back in words. A
+  screen's **Menu bar** and **Timers** have one as well: the menus as an indented list to add
+  menus, items, lines, submenus and "only when" groups to, and timers in words.
+  **Delete the screen…** takes a screen off the board after asking, naming the screens that
+  lead to it; the screens the board needs can't be deleted, and the published versions are
+  kept, so a deleted screen can be put back.
   A **screen reader check** lists buttons and fields without words and pictures without alt
   text (publishing waits until there are none) and text hard to read; the Tab order shows as
   numbers on the canvas and is set by clicking the items in turn.

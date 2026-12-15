@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `05eb826`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -1293,6 +1293,16 @@ stopped while you work.
   one. **Reads:** says the condition in words, under the screen
   format it makes. A condition joined both ways, or with brackets, is
   more than the helper shows: type it in the box instead.
+- With nothing selected, the screen's **Menu bar** and **Timers**
+  have a **Choose…** too. The menu bar shows as an indented list:
+  each menu, its items (with what they do in words), lines and
+  submenus, and **only when** groups with their **Otherwise:**.
+  Choose a menu and **Add an item…** to put one at its end, or
+  choose an item to add after it; **Add a menu…** with a menu (or
+  nothing) chosen adds one to the bar. An item has its words, a tip
+  and its steps, chosen as for a button. Each timer is a number of
+  seconds and the steps it takes then, such as "After 5 seconds:
+  opens the screen welcome".
 - **Items** lists everything in drawing order (lower in the list is
   drawn on top). Drag a row to a new place, or onto a condition
   group's **then** or **else**, to put it inside; select several and
@@ -1367,8 +1377,18 @@ work and when you close it. Ctrl+Z and Ctrl+Shift+Z undo and redo.
   time** keeps it a draft.
 - **Throw the draft away…** goes back to the published screen (a
   screen never published is deleted).
-- The activity log (kind **screen**) records each publish, put back
-  and set time.
+- **Delete the screen…** takes the open screen off the board. It asks
+  first, and names the screens whose buttons, menus or timers lead to
+  it: they would lead nowhere until you change them. The screens the
+  board can't do without can't be deleted: the home screen, the ones
+  shown before signing in (`sign_in`, `new_member`, `totp`,
+  `totp_setup`, `change_password`), `welcome`, `out_of_time`,
+  `missing` and `error`. Change those instead. The published versions
+  stay in `screen-history/`: to put a deleted screen back, make a new
+  screen with the same name, then **Versions published…** → **Put it
+  back as a draft**, and publish it.
+- The activity log (kind **screen**) records each publish, put back,
+  set time and deletion.
 
 ### Seeing it as members will
 
