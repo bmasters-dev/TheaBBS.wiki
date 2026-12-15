@@ -1,4 +1,4 @@
-*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `a389862`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/releasing.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/releasing.md) in the repository (commit `b98a40e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Versions and releases
 
