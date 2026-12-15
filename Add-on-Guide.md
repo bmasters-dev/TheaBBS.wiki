@@ -1,4 +1,4 @@
-*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `f268bee`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `6c12586`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Writing add-ons
 
@@ -155,8 +155,9 @@ restart goes in storage.
 | `events` | `happened` when members log in or off, join, post, upload, download, get mail, chat, or have a flag or credits changed; needs `events` in `capabilities` | keeping track |
 | `scheduled` | `run` for each job when it is due | nightly work |
 
-A caller is a session number (their node on the board) and, unless they
-are a guest, a member: number, handle, and whether they are a sysop.
+A visitor is a session number (their connection to the board) and,
+unless they are a guest, a member: number, username, and whether they
+are an admin.
 
 Events never carry what a letter or chat line says, or who sent a
 letter. Only members' own actions make them, never another add-on's or
@@ -190,7 +191,7 @@ the sysop's (a flag set with `thea-admin` makes none).
 |---|---|
 | `log`, `clock`, `storage` | Always granted: write to the server log and the activity log; read the time and the board's time zone; keep notes, for the board and for each member |
 | `ui` | Draw in its own windows |
-| `users.read` | Look members up by number or handle |
+| `users.read` | Look members up by number or username (`by-username`) |
 | `users.flags` | Read members' flags; set and clear the ones `flags` lists in `addon.toml`, never `sysop` |
 | `users.credits` | Read balances; give or take credits, with a reason the member sees |
 | `mail.send` | Send board mail to a member, signed with the add-on's title |
