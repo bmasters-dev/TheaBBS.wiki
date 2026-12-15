@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f293ec0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m6.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m6.md) in the repository (commit `f29f304`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M6 work plan: the sysop's chair
 
@@ -498,7 +498,7 @@ Fixed so far:
   the sysop's other programs (Leah). *Answered 2026-12-14.*
 - **Q9 Backups in `thea-conf`**: **Back up now** (a consistent
   snapshot of the database plus the board's folders, in one file) and
-  **Restore**, in M6; nightly backups through the scheduler in M8.
+  **Restore**, in M6; nightly backups through the scheduler in M8 (brought forward: done after 0.6.0).
   *Answered 2026-12-14.*
 
 ## Order

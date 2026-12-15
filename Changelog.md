@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f293ec0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `f29f304`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -7,6 +7,13 @@ What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaB
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
 
 ## [Unreleased]
+
+### Added
+
+- **Nightly backups**: a new scheduled job, on from the start, backs the board up every night
+  at 04:00 and keeps the newest 7. The number kept, library files and the folder are set on
+  `thea-conf`'s Backups page or with `thea-admin backup keep|library-files|folder`, and
+  `thea-admin backup schedule` says what it does. Backups made by hand are never deleted.
 
 ## [0.6.0] - 2026-12-14
 
