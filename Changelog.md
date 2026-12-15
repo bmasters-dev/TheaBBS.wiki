@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `793aaad`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `92ed21f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -17,7 +17,10 @@ The newest is first. While a version is being made, its notes collect under **Un
   one add-on serves every caller, so a game shows each player's move to the others.
   Terminals need this version to open add-on windows (protocol 1.1). Screens can show an
   add-on's values (`{trivia.score}`), use its functions in conditions, hold items it makes
-  (`Generated`), and send it forms (`Submit(to: "trivia")`).
+  (`Generated`), and send it forms (`Submit(to: "trivia")`). Add-ons can hear what members
+  do (log in, post, upload and so on; never what a letter or chat line says) and bring
+  scheduled jobs of their own, listed with the board's jobs in `thea-conf` and
+  `thea-admin job`.
 
 - **Nightly backups**: a new scheduled job, on from the start, backs the board up every night
   at 04:00 and keeps the newest 7. The number kept, library files and the folder are set on

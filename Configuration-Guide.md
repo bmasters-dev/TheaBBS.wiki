@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `793aaad`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `92ed21f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -199,6 +199,11 @@ sysop guide, section 17). Each has **On**, its timetable (hourly, daily, weekly 
 day, or monthly on a day from 1 to 28, at a time, in the board's time
 zone), **Next run**, **Last run** (when, and what it did), and **Run
 now**.
+
+Add-ons' own jobs follow, titled with the add-on's title ("Hello:
+Report"). They work the same, except **Run now**: only the running
+board runs an add-on, so it asks the board, which runs the job within a
+minute. **Last run** shows how it went once it has.
 
 ## 11. Backups
 

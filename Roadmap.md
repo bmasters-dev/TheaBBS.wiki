@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `793aaad`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `92ed21f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -36,6 +36,10 @@ Asked for on 2026-12-14; to discuss, one at a time, when M9 begins:
 2. **Certificates**: the web way in needs a recognized certificate; whether the server gets one itself (Let's Encrypt) or the sysop puts it behind a web server they already run.
 3. **What the web windows are built with**: plain HTML, or the same Rust code drawn on a canvas.
 4. **Which browsers**: probably the current Firefox, Chrome-family and Safari, and phones if the screens can fit them.
+
+### Near the end: the showcase
+
+Asked for on 2026-12-14. Before TheaBBS goes out widely, design eye-catching demo screens together: a set that shows what the screen format can do, with pictures made with Flux.3, then screenshots of them in the README and on the GitHub page. To settle when it starts: which Flux.3 model and whether its licence lets its pictures ship in an Apache 2.0 repository and on boards; whether the demo screens become the starter board's (`starter/gen_starter.py` is out of date with the hand-edited screens, so that needs sorting first); and what the screenshots show.
 
 Side projects, separate from TheaBBS:
 
