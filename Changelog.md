@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `982ec30`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `69d07a5`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -7,6 +7,10 @@ What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaB
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
 
 ## [Unreleased]
+
+## [0.7.0] - 2026-12-14
+
+Milestone M7, "Add-ons".
 
 ### Added
 
