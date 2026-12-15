@@ -1,4 +1,4 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `b98a40e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `8c39873`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
@@ -174,8 +174,8 @@ rooms**.
   including names this board doesn't have: a template, chat room,
   document, library, forum or profile field, or a placeholder
   TheaBBS doesn't know.
-  **Screen builder** opens the builder (see the admin guide's screens
-  chapter), and **Edit** beside a screen opens it there.
+  **Screen builder** opens the builder (the admin guide's section 19,
+  "The screen builder"), and **Edit** beside a screen opens it there.
   Beside each, **Make one file** or **Make a folder**: a screen is
   either one file (as the screen builder keeps it) or a folder you
   can edit by hand (`screen.ron` and its pictures); the button turns it
