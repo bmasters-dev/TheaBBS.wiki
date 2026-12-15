@@ -1,4 +1,4 @@
-*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `d2d42be`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/sysop.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/sysop.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the sysop guide
 

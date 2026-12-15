@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `d2d42be`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `5827287`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -58,6 +58,16 @@ Asked for on 2026-12-14; a later to-do, not a milestone. **Nothing is on by defa
 - **Either way**: terms of service and a privacy policy accepted at join, with the version and time kept, and accepted again when they change (screens, a form-handler add-on and a flag can do it today); report categories for illegal content and a written procedure for child sexual abuse material (hide, preserve, report to NCMEC as US law requires); a plain checklist for sysops (the UK Online Safety Act reaches small sites with UK members). TheaBBS gives tools, not legal advice: each sysop answers for the laws where they and their members are.
 
 What add-ons need for it, each its own capability the sysop grants: outgoing `http` to the hosts the manifest lists; opening a link in the caller's browser (the terminal shows the address and asks); settings kept secret (API keys); putting a member on a template until a date; recording a verified age. Questions, one at a time, when it starts: which providers first; what can be bought; which age providers; which legal parts.
+
+### Later: other languages, the way Leah does it
+
+Asked for on 2026-12-14; a to-do, not a milestone (issue #105). Modeled on the Leah app (`~/Leah_Dev`, `src/userlang.rs` and its spec's "The user's language"):
+
+- **The language comes from the desktop** for the programs people run there (`thea-term`, `thea-conf`): `LC_ALL`, `LC_MESSAGES`, then `LANG`, with `C` or nothing counting as `en-US`, and a setting to choose another.
+- **Translations as gettext files** (`.po`, one per language), so translators use the usual tools; English stays the text in the code, and a missing translation falls back to it.
+- **Numbers, dates, plurals, lists and sort order through ICU4X** (CLDR's data for every language), not written by hand.
+- **On the board:** each member picks a language in their profile, and the server sends its own messages in it; a screen can have a version per language (`welcome.de/`), falling back to the board's own; the starter screens come in English first.
+- Placeholders, flags, action names and screen names stay the same in every language: they are the language people program screens in, not text people read.
 
 ### Later: an AI sysbot
 
