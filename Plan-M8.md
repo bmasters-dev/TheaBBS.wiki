@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `0a64bdf`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `239a956`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M8 work plan: ready to live with
 
@@ -132,6 +132,10 @@ firewall rule (D-86).
 - The admin guide's install chapter: add the key and the source, `apt install theabbs`,
   `sudo theabbs-setup`. The terminal guide: the same for `theabbs-terminal`, or the `.deb`
   from the release page with a double click.
+- *Progress:* `scripts/apt-repo.sh` builds and signs the source, and `release.sh publish`
+  builds, checks and uploads the packages and publishes it. Tried with a throwaway key: apt
+  checked the signature and fetched `theabbs` from a local copy. The guides' install chapters
+  are written. Waiting for the real signing key and for Pages to be switched on.
 
 ## 8.6 Trying it
 

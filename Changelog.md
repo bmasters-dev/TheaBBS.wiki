@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `0a64bdf`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `239a956`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -13,7 +13,9 @@ The newest is first. While a version is being made, its notes collect under **Un
 - **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
   board, as a hardened systemd service, with `thea-conf`, `thea-admin` and `sudo
   theabbs-setup` to make the board or move one in with `--from`), `theabbs-terminal` and
-  `theabbs-common`. Not published yet.
+  `theabbs-common`, and `scripts/apt-repo.sh` a signed package source for GitHub Pages, which
+  `scripts/release.sh publish` now updates. The admin and terminal guides have install
+  chapters. Not published yet.
 
 ### Changed
 
