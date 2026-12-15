@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `cb35af0`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `dcd757f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -21,6 +21,9 @@ The newest is first. While a version is being made, its notes collect under **Un
   and names `sudo theabbs-setup --undo-update`, which puts the earlier version back (both
   packages), restores that backup, and keeps the failed version from being installed again.
   From the source folder, the launcher names the newest backup and `thea-admin restore`.
+- **Screens for screen readers** (M10, D-95): buttons take a `label` (what a screen reader says;
+  a captioned button is read by its caption) and pictures an `alt` (`""` for decoration); buttons
+  and fields take `tab`, their place in the Tab order, which the terminal follows.
 - **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
   board, which runs in a sandbox only while its window, **TheaBBS Board**, is open: nothing
   starts with the computer (D-89); with `thea-conf`, `thea-admin` and `sudo
