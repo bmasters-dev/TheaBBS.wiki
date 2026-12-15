@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `41cdb80`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `0a64bdf`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -7,6 +7,22 @@ What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaB
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
 
 ## [Unreleased]
+
+### Added
+
+- **Debian packages, under way** (M8, D-86): `scripts/build-debs.sh` makes `theabbs` (the
+  board, as a hardened systemd service, with `thea-conf`, `thea-admin` and `sudo
+  theabbs-setup` to make the board or move one in with `--from`), `theabbs-terminal` and
+  `theabbs-common`. Not published yet.
+
+### Changed
+
+- Every program makes new files readable and writable by their group and closed to others
+  (umask 007). A board's private files (the database, keys, backups) stay their owner's
+  alone, except in a board folder shared with a group (set-group-ID, as the packaged board
+  in `/var/lib/theabbs`), where the group, the board's admins, shares them.
+- `thea-conf` opens the packaged board in `/var/lib/theabbs` when no other board is named or
+  remembered.
 
 ## [0.7.0] - 2026-12-14
 

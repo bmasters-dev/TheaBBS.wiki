@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `41cdb80`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `0a64bdf`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the admin, when you are back at the machine
 
@@ -14,6 +14,22 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   saved to a USB stick that then lives in a drawer, and a signing
   subkey left in `~/TheaBBS_Secrets`. Have a USB stick ready, and pick
   a passphrase you will keep somewhere safe; nobody can recover it.
+- [ ] **For M8: building for the Raspberry Pi (arm64, D-86 question
+  4).** The packages for ordinary PCs build here already. For arm64,
+  the programs have to be linked against the arm64 versions of GTK and
+  GStreamer, which only an admin can add to this computer. When you're
+  at the keyboard, run:
+
+  ```
+  sudo dpkg --add-architecture arm64
+  sudo apt update
+  sudo apt install gcc-aarch64-linux-gnu libgtk-4-dev:arm64 \
+      libgstreamer1.0-dev:arm64 libgstreamer-plugins-base1.0-dev:arm64
+  ```
+
+  It adds libraries only, nothing that runs; Claude does the rest
+  (`scripts/build-debs.sh arm64`). If you'd rather not, a Raspberry Pi
+  with Debian 13 can build them itself; tell Claude which you prefer.
 - [ ] **For M8: a Debian 13 virtual machine to try the packages on
   (D-86, question 9).** In VirtualBox, a new VM from the official
   Debian 13 netinst image (amd64), 2 CPUs, 4 GB memory, 25 GB disk,
