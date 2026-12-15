@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `2b87ea3`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `90dc7fd`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -14,8 +14,8 @@ Status: draft, 2026-12-13. A proposed order of work. Each milestone ends with so
 | M5 | **Files** | browse libraries, download with a queue and resume, upload, approve uploads, search, **mail attachments** (left over from M4, D-50) | libraries, transfers, previews, thumbnails, archive listings, FTS search |
 | M6 | **The sysop's chair** | use the terminal and viewer rebuilt in GTK4 (D-65); moderate from the terminal (who is on, the activity log, approvals); set the board up in its own configuration app, with no command line needed (D-64); set time and download limits | allowances and usage, credits, activity log, moderation windows in the terminal, the configuration app (with a Statistics window, D-60), scheduler |
 | M7 | **Add-ons** | install an add-on and play a multi-user game in its window | Wasmtime host, WIT interface, Rust add-on SDK, one sample game, one form handler |
-| M8 | **Ready to live with** | install from a `.deb`, back up and restore, run the starter board | packaging, systemd hardening, `thea-admin`, starter board, terminal builds for Windows |
-| M9 | **Easy to install, easy to keep up to date** | install a board with one command from GitHub; let `thea-conf` find a new version and, once you say yes, update the board itself; install the terminal as easily as any desktop program, and have it offer its own updates | an install command, signed releases, a sysop-side updater with approval, a terminal updater and easy terminal installers (Windows and Linux); the open questions are below |
+| M8 | **Ready to live with** | install from a `.deb`, back up and restore, run the starter board | packaging as `.deb` only (D-82), from a signed package source, systemd hardening, `thea-admin`, starter board; Debian only (Windows: whenever, below) |
+| M9 | **Easy to install, easy to keep up to date** | install a board with one command from GitHub; let `thea-conf` find a new version and, once you say yes, update the board itself; install the terminal as easily as any desktop program, and have it offer its own updates | an install command, signed releases, a sysop-side updater with approval, a terminal updater and easy terminal installers, for Debian; the open questions are below |
 | M10 | **The web terminal** (D-81) | visit a board from a web browser, with nothing to install, from a link | the screen renderer in WebAssembly on a canvas, a WebSocket way in on the server, the windows (forums, mail, files, chat) rebuilt for the web, a board setting to turn it on, and plain words to callers that private mail and chat are safest in the terminal |
 
 From the end of M4, each milestone ends with its two guides (terminal and sysop) brought up to date and a test session by the most capable model working from them (**D-46**).
@@ -26,8 +26,10 @@ Asked for on 2026-12-14; to discuss, one at a time, when M9 begins:
 
 1. **The install command.** Recommended: a short `install.sh` from the GitHub release that adds a signed package source and installs the `.deb` from M8, so later updates are ordinary package updates. (Piping a script into a shell is the usual way; the script stays short and readable.)
 2. **Updating the board.** Recommended: `thea-conf` checks the GitHub releases now and then, shows what changed, and on the sysop's yes installs the new version, backs the board up first and restarts the server. Nothing updates without the yes.
+Settled since: packages are `.deb` only (**D-82**), from one signed package source, which is the official channel for updates on Linux, for the board and the terminal alike; no Flatpak or AppImage. That answers most of 1 and 4, and 3 (the terminal updates with the system's other packages). Windows is not part of M9: see "Whenever" below.
+
 3. **Where the terminal's updates come from.** D-11 decided that boards never send programs to callers, and that still looks right: a caller visits many boards, anyone can run one, and a board that could push a program would let one hacked board put software on every caller's computer. Recommended instead: the terminal fetches its own updates, signed, from the project's releases, and asks before installing. A board that needs a newer terminal already says so (`min_terminal`, protocol versions), and the terminal then offers its update right there. Protocol versions keep old and new terminals and boards talking ([`protocol.md`](Protocol) §4). This would change D-11 from "no self-updater" to "a signed self-updater from the project, never from a board".
-4. **Installing the terminal.** Recommended: a Windows installer, and a Flatpak for Linux (on Flathub, it installs from the software center and updates with the rest of the desktop). Callers are not expected to use a command line.
+4. **Installing the terminal.** On Linux the `.deb` (D-82), which the desktop's software center can open with a double click; on Windows an installer. Callers are not expected to use a command line.
 5. **Signing.** Whose key signs releases, and where it is kept: the user's to hold, off the build machine.
 
 ### M10: questions to settle before it starts
@@ -41,6 +43,21 @@ Asked for on 2026-12-14; to discuss, one at a time, when M9 begins:
 
 Asked for on 2026-12-14. Before TheaBBS goes out widely, design eye-catching demo screens together: a set that shows what the screen format can do, with pictures made with Flux.3, then screenshots of them in the README and on the GitHub page. To settle when it starts: which Flux.3 model and whether its licence lets its pictures ship in an Apache 2.0 repository and on boards; whether the demo screens become the starter board's (`starter/gen_starter.py` is out of date with the hand-edited screens, so that needs sorting first); and what the screenshots show.
 
+### Whenever (high priority): Windows support for the terminal
+
+Decided 2026-12-14: a high-priority item on the to-do list ([`FOR-YOU.md`](For-You)), not a milestone. No milestone waits for it, and it is done whenever the user gets to it. When it comes: the terminal cross-compiled on Debian for Windows (`x86_64-pc-windows-gnu` with `mingw-w64`, bundling GTK, [`terminal.md`](Terminal-Design)), so development stays on Debian and a Windows guest in VirtualBox is needed only to try the result; an installer; and where its updates come from (it has no `.deb`, D-82). Until then nothing is built that would keep the terminal from Windows (D-27).
+
+### Later: payments, age verification and the legal tools
+
+Asked for on 2026-12-14; a later to-do, not a milestone. **Nothing is on by default**: a sysop turns each part on, and a board that doesn't need one never runs it. Where it can be, each part is an **add-on the sysop installs on purpose** (a `.theaaddon` from the releases, never installed on a new board like the samples):
+
+- **Payments, as add-ons, one per provider**: PayPal (which brings Venmo in the US), Stripe (cards, Apple Pay, Google Pay, Cash App Pay, Link), others later. The caller pays on the provider's own checkout page in their browser; the board asks the provider whether it went through, so no card details touch TheaBBS and a board at home needs no address reachable from the internet. A payment buys what exists already: credits, or a membership (a template until a last day). Receipts, refunds and a refund policy; no automatic renewals to begin with. Testing uses each provider's free sandbox or test mode (PayPal won't let an account pay itself; a PayPal Business account, free, is what takes real payments).
+- **Verified age, as add-ons**: an outside provider (such as Yoti, Persona or Veriff) checks on its own page; the board keeps only the result (verified 18+, when, how), never documents. Areas are gated on it with conditions. Digital ID wallets later.
+- **Built into the board, off by default** (each needs more of the board than an add-on should be granted): a date of birth and a minimum age at join (under 13 refused, for COPPA), with `user.age` in conditions; members downloading everything the board holds about them (GDPR, CCPA and the like; erasing exists); a DMCA process for the libraries (the designated agent's details, takedown hides a file and tells the uploader, counter-notice restores it, repeat infringers).
+- **Either way**: terms of service and a privacy policy accepted at join, with the version and time kept, and accepted again when they change (screens, a form-handler add-on and a flag can do it today); report categories for illegal content and a written procedure for child sexual abuse material (hide, preserve, report to NCMEC as US law requires); a plain checklist for sysops (the UK Online Safety Act reaches small sites with UK members). TheaBBS gives tools, not legal advice: each sysop answers for the laws where they and their members are.
+
+What add-ons need for it, each its own capability the sysop grants: outgoing `http` to the hosts the manifest lists; opening a link in the caller's browser (the terminal shows the address and asks); settings kept secret (API keys); putting a member on a template until a date; recording a verified age. Questions, one at a time, when it starts: which providers first; what can be bought; which age providers; which legal parts.
+
 ### Later: an AI sysbot
 
 Asked for on 2026-12-14. A way for a board to have an AI helper that knows the house rules and talks with members as a human moderator would. TheaBBS doesn't bundle a model: the sysop runs [llama.cpp](https://github.com/ggml-org/llama.cpp)'s server (or anything with the same HTTP interface) on a computer they choose, and the board connects to it. The natural shape is an add-on, once add-ons can reach the network (`http`, held back in M7, `plan-m7.md` Q3), limited to the one address the sysop gives. To settle when it starts:
@@ -50,6 +67,20 @@ Asked for on 2026-12-14. A way for a board to have an AI helper that knows the h
 3. **What it sees**: public chat and forums only; never private mail or private chat (they are end-to-end encrypted, so it couldn't anyway), and only what the sysop lets it read.
 4. **Learning the rules**: from the board's own documents (the house rules), given to the model with each question rather than training a model.
 5. **Keeping it in check**: everything it says and does in the activity log, a limit on how often it speaks, and an off switch in `thea-conf`.
+6. **Helping members too**, once the above works: summing up a long forum thread, translating a post, and search that understands what a member means rather than only the words they typed. Each is its own switch, and nothing private is ever sent to the model.
+
+### Ideas added on 2026-12-14, from the user's own spec
+
+The user's spec was read for anything worth adding; these were chosen. To settle one at a time when each comes up:
+
+- **No port forwarding (M9, or a small milestone of its own).** A board at home is hard to reach today: the sysop must open a port on the router, and many home connections can't. A board could instead be reachable by its key, with a connection made straight through the router where possible and through a relay where not (a library such as Iroh does this). Callers keep the board's address and certificate pinning as now; only the way the bytes travel changes. To settle: whose relays (the project's, the sysop's own, or both), and whether it is on by default.
+- **Accessibility and the screen designer (with the designer, D-22).** Every button has a label a screen reader can speak (the designer won't save one without it), a sensible keyboard order, the terminal works with Orca, and a text-only view of any screen. For the designer itself: drafts and a history of each screen's versions, publishing a screen at a set time, previewing it as a member, a visitor or the admin would see it, themes shared between boards, and a first draft of a screen from a description, using the local model of the AI sysbot if the board has one.
+- **Moderation and upload checks (with the legal tools above).** Warnings, restrictions that end on their own (no posting for a week), a way for a member to appeal, and a public log of moderation actions without private details. For uploads: a malware scan with ClamAV (off by default; the sysop installs it), spotting a file that is already in the libraries by its hash, and later checking against lists of known abuse material where the law and the providers allow it.
+- **Updates that roll back (M9, question 2).** After an update the board checks itself; if it doesn't come up healthy, the backup taken just before is put back and the sysop is told.
+- **Phone-sized screens (M10).** A screen can have a portrait version, and buttons on a phone are large enough for a finger.
+- **Boards sharing forums (a future milestone).** Forums carried between boards, first in the old style of passing messages from board to board, later perhaps with ActivityPub so the wider web can follow along.
+- **Voice rooms (a future milestone).** Talking, not only typing, in a room on the board.
+- **Post-quantum encryption: already done.** The terminal and board agree their keys with X25519 and ML-KEM-768 together (rustls with aws-lc-rs), which protects today's traffic from a future quantum computer. A test (`thea-net` `tls.rs`, `the_key_exchange_is_post_quantum`) keeps it that way.
 
 Side projects, separate from TheaBBS:
 

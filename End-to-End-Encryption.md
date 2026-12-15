@@ -1,4 +1,4 @@
-*This page is published from [`docs/e2e.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/e2e.md) in the repository (commit `2b87ea3`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/e2e.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/e2e.md) in the repository (commit `90dc7fd`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS end-to-end encryption for private messages (draft)
 

@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `2b87ea3`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `90dc7fd`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -18,6 +18,8 @@ Answer in any form, for example "agree all except D-09: QUIC, D-17: invite".
 | D-79 | **Nightly backups** as a scheduled job, on from the start: daily at 04:00, keeping the newest 7 of its own; hand-made backups never deleted (brought forward from M8) | 2026-12-14 |
 | D-80 | **M7, add-ons**: sample game trivia for everyone on; sample form handler a poll; the core hooks and capabilities; installed from a folder or `.theaaddon` and granted by the sysop, no signatures yet | 2026-12-14 |
 | D-81 | **Two ways in**: the dedicated terminal stays the main one (end-to-end encryption you can trust, boards at home without a domain); a **web terminal** comes later as one of the last milestones (M10), for convenience | 2026-12-14 |
+| D-82 | **Packages: `.deb` only** on Linux, for the board and the terminal, from a signed package source, and the one channel updates come through; Debian is the system TheaBBS is written and tested for. No Flatpak or AppImage. Windows, unscheduled, gets its own installer when its support comes | 2026-12-14 |
+| D-83 | **Modern words**: sysop → admin, handle → username, caller → member (visitor where guests count), call → visit, log in/off → sign in/out, page → chat request, who is on → who's online, bulletins → announcements, conference → forum, node → connection, new user → new member ("broadcast" stays). Everything people see or type; the old names stay as aliases | 2026-12-14 |
 | — | Screen files in **RON** | 2026-12-13 |
 | — | Canvas **1920 × 1080** by default, per-screen canvas allowed, background fills the margins | 2026-12-13 |
 | — | A dedicated **graphical terminal**, not a browser | 2026-12-13 |
@@ -516,7 +518,7 @@ These affect the first code. The rest can wait until their milestone.
 - **Decision**: `thea-term` and `thea-view` are rebuilt on **GTK4** (the `gtk4` crate) in M6, before the new sysop windows, so those are written once. All TheaBBS desktop programs then share one toolkit and look like the sysop's other programs.
 - **What stays**: the screen renderer (`thea-render`, tiny-skia) draws screens exactly as now, into a GTK drawing area; the protocol, the network, keys, transfers, the rich-text format, the cache, and every behavior and test of M1 to M5. What changes is the windows and widgets around them: the board list, login dialogs, Files, gallery and viewer, Mail and its editor, Forums, Chat, Search, Transfers, Keys, Settings.
 - **Gained**: GTK's own text editing and spelling hooks, native file dialogs and drag and drop, real separate windows on Wayland, and GStreamer's GTK video sink for the player.
-- **Cost**: M6 is much bigger; Windows builds (M8) must bundle GTK.
+- **Cost**: M6 is much bigger; Windows builds must bundle GTK (planned for M8 then; unscheduled since 2026-12-14, done whenever the user gets to it).
 
 ### D-66 The code moves to its own repository and a private GitHub (decided 2026-12-14)
 - **Decision**: the code lives in its own repository, `~/TheaBBS`, with a **fresh git history** that starts from one clean first commit.
@@ -636,4 +638,37 @@ These affect the first code. The rest can wait until their milestone.
 - **Asked** (the sysop: the pros and cons of a dedicated terminal against a web browser): could callers use a browser instead, as large web applications show is possible?
 - **Weighed**: a browser needs nothing installed, runs on every device, is always the board's own version, and takes links. Against it: the board would serve the code that does the encrypting, so a hostile or hacked board could read keys and letters, the reason D-11 keeps boards from sending programs; a browser needs a recognized certificate and a domain, where a terminal remembers a home board's own key; function keys, separate windows, sound and resumable downloads all fight the browser; and the GTK windows would be rebuilt for the web. Whether a community is closed is the board's choice (join modes), not the client's, and the protocol is documented and open, so neither way is a walled garden.
 - **Decision**: **both**. The dedicated terminal stays the main way in, for security and everything it does; a **web terminal** comes as one of the last milestones (**M10**, after M9), for convenience. The renderer and the protocol carry over (WebAssembly in a canvas, over a WebSocket); the windows are rebuilt for the web. A board turns it on if it wants it, and it tells callers plainly that private mail and private chat are safest in the terminal.
+- **Decided 2026-12-14 by the user.**
+
+### D-82 One package format: `.deb` (decided 2026-12-14)
+
+- **Asked** (the sysop): a `.deb`, but also a Flatpak, and AppImages if possible; which would be the official channel for automatic updates.
+- **Weighed**: a `.deb` from a signed APT repository suits the board side (a systemd service under its own user, updated through apt); a Flatpak suits only the desktop programs (it can't be a service that starts at boot) and would have made the terminal update with the desktop; an AppImage runs anywhere without installing but bundles GTK4 and GStreamer awkwardly and has no update channel of its own. Each format is more to build, sign and test.
+- **Decision**: **`.deb` for everything** on Linux: the board's programs and the terminal, from one signed package source, which is also the official channel for updates (M9's updater drives it with the sysop's approval). TheaBBS is written and tested for Debian (and so for Ubuntu, which shares its packages); other distributions, Flatpak and AppImage are not planned. Windows, which has no `.deb`, gets its own terminal installer when Windows support comes. On 2026-12-14 the user took Windows support out of the milestones: it is done whenever they get to it (roadmap, "Whenever").
+- **Decided 2026-12-14 by the user.**
+
+### D-83 Modern words in place of the old BBS ones (decided 2026-12-14)
+
+- **Asked** (the sysop): a sweep through the whole system, "sysop" to the more modern "admin", "handle" to "screen name", and anything else dated. On reflection the user chose **username** over "screen name" (which now reads as late-90s), since it is both what members sign in with and what everyone sees.
+- **The words**:
+
+  | Old | New |
+  |---|---|
+  | sysop | admin (the flag `sysop` becomes `admin`; the Sysop menu, the Admin menu) |
+  | handle | username (`user.handle` → `user.username`) |
+  | caller | member; visitor where guests count too |
+  | call (a stay on the board) | visit ("30 minutes a visit") |
+  | log in, log off | sign in, sign out |
+  | page, paging | chat request ("Ask the admin to chat", "Invite to chat") |
+  | who is on | who's online |
+  | bulletins | announcements |
+  | conference (a forum group) | forum |
+  | node | connection |
+    | new user | new member |
+
+- **Kept as it is**: "broadcast" (a message to everyone online). The user asked whether it was really dated; it isn't: current apps use it the same way, and it says what it does.
+- **Where**: everything a person sees or types: the terminal, `thea-conf`, `thea-admin` (commands and options), the starter board, the screen and expression language (placeholders, conditions, actions, handler and screen names), the built-in flag and permission names, the add-on interface (not yet released, so it changes outright), the guides, the docs and the wiki.
+- **Kept working**: the old names stay accepted as aliases (`{user.handle}`, `bbs.sysop`, `Page`, `--sysop`, `login.screen`), so existing boards and screens go on working unchanged, as the British spellings did (American English). Stored data that people name (the `sysop` flag) is renamed by a migration.
+- **Left as written**: historical records (these decisions, past release notes, test reports) and names nobody sees (database columns, most internal code).
+- **When**: after the end-of-M7 test session, so its report matches what it tested; before 0.7.0.
 - **Decided 2026-12-14 by the user.**

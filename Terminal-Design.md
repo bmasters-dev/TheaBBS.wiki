@@ -1,4 +1,4 @@
-*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `2b87ea3`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `90dc7fd`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS terminal, `thea-term` (draft)
 
@@ -74,10 +74,10 @@ Because the Liberation fonts have the same metrics as the common Windows fonts, 
 
 ## 7. Platforms and distribution
 
-- **Linux and Windows** first-class from the start (**D-27**, decided).
+- **Linux and Windows** both first-class (**D-27**): Linux (Debian) now; Windows unscheduled, whenever the user gets to it (decided 2026-12-14). Nothing is built that would keep it from Windows later.
 - **Testing Windows**: the Windows build is cross-compiled on Debian (Rust target `x86_64-pc-windows-gnu` with the `mingw-w64` package) and tested in a **VirtualBox** Windows 11 guest (VirtualBox 7.2 is installed here; Windows 11 needs its TPM 2.0 and Secure Boot settings turned on). A VirtualBox guest has weak 3D support, so the terminal must start with a software OpenGL fallback; that is a good test in itself, because callers' old PCs will need it too.
 - **macOS** is not tested. Rust programs need macOS 10.12 or newer, so the Snow Leopard (10.6) disc cannot run it, and Apple's license allows macOS virtual machines only on Apple hardware. The code stays portable, so a macOS build can be added whenever a Mac is available.
-- Builds: a `.deb` for Debian and Ubuntu, a portable `.zip` (and later an installer) for Windows, an AppImage for other Linux distributions.
+- Builds: a `.deb` for Debian and Ubuntu (D-82: the only Linux package; no AppImage or Flatpak), and for Windows, when its support comes, an installer.
 - A board can offer the terminal downloads in a file library. The terminal does not update itself (**D-11**); it tells the caller a newer version exists.
 
 ## 8. Sysop mode
