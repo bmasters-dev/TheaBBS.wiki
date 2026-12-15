@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `239a956`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m8.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m8.md) in the repository (commit `6017718`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M8 work plan: ready to live with
 
@@ -142,6 +142,9 @@ firewall rule (D-86).
 - On the virtual machine (Q9): a fresh install, setup, a member signing in from the host's
   terminal, an update from the previous package, `remove` and `purge`, and
   `systemd-analyze security`. A script repeats it from the snapshot.
+- *Already checked here:* `ffmpeg` makes a clip and a thumbnail under the unit's system-call
+  filter (`@system-service`, without `@privileged` and `@resources`), and the server never
+  changes its priority, so video previews need nothing more.
 
 ## 8.7 The guides and the test session
 
