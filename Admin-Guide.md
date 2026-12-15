@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `e7ceae2`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `a389862`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -970,6 +970,18 @@ are a good place to copy from (`starter/README.md` lists them).
     screen never published is deleted).
   - The activity log (kind **screen**) records each publish, put back
     and set time.
+  - **See it as** (the **As: …** button) draws the screen as someone
+    sees it: nobody in particular, a visitor, a member of each of your
+    templates, a member you name, or the admin. Their flags and the
+    board's settings decide the screen's conditions. What they don't
+    see is drawn faded, and you can still click it to change it (the
+    menu's **Show what they don't see, faded** leaves it out instead).
+  - **Try it** makes the buttons work as they would for that person:
+    they go to other screens (the builder opens them, your drafts
+    included), go back, and set flags, which change what shows.
+    What only the board can do, such as opening mail, is described at
+    the bottom of the window. Esc, or Try it again, goes back to
+    building.
 - **One file or a folder.** To edit a screen by hand, turn it into a
   folder with `thea-admin screen unpack main`, edit `screen.ron` in it,
   and turn it back into one file with `thea-admin screen pack main`.
