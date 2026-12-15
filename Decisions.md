@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `e2e2785`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `996017b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -630,7 +630,7 @@ These affect the first code. The rest can wait until their milestone.
 
 ### D-80 The shape of M7, add-ons (decided 2026-12-14)
 
-- **Asked** (`plan-m7.md`, Q1 to Q4, one at a time): the sample game, the sample form handler, which hooks and capabilities come in M7, and how add-ons are installed and trusted.
+- **Asked** ([`plan-m7.md`](Plan-M7), Q1 to Q4, one at a time): the sample game, the sample form handler, which hooks and capabilities come in M7, and how add-ons are installed and trusted.
 - **Decision**: the sample game is **trivia for everyone on at once** (one question to every player, a timer, scores, credits for the winner), with questions written for TheaBBS. The sample form handler is **a poll** (the question and answers in its settings, votes through a form, results as bars, `poll.voted` in conditions). M7 brings **the core hooks**: windows with shared state, values and functions, generated items, form handlers, events and scheduled jobs; and the capabilities `storage`, `log`, `clock`, `ui`, `users.read`, `users.flags`, `users.credits`, `mail.send`, `notify` and `screens.navigate`. Upload checks, mail filters, viewers, `http`, `forums.*`, `files.*` and `users.allowances` wait until a real add-on needs them.
 - **Installing**: an add-on is a folder or a `.theaaddon` file (a zip of the folder), installed from `thea-conf`'s **Add-ons** page or `thea-admin addon install`. The sysop reads what it asks to do, in words, and nothing runs until it is granted. No signatures in M7: the sandbox and the grant protect the board.
 - **Decided 2026-12-14 by the user.**

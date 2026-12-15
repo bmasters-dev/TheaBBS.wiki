@@ -1,4 +1,4 @@
-*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `e2e2785`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/addons.md) in the repository (commit `996017b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS add-ons (draft)
 
@@ -81,7 +81,7 @@ There is no general file system or network access.
 
 ### 4.1 Interface draft
 
-The interface is in `crates/thea-addon/wit/` (M7, `plan-m7.md`). Three rules shape it:
+The interface is in `crates/thea-addon/wit/` (M7, [`plan-m7.md`](Plan-M7)). Three rules shape it:
 
 - **One imported interface per capability.** When the server loads a component it reads the component's imports and refuses it if any is not granted. The manifest's capability list cannot understate what the add-on uses, and no call is denied at run time.
 - **One exported interface per hook.** An add-on exports only the hooks it implements (`window`, `generator`, `values`, `form-handler`, `events`, `scheduled`, `upload-check`, `mail-filter`, `viewer`), plus `lifecycle` (`init` with the settings, `shutdown` before a reload).

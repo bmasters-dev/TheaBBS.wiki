@@ -1,4 +1,4 @@
-*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `e2e2785`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/README.md) in the repository (commit `996017b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS specifications
 
@@ -29,5 +29,7 @@ The files in the repository are the master copy. The wiki is published from them
 | [`plan-m3.md`](Plan-M3) | Work plan for M3: who you are (done) |
 | [`plan-m4.md`](Plan-M4) | Work plan for M4: talk, with forums, mail, chat and paging (done) |
 | [`plan-m5.md`](Plan-M5) | Work plan for M5: files (done) |
-| [`plan-m6.md`](Plan-M6) | Work plan for M6: the admin's chair (under way) |
-| [`tests/m4-guide-test.md`](Guide-Test-M4), [`tests/m5-guide-test.md`](Guide-Test-M5) | Walks through the guides, step by step, at the end of M4 and M5 |
+| [`plan-m6.md`](Plan-M6) | Work plan for M6: the admin's chair (done) |
+| [`plan-m7.md`](Plan-M7) | Work plan for M7: add-ons (done, 0.7.0) |
+| [`plan-m8.md`](Plan-M8) | Work plan for M8: ready to live with (draft, questions open) |
+| [`tests/m4-guide-test.md`](Guide-Test-M4) to [`tests/m7-guide-test.md`](Guide-Test-M7) | Walks through the guides, step by step, at the end of M4 to M7 |

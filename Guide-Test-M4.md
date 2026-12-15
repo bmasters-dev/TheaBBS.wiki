@@ -1,4 +1,4 @@
-*This page is published from [`docs/tests/m4-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m4-guide-test.md) in the repository (commit `e2e2785`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/tests/m4-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m4-guide-test.md) in the repository (commit `996017b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # End-of-M4 test session (D-46)
 

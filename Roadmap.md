@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `e2e2785`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `996017b`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -88,7 +88,7 @@ Asked for on 2026-12-14; a to-do, not a milestone (issue #105). Modeled on the L
 
 ### Later: an AI sysbot
 
-Asked for on 2026-12-14. A way for a board to have an AI helper that knows the house rules and talks with members as a human moderator would. TheaBBS doesn't bundle a model: the admin runs [llama.cpp](https://github.com/ggml-org/llama.cpp)'s server (or anything with the same HTTP interface) on a computer they choose, and the board connects to it. The natural shape is an add-on, once add-ons can reach the network (`http`, held back in M7, `plan-m7.md` Q3), limited to the one address the admin gives. To settle when it starts:
+Asked for on 2026-12-14. A way for a board to have an AI helper that knows the house rules and talks with members as a human moderator would. TheaBBS doesn't bundle a model: the admin runs [llama.cpp](https://github.com/ggml-org/llama.cpp)'s server (or anything with the same HTTP interface) on a computer they choose, and the board connects to it. The natural shape is an add-on, once add-ons can reach the network (`http`, held back in M7, [`plan-m7.md`](Plan-M7) Q3), limited to the one address the admin gives. To settle when it starts:
 
 1. **What it may do**: answer questions in chat rooms and forums, greet new members, point to the rules; and whether it may act (hide a post, mute someone) or only report to the admin (the community reports, #82's moderation) for a person to decide. Recommended to begin with: talk and report, never act alone.
 2. **Saying what it is**: always shown as a bot, never passing for a person.
