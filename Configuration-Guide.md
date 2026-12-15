@@ -1,9 +1,9 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `3ec7f2b`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `d2d42be`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
 This guide is for the **sysop**. It covers `thea-conf`, the
-configuration app, as of TheaBBS 0.1 (milestone M6): one window where you
+configuration app, as of TheaBBS 0.7 (milestone M7): one window where you
 set up the whole board without typing a command. The sysop guide
 ([`sysop.md`](Sysop-Guide)) explains what each thing does and gives the `thea-admin`
 command for it. This guide says where to find it in the window.
@@ -246,8 +246,10 @@ grant it (the sysop guide, section 18).
 - Each add-on in the list shows its name and version, who made it, and
   **It asks to:** what it wants to do, in words. Read that before you
   grant it.
-- The line under it says how it is: **Off.**, **Waits for you to grant
-  it.**, **On.**, or why it isn't running.
+- The line under it says how it is: **Off.** (whether granted or not),
+  **Waits for you to grant it.** (on, but not granted), **On.**, or why
+  it isn't running, such as a change waiting for members to close its
+  window.
 - **Grant what it asks** asks you once more, listing everything, then
   grants it all. It is grayed out when there is nothing left to grant.
 - The **switch** turns it on or off; a running board follows within a
