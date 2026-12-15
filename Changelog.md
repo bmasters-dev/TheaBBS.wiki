@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `a60bab1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `0d176e0`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -23,6 +23,11 @@ The newest is first. While a version is being made, its notes collect under **Un
   `thea-admin job`. What add-ons change on the board (flags, credits, letters) is in the
   activity log; they give or take at most 1,000,000 credits at a time, and can't send callers
   to the login screens or keep them on the out-of-time screen.
+  An add-on sets only the flags its `addon.toml` names, never `sysop`; it can't draw password
+  boxes or move a member more than three times before the member does something. Installing
+  replaces an add-on only with a newer version by the same author, unless you say
+  `--replace` (or **Install anyway** in `thea-conf`). Long text in the activity log, job
+  results and add-on problems is shortened, so one huge line no longer locks up `thea-conf`.
 
 - **Two sample add-ons**: **Trivia**, a game for everyone on at once with credits for the
   winner, and a **Poll** the sysop sets up. A new board has both installed but off; once
