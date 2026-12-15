@@ -1,9 +1,9 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
 This guide is for members: the people who use a board. It covers
-`thea-term`, the program you connect with, as of version 0.7 (milestone M7).
+`thea-term`, the program you connect with, as of milestone M10.
 Board screens differ from board to board. This guide describes the
 **starter board** every new board begins with, so your board's menus may
 look different.

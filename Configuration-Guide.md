@@ -1,9 +1,9 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
 This guide is for the **admin**. It covers `thea-conf`, the
-configuration app, as of TheaBBS 0.7 (milestone M7): one window where you
+configuration app, as of milestone M10: one window where you
 set up the whole board without typing a command. The admin guide
 ([`admin.md`](Admin-Guide)) explains what each thing does and gives the `thea-admin`
 command for it. This guide says where to find it in the window.
@@ -177,8 +177,9 @@ rooms**.
   **Screen builder** opens the builder (the admin guide's section 19,
   "The screen builder"), and **Edit** beside a screen opens it there.
   Beside each, **Make one file** or **Make a folder**: a screen is
-  either one file (as the screen builder keeps it) or a folder you
-  can edit by hand (`screen.ron` and its pictures); the button turns it
+  either one file (as the screen builder makes new ones; it keeps a
+  screen in the form it finds it) or a folder you can edit by hand
+  (`screen.ron` and its pictures); the button turns it
   into the other, and members see no difference.
 - **Documents**: each document, checked the same way.
 - **Import a document from Markdown**: **Choose…** a Markdown file, give

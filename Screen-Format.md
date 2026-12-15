@@ -1,4 +1,4 @@
-*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS screen format, version 1 (draft)
 
@@ -26,7 +26,7 @@ Not covered here: the wire protocol, the client's look, and the plugin interface
 
 - One screen per file, extension `.screen`, written in **RON** (Rusty Object Notation, UTF-8), read with `serde`. RON keeps order, has comments, and maps one-to-one onto Rust types. (Decided 2026-12-13.)
 - **A screen carries its own images, sounds and special fonts** (**D-39**), so copying, moving or sharing one file can never break it. A `.screen` is a **package** in one of two forms, which the loader treats the same:
-  - **Packed**: a single zip file. At its root, `screen.ron` (the screen) and the folders `img/`, `snd/` and `fonts/`. Images and sounds are stored without recompression, since they are already compressed.
+  - **Packed**: a single zip file. At its root, `screen.ron` (the screen) and the folders `img/`, `snd/` and `fonts/` (fonts in a package aren't drawn yet: faces are the bundled ones, §6.3). Images and sounds are stored without recompression, since they are already compressed.
   - **Unpacked**: a folder named `main.screen/` with the same contents, for hand-editing and live reload. `thea-admin screen pack` and `screen unpack` switch between the two, in place; the screen builder saves packed files (D-96).
   - The screen builder also keeps a `builder.ron` at the package's root: its own marks (items hidden or locked in the builder, folded groups), the grid, guides and snap boxes. The board and the terminal ignore it, and a screen without one opens in the builder all the same.
 - Asset paths in a screen (`img/main-bg.jpg`) are **inside the package**. The only exceptions are the bundled fonts and an explicit `shared:` prefix (`shared:img/logo.png`) for board-wide assets that the admin chooses to keep in one place. `thea-admin screen check` reports every `shared:` link that does not resolve, and `screen pack --embed-shared` copies them in.
@@ -152,7 +152,7 @@ Image(rect: (0, 0, 1920, 1080), src: "img/main-bg.jpg", fit: Stretch),   // Stre
 - Optional `radius: 16` (rounded corners) and `opacity: 0.8` (D-31).
 - Optional `alt: "A map of the village"`: what a screen reader says for the picture (D-95). `alt: ""` marks it as only decoration, not to be read; left out, it is neither, and the screen builder asks.
 
-- Formats: PNG, JPEG, GIF (including animation), WebP, BMP, and SVG (drawn by `resvg`, which renders through tiny-skia like everything else).
+- Formats: PNG, JPEG, GIF (including animation), WebP and BMP. SVG is not drawn: save it as PNG.
 - Images are sent once and then cached by the client, keyed by content hash, so stale copies never need cleaning up by hand.
 
 ### 6.5 Background
@@ -176,6 +176,8 @@ When the window's shape differs from the canvas, the canvas is scaled to fit and
 ### 6.7 Sound
 
 `Sound(src: "snd/welcome.ogg", repeat: false)`. Formats: Ogg Vorbis, WAV, MP3, FLAC. The file does not have to exist on the member's machine already: it is sent and cached like an image.
+
+**Not played yet:** the terminal doesn't play sounds so far. A screen's sounds travel with it, and `PlaySound` in a button is passed over (the steps after it run), until it does.
 
 ## 7. Buttons and forms
 
@@ -335,7 +337,7 @@ Actions appear in buttons, menu items, timers and `If` blocks inside them.
 | `Upload(library)` | Open the upload dialog for a library |
 | `Callback(name)` | Hand the click back to the add-on that drew the item (add-on items only) |
 | `ApplyTemplate(id, Absolute \| Minimum)` | Apply a membership template; only templates the admin marked screen-applicable (**D-41**) |
-| `PlaySound(src)` | Play a sound |
+| `PlaySound(src)` | Play a sound (not played yet: §6.7) |
 | `Submit(to)` | Send the form's fields to a handler |
 | `Select(id, on)`, `SetText(id, text)`, `Repaint` | Change the shown screen |
 | `SignOut` | Asks, then ends the session |

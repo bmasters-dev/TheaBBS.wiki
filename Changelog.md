@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -65,6 +65,27 @@ The newest is first. While a version is being made, its notes collect under **Un
   conditions built from tests (a flag, a fact, a value compared) and read back in words. A
   screen's **Menu bar** and **Timers** have one as well: the menus as an indented list to add
   menus, items, lines, submenus and "only when" groups to, and timers in words.
+  One builder is open per board (a second start brings it forward); it notices screens
+  changed by hand and drafts the board published at their set time, asks before publishing
+  over a screen changed by hand, keeps that one in the history, and offers the last good
+  version of a screen that is damaged.
+  The starter main menu's tiles have words for screen readers, so it can be published from
+  the builder; the screen reader check names each button by its tip, offers **Use its tip**,
+  checks again as you work and follows the screen you open; hotspots have a faint outline.
+  The board's check (Publish, `screen check`, thea-conf) reports a button that sets a flag
+  that doesn't exist or that screens may not set, or applies a template screens may not apply;
+  the log's advice names `--screen-settable`. `PlaySound` no longer stops a button's other
+  steps (the terminal plays no sounds yet).
+  In **Items** a condition group's empty else has a row to drag items onto.
+  Fixes from the end-of-M10 test (#116): a plain click in **Items** selects one row; **Same
+  size** goes by the first picked; typing goes where you click; number boxes take digits only
+  and the wheel scrolls the panel past them; the right dock no longer widens itself; **New
+  screen…** makes names lower case and says so, and refuses one too long; the Condition tool
+  checks the condition first; Ctrl+A and Tab take faded items; a line goes the way it's
+  dragged.
+  The **Files** tab looks at a sound before taking it, refuses fonts (a screen's own fonts
+  aren't drawn yet), and puts a dropped picture on the grid and on the canvas; a tool placed by
+  a click near the edge stays on the canvas.
   **Delete the screen…** takes a screen off the board after asking, naming the screens that
   lead to it; the screens the board needs can't be deleted, and the published versions are
   kept, so a deleted screen can be put back.
@@ -102,6 +123,13 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Fixed
 
+- Guide errors found by the end-of-M10 test (#118): the screen reader words are **Said by
+  screen readers** and **Only decoration**, snap boxes split **Across** and **Down** and fill
+  row by row, `--screen-settable`, a backup holds the builder's folders, SVG isn't drawn, and
+  more.
+- Old words left in the programs (#120): `thea-admin init` and `--help`, minutes per visit,
+  the terminal's keys dialog, the starter Chat screen's count (people, not visitors), the
+  House rules signature and the Main library's welcome note.
 - "Wrong username or password" (and any other error under a form) no longer vanishes a second
   later when an account changes anywhere on the board: the refresh that follows drew the
   screen without the error, thought it had changed and sent it again (#111).

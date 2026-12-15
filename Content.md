@@ -1,4 +1,4 @@
-*This page is published from [`docs/content.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/content.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/content.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/content.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS content: documents, forums, mail, files, chat (draft)
 

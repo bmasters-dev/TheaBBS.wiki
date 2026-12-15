@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `7742a10`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `39f250e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -851,7 +851,11 @@ are a good place to copy from (`starter/README.md` lists them).
   Both work while the board runs, and members see the change at once.
 - **Check them all** with `thea-admin screen check` (or one:
   `thea-admin screen check main`): each problem, with the screen's
-  name, against what the board has.
+  name, against what the board has: the screens, templates, chat
+  rooms, documents, libraries, forums, profile fields, add-ons and
+  flags it names. A button that sets a flag screens may not set, or
+  applies a template screens may not apply, is reported too, with the
+  command that allows it.
 
 - **Edit them while the board runs.** The board notices a change within
   a second, and members see the new version at once.
@@ -882,6 +886,9 @@ are a good place to copy from (`starter/README.md` lists them).
   `Button(rect: (150, 180, 160, 120), style: Hotspot, tip: "The tavern",
   actions: [Chat("lobby")])`. Tips can hold placeholders, such as
   `tip: "Ask {bbs.admin} to chat"`. Menu bar entries take a `tip` too.
+  A tip is for the mouse; a screen reader needs `label: "The tavern"` as
+  well on a hotspot or a button without a caption (the builder won't
+  publish one without it, section 19).
 - **Add-ons on screens** (section 18). A button with
   `Plugin(name: "trivia")` opens the add-on's window. An add-on's values
   go in text and conditions like the board's own: `{trivia.points}`,
@@ -904,7 +911,7 @@ are a good place to copy from (`starter/README.md` lists them).
   and BMP work, Windows `.ico` files don't (save them as PNG). The size
   is in screen pixels (16, 32, 48, 64…) and scales with the screen. A
   button with an empty caption shows just the icon; give it a `tip` so
-  members know what it does. `thea-view` reports an `.ico` or an odd
+  members know what it does, and a `label` for screen readers. `thea-view` reports an `.ico` or an odd
   size.
 
 ## 13. Time zone
@@ -931,8 +938,8 @@ thea-admin backup folder <folder>|default
 
 - **backup** makes one zip file holding the whole board: the settings, a
   snapshot of the database (taken safely while the board runs), the
-  screens, documents, certificates, mail attachments and installed
-  add-ons. With
+  screens with the screen builder's drafts, kept versions and layouts,
+  documents, certificates, mail attachments and installed add-ons. With
   `--library-files` it also takes the files of libraries inside the board
   folder (they can be big; a library folder kept elsewhere is never
   taken). Backups go to `backups/` in the board folder unless `--folder`
@@ -1014,7 +1021,7 @@ thea-admin file uploader <library> <name> <username | nobody>
   `Button(…, actions: [Purchase(item: "VIP", price: 50, then:
   [ApplyTemplate(id: "VIP", mode: Absolute), Message("You are VIP now.")]),
   …])`. The template needs `template screens VIP on`, and a flag that a
-  purchase sets needs `flag define <flag> --screens`; until they have it,
+  purchase sets needs `flag define <flag> --screen-settable`; until they have it,
   the member is told the purchase isn't ready and nothing is spent (the
   board's log says what to set). A purchase has no end of its own: a
   template has no last day, so to sell a month, give each buyer one with
@@ -1202,11 +1209,21 @@ toolbox; in the middle the screen; on the right its **Items** and
 **Files**, and **Selected** below them. The board can be running or
 stopped while you work.
 
+One builder is open per board: starting it again (or pressing **Edit**
+in thea-conf) brings the open one forward, on the screen asked for.
+The builder keeps an eye on the board folder while it is open. A
+screen changed by hand, made or deleted shows at once, and so does a
+draft the board published at its set time.
+
 ### Selecting, moving and sizing
 
 - Click an item to select it; Ctrl+click or Shift+click adds or
   takes away; drag on the background for a rubber band; Ctrl+A
-  selects all; Tab and Shift+Tab step through them; Esc clears.
+  selects all; Tab and Shift+Tab step through them (faded items
+  too; sounds and includes have no place to step to); Esc clears.
+  The same goes in the **Items** list. Several selected keep the
+  order you picked them in: **Same size as the first** takes the
+  first one's size. A line is drawn the way you drag it.
 - Drag to move, and the eight grab handles to resize (Shift keeps
   the shape, Alt resizes round the middle). Things snap to the grid
   and line up with other items, the middle of the canvas and your
@@ -1240,9 +1257,13 @@ stopped while you work.
   name and what it does.
 - **Pictures and sounds**: drop them on the canvas from the file
   manager, or use the **Files** tab beside **Items**, which lists the
-  screen's pictures, sounds and fonts, how often each is used, and
-  can add, put on screen, replace, and remove those nothing uses.
-  They travel inside the screen.
+  screen's pictures and sounds, how often each is used, and can add,
+  put on screen, replace, and remove those nothing uses. They travel
+  inside the screen, and land on the grid. Each is looked at first: a
+  file that isn't really a picture or a sound is refused. (A screen's
+  own fonts aren't drawn yet, so fonts are refused too; choose one of
+  the faces under **Typeface**. Sounds travel with the screen, but
+  the terminal doesn't play them yet.)
 
 ### Arranging and changing
 
@@ -1279,7 +1300,8 @@ stopped while you work.
   press OK. **Ask yes or no first** and **Only if…** take steps of
   their own for each answer. The box itself still takes the steps
   typed as screen format, one a line, such as `Goto("games")` or
-  `Back`. (**Look when pointed at** and **Look when pressed** are
+  `Back`; a step with more than one part names them:
+  `Document(name: "rules", title: "House rules")`. (**Look when pointed at** and **Look when pressed** are
   how the button looks, not what it does.)
 - Other fields that take screen format have a **Choose…** of their
   own. The two looks offer lighter, darker, a line round it or a
@@ -1305,7 +1327,8 @@ stopped while you work.
   opens the screen welcome".
 - **Items** lists everything in drawing order (lower in the list is
   drawn on top). Drag a row to a new place, or onto a condition
-  group's **then** or **else**, to put it inside; select several and
+  group's **then** or **else** (an empty one says "empty: drag items
+  here"), to put it inside; select several and
   drag one of them to move them all. The arrow on a group folds it
   away. The eye hides an item on the builder's canvas so you can get
   at what's under it, and the lock keeps clicks, dragging and the
@@ -1330,10 +1353,12 @@ stopped while you work.
 - **Snap boxes** (the dashed-square tool beside the pointer) are
   orange boxes you draw on the canvas for things to drop into. A
   button, picture or text dragged or drawn over one snaps into it,
-  filling the cell under it; split a box into columns and rows and
-  four buttons dropped one after another make a tidy column.
+  filling the cell under it. Split a box with **Across** and **Down**:
+  it fills row by row, so a box one across makes four buttons dropped
+  one after another a tidy column, and two across makes two rows of
+  two.
   Double-click a box's tab for its settings: its name, what it holds
-  (anything, buttons, pictures or text), columns, rows, gap,
+  (anything, buttons, pictures or text), Across, Down, gap,
   padding, and whether pictures keep their shape (and where they
   sit) or fill the cell. Click the tab to choose the box: drag the
   tab to move it with everything in it, drag its handles to resize
@@ -1354,7 +1379,14 @@ stopped while you work.
 
 Your changes go to a **draft** members don't see (in
 `screen-drafts/` in the board folder), saved by themselves as you
-work and when you close it. Ctrl+Z and Ctrl+Shift+Z undo and redo.
+work and when you close it. Ctrl+S saves it at once. Ctrl+Z and
+Ctrl+Shift+Z undo and redo.
+
+If the published screen is changed by hand while you have a draft of
+it, the builder says so, and **Publish** asks before replacing it. A
+screen published over is always kept in **Versions published…**, hand
+changes included. A screen whose file is damaged can't be opened, but
+the builder offers its last version published, as a draft.
 
 - **Publish** (top right, or Ctrl+Shift+P) checks the draft against
   the board first. If it finds problems, such as a button going to a
@@ -1371,8 +1403,9 @@ work and when you close it. Ctrl+Z and Ctrl+Shift+Z undo and redo.
   folder.
 - **Publish at a set time…** publishes the draft at a time you pick
   (in this computer's time), as the draft is then: you can go on
-  working on it till then. The board does it only while it's open; if
-  it's closed then, it publishes the screen when it next opens. The
+  working on it till then. The board does it within about 15 seconds
+  of that minute, and only while it's open; if it's closed then, it
+  publishes the screen when it next opens. The
   title under the window's name shows the time set; **Cancel the set
   time** keeps it a draft.
 - **Throw the draft away…** goes back to the published screen (a
@@ -1404,7 +1437,8 @@ work and when you close it. Ctrl+Z and Ctrl+Shift+Z undo and redo.
   they would for them:
   they go to other screens (the builder opens them, your drafts
   included), go back, and set flags, which change what shows.
-  What only the board can do, such as opening mail, is described at
+  What only the board can do, such as opening mail or going forward
+  again, is described at
   the bottom of the window. Esc, or Try it again, goes back to
   building.
 
@@ -1412,14 +1446,18 @@ work and when you close it. Ctrl+Z and Ctrl+Shift+Z undo and redo.
 
 - **For screen readers.** Every button and field needs words a
   screen reader can say: a button's caption does, and a picture
-  button, hotspot or icon-only button needs a **Label**; a field
-  needs a Label. Every picture needs **Alt text** saying what it
-  shows, or marking as **Decoration** if it shows nothing a member
-  needs. The builder won't publish a screen until it has them:
-  **Screen reader check…** (in the menu beside Publish) lists what's
-  missing, **Select** picks each one so you can fill it in, and a
-  picture has **Only decoration**. It also lists text that is hard
-  to read against what's under it, as a warning.
+  button, hotspot or icon-only button needs **Said by screen
+  readers** filled in (a tip isn't enough); so does a field. Every
+  picture needs **Said by screen readers** saying what it shows, or
+  the tick **Only decoration** if it shows nothing a member needs.
+  The builder won't publish a screen until it has them: **Screen
+  reader check…** (in the menu beside Publish) lists what's missing,
+  **Select** picks each one so you can fill it in, a picture has
+  **Only decoration**, and a button with a tip has **Use its tip**.
+  The window checks again as you change the screen, and follows the
+  screen you open. It also lists text that is hard to read against
+  what's under it, as a warning. Hotspots, which members can't see,
+  have a faint dashed outline in the builder.
 - **Tab order.** Arrange → **Set the Tab order** shows the order Tab
   goes through the buttons and fields, as numbers. Click them in the
   order you want; those you don't click come after, in list order.
