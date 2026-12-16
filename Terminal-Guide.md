@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `e5eef74`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `1714e04`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -77,7 +77,11 @@ The terminal opens on your **board list**.
   **checked by name** there instead: the terminal checks it the usual
   way on every visit, so the board can renew it without a warning. If
   such a board ever can't show a valid one, the terminal doesn't
-  connect, and says why.
+  connect, and says why. The terminal trusts the authorities your
+  computer trusts. This works only when you dial the name the board's
+  certificate is for: dial it by IP address, or by another name, and
+  the terminal remembers its key instead, so a renewal with a new key
+  then brings the red warning below.
 - If a board ever shows a different key, you get a red warning,
   **"this board's key has changed"**, even when the new key comes with a
   certificate for the board's name. Someone may be pretending to be
@@ -90,7 +94,7 @@ The terminal opens on your **board list**.
 If the line drops during a visit, the terminal offers **Connect again**, or
 **Back to the board list**. A visit that comes back within about a minute
 carries on where it was, windows and all. Later, or after the board has
-restarted, you are back at the sign-in screen: the windows of the old call
+restarted, you are back at the sign-in screen: the windows of the old visit
 close, and you sign in again.
 
 ## 3. Signing in and joining
@@ -111,11 +115,16 @@ close, and you sign in again.
   The house rules are on the right; tick **I agree to the house rules**
   to join.
   - A **username** has 2 to 24 characters: it starts with a letter, and
-    may have letters, digits, spaces, `_`, `-` and `.`. Case doesn't
+    may have the letters A to Z (without accents), digits, spaces, `_`,
+    `-` and `.`. Names that would pass for the board itself (`Board`,
+    `The admin`, `Guest 2`, the board's name…) are kept for it. Case doesn't
     matter when you sign in (`ann` is `Ann`), and nobody else can take a
     username that differs from yours only in case.
   - A **password** has at least 10 characters. A few words make a good
     one.
+  - Your real name, and later **Where you are** and **A line about you**,
+    are kept as plain text: marks that turn text around and characters
+    that can't be seen are taken out.
   - If the board turns the form down for something else (a username
     already taken, say), your passwords stay filled in; if the passwords
     were the problem, type them again.
@@ -126,9 +135,9 @@ close, and you sign in again.
   approved. Meanwhile **F5 Chat with admin**
   lets you leave the admin a message.
 - Some boards let you **visit as a guest**, without an account: choose
-  **Visit as a guest**, with the username and password left empty. Guests
-  can read but not write: **Mail** and **Chat** are gray for them ("for
-  members"). Their **F5 Chat with admin** leaves the admin a message.
+  **Visit as a guest** (a username or password typed in is not used).
+  Guests can read but not write: **Mail** and **Chat** are gray for them
+  ("for members"), and so is the bottom bar's **F3 Mail**. Their **F5 Chat with admin** leaves the admin a message.
 - If the admin has reset your password, the board asks you to choose a
   new one when you sign in.
 
@@ -146,8 +155,12 @@ the admin to turn it off for you: you can't turn it off yourself.
 
 - The **main menu** has eight tiles. Click one, or press its key (the
   tile's tip shows it): **F** Forums, **I** Files, **M** Mail, **C** Chat,
-  **W** Who's online, **R** House rules, **B** Announcements and **L** Sign out.
+  **W** Who's online, **R** House rules, **N** News (the admin's
+  announcements) and **S** Sign out.
   Forums and Files say how many messages and files are new for you.
+- On other screens a button's underlined letter is its key. Where a
+  screen has boxes to type in (sign-in, Settings), it is **Alt** and the
+  letter, so typing that misses a box presses nothing.
 - The bar along the bottom: **Back** (Backspace), **F2 Main menu**,
   **F3 Mail**, **F4 Who's online**, **F5 Chat with admin** and **F10 Sign out**.
 - The menu bar at the top:
@@ -162,7 +175,7 @@ the admin to turn it off for you: you can't turn it off yourself.
     editor** (section 14).
   - **Board** is the board's own menu: Main menu, Back, Forums, Files,
     Mail, Chat, Who's online, Settings and Sign out. House rules and
-    Announcements are on the main menu only, and so is its **Admin** button
+    News are on the main menu only, and so is its **Admin** button
     (the admin's notes), for those who may use it.
 - The **status bar** at the very bottom shows the board, your username, the
   screen you're on, the last notice, **Do not disturb**, whether your keys
@@ -174,7 +187,7 @@ the admin to turn it off for you: you can't turn it off yourself.
   admin, the time left) pop up in the top corner of every window, so you
   see them while you write in one, and stay in the status bar. Click
   one to put it away.
-- Members the admin has given admin powers also have a **Admin** menu
+- Members the admin has given admin powers also have an **Admin** menu
   at the top; the admin guide describes it.
 - **Add-ons** are extras a board adds: games, polls, forms, and things
   shown on its screens. They run on the board, never on your computer.
@@ -208,9 +221,10 @@ a club board. What happens after it is up to the board: you may be put
 back on what new members get, or be told at sign-in that the account has
 ended.
 
-## 5. Announcements and house rules
+## 5. News and house rules
 
-**Announcements** and **House rules** open as formatted documents in a
+**News** (the admin's announcements, in a window titled
+**Announcements**) and **House rules** open as formatted documents in a
 window: headings, bold, lists, pictures and links. Links to the web ask
 before they open your browser. Pressing the button again brings the
 open window to the front rather than opening another.
@@ -236,8 +250,8 @@ topic on the right.
   bigger); its buttons come back when you send or cancel.
 - Your own messages have **Change** (for a while after posting,
   15 minutes on the starter board) and **Delete**.
-- The board shows the forum screen's "N new messages since your last
-  call" on the way in.
+- The Forums screen says how many messages are unread ("N unread
+  messages waiting for you"), and counts down as you read them.
 
 ## 7. Files
 
@@ -276,14 +290,18 @@ volume. It plays while the rest
 arrives. It needs GStreamer (section 1); without it, the viewer says the
 video can't be played here and offers **Download**.
 
-**Music.** Click a song (or its **Play** in the details) to play it and
-the songs after it in the list; **Play all** plays every song on show,
-and **Add to queue** puts one after those already queued. The music bar
+**Music.** In the **Thumbnails** view, click a song to play it: the
+queue then holds every song on show, starting from that one. In the
+**Details** list a click opens the song's details; press **Play** there.
+**Play all** plays every song on show, and **Add to queue** puts one
+after those already queued. **Play** and **Play all** start a new queue
+in place of the one there was. The music bar
 along the bottom of the Files window shows the cover, the song's name and
 who it is by, with previous, pause and next, a bar to seek and **Sound**
 for the volume; **Queue** lists what will play (click one to play it,
 **✕** to take it out). Music keeps playing while you use other windows,
-until you close the Files window, and waits while a video plays.
+until you close the Files window. It pauses while a video plays, and
+plays on when you close the video.
 
 **Ratings.** Pictures, videos and songs can be given 1 to 5 stars: click
 the stars in the file's details, in the viewer's top row or in the music
@@ -304,7 +322,7 @@ the list: what had arrived is thrown away (and still counts against your
 allowance), so sending it again starts from the beginning. A transfer the
 board refused shows why, with **Retry** to try again (say, once the admin
 has given you more) and **Remove**; it waits for you, even at your next
-call. **Clear finished** tidies up. If the line drops, the queue is kept:
+visit. **Clear finished** tidies up. If the line drops, the queue is kept:
 the next visit carries on from where it stopped. Unfinished downloads wait
 in the same folder as hidden `.part` files. Sizes are counted in 1024s:
 the terminal's MB is the settings' MiB.
@@ -330,7 +348,7 @@ earn download allowance each time another member downloads your file.
 for approval** in the Files window. Click an upload to check it:
 **Download**, **View** and **Play** cost nothing while it waits, and
 **Looks like** names files on the board it resembles. Then choose
-**Approve**, **Approve with bonus** (some MiB of download allowance for
+**Approve**, **Approve with bonus** (some MB of download allowance for
 the uploader), or type a **Reason** and choose **Reject…**, then
 **Reject** to confirm.
 
@@ -340,7 +358,10 @@ you have left is refused before it starts, and an interrupted download
 costs only what arrived. Watching a video counts against streaming,
 playing music against its own music allowance, and looking at pictures
 against viewing, never against downloads; each is refused politely when
-used up.
+used up. A song is held to its allowance as a download is: one that would
+go past what you have left doesn't start (the music bar says so), and
+every time you play a song counts again, even the same song on the same
+day.
 
 Some boards also ask for uploads in return (a **ratio**, such as three
 downloads for each of your approved uploads, after a free start), and
@@ -363,7 +384,8 @@ uploading.
 
 ## 8. Search
 
-**Search for a file** on the Files screen opens the **Search** window. Type
+**Search for a file** on the Files screen, or **Search the forums** on
+the Forums screen, opens the **Search** window. Type
 some words and press **Enter**. It finds files, forum messages, documents
 and members: only what you may see. Every word must be there, and the last
 may be the start of a word (`sun` finds "sunset"). Click a result to open
@@ -374,7 +396,7 @@ the message and framed in yellow, and a document in its window. At most
 **Members** are found by their username and by what they wrote about
 themselves (section 15): where they are, their line and the board's
 own profile fields. Each shows their picture, when they joined and
-last called, and those answers. Fields only the admin may see are not
+last visited, and those answers. Fields only the admin may see are not
 shown to you, and not searched. Guests don't get members.
 
 - **Write to …** starts a letter to them.
@@ -383,7 +405,8 @@ shown to you, and not searched. Guests don't get members.
   **Report**. The member isn't told who reported them. You can report a
   profile once. When enough members have, the board hides it until the
   admin has looked: you then see the username with "Hidden from members
-  after reports" and nothing else.
+  after reports", when they became a member and **Write to …**, and
+  nothing else.
 
 ## 9. Chat rooms
 
@@ -428,19 +451,19 @@ people you write to can open them: not the board, not even the admin.
 For this, the terminal makes **keys** for you on each board.
 
 **The first time** you sign in, the terminal makes your keys and asks you
-to choose a **key passphrase** (a few words). The passphrase locks a
+to choose a **key passphrase** (a few words, at least 12 characters). The passphrase locks a
 backup copy of your keys that the board keeps, so you can read your mail
 on another computer. The board never sees the passphrase, and nobody can
 reset it. Leave **Also make a recovery code** ticked: the terminal then
 shows a **recovery code** once, which also opens the backup. Write it
 down or print it, and keep it somewhere safe.
 
-**On later calls:**
+**On later visits:**
 
 - On a computer with a system keyring (most Linux desktops, Windows), the
   keys open by themselves.
 - Without a keyring, the terminal asks for your key passphrase once per
-  call (**Unlock**). **Later** skips it. You can still use the board, but
+  visit (**Unlock**). **Later** skips it. You can still use the board, but
   you can't read or send private messages until you unlock: **Window →
   Keys and safety numbers → Unlock my keys** brings the question back
   (or **Set up my keys**, if you chose **Not now** the first time).
@@ -568,8 +591,9 @@ on the starter board:
   a window of its own, where everyone with it open plays together
   (anyone presses **Start a game**; answer with **A** to **D**), and the
   board's poll is beside it: pick an answer and press **Vote**, and the
-  results show as bars. If the admin hasn't switched them on, trivia
-  says it isn't working and the poll shows nothing.
+  results show as bars. If the admin hasn't switched them on, the
+  trivia box says it isn't running (with no **Play trivia** button) and
+  the poll shows nothing.
 - **Two-step sign-in** (section 3).
 - **About you**: **Where you are** (a town, a state or a country, at
   most 40 characters) and **A line about you** (at most 160). **Save**

@@ -1,4 +1,4 @@
-*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `e5eef74`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `1714e04`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS screen format, version 1 (draft)
 
@@ -64,7 +64,7 @@ There are three kinds of screen:
 | `Session` | Sent once per session, then reused |
 | `Persistent` | Kept on the member's machine between sessions and reused until it changes |
 
-There is no screen ID or revision number to keep up: TheaBBS uses a content hash, computed by the server, so nobody has to bump numbers. Only the parts that do not depend on the member can be cached. Conditions are resolved per member, so the server caches each distinct result, not the source.
+There is no screen ID or revision number to keep up: TheaBBS uses a content hash, computed by the server, so nobody has to bump numbers. Only the parts that do not depend on the member can be cached. Conditions are resolved per member, so the server caches each distinct result, not the source. Text with a placeholder that changes by the minute (`time.*`, `date.*`, `session.minutes_on`, `session.time_left`) is the exception: in a `Session` or `Persistent` screen it is sent with those placeholders left empty, and the board fills it in right after the screen shows (and each minute after), so a footer with the clock does not make a new copy every minute. Other placeholders (`{user.username}`) are filled in before the hash, so such a screen is kept once per member.
 
 ### 4.2 Transitions
 
@@ -100,7 +100,7 @@ Any item may carry an `id: "name"` so actions can refer to it (`SetText`, `Selec
 - **Points** are `(x, y)` in canvas units, from the top left. **Rectangles** are `(x, y, w, h)`.
 - **Spelling**: the format uses American English (`color`, `Center`). Files written with the older British keywords (`colour`, `Centre`) still load the same.
 - **Colors** are `"#rrggbb"` or `"#rrggbbaa"`, `"transparent"`, or any of the 148 CSS (web) color names, case ignored: `"gold"`, `"skyblue"`, `"darkslategray"` and so on, with both spellings of gray (`"gray"` and `"grey"`), as in CSS. They include the 16 classic names: `black`, `maroon`, `green`, `olive`, `navy`, `purple`, `teal`, `silver`, `gray`, `red`, `lime`, `yellow`, `blue`, `fuchsia`, `aqua`, `white`.
-- **Patterns** (our own tiles, #2): dots `dots-sparse`, `dots-12`, `dots-25`, `dots-50`, `dots-75` and `confetti`; `checker` and `checker-small`; lines `grid`, `grid-dotted`, `stripes-horizontal`, `stripes-vertical`, `stripes-diagonal` and `stripes-diagonal-back`; and `bricks`, `weave`, `basket`, `zigzag`, `diamonds`, `scales`, `waves`, `crosses`, `rings`, `hearts` and `triangles`. Names are lowercase; another name is a problem when the screen is checked. For more colors, use a picture (`Image`, §6.4).
+- **Patterns** (our own tiles, #2): dots `dots-sparse`, `dots-12`, `dots-25`, `dots-50`, `dots-75` and `confetti`; `checker` and `checker-small`; lines `grid`, `grid-dotted`, `stripes-horizontal`, `stripes-vertical`, `stripes-diagonal` and `stripes-diagonal-back`; and `bricks`, `weave`, `basket`, `zigzag`, `diamonds`, `scales`, `waves`, `crosses`, `rings`, `hearts` and `triangles`. Names are lowercase; another name is a problem when the screen is checked (and is drawn as a 50 % checker of its two colors). A tile is 8 canvas units square; on a screen drawn smaller than the canvas, each dot is kept one pixel, so a pattern looks the same at any size instead of breaking up. For more colors, use a picture (`Image`, §6.4).
 - **Pen**: `Pen(color: "...", width: 1, style: Solid)`. Styles: `Solid`, `Dash`, `Dot`, `DashDot`, `DashDotDot`. Width 0 draws nothing; width 1 always shows at least one pixel; wider lines scale with the window.
 - **Fill**: `None`, `Solid(color)`, `Hatch(kind, color, background)`, where `background` is a color or `None` (six kinds: `Horizontal`, `Vertical`, `ForwardDiagonal`, `BackwardDiagonal`, `Cross`, `DiagonalCross`; no background means transparent), `Pattern(name, fg, bg)`, one of the named 8×8 patterns below in two colors, and `Gradient(...)` (D-31): `Linear(from: (x, y), to: (x, y), stops: [(0.0, "navy"), (1.0, "black")])` or `Radial(center: (x, y), radius: r, stops: [...])`.
 
@@ -138,7 +138,7 @@ Text(
 
 - **Size** is `(width, height)` in canvas units; a width of 0 means "natural for this height".
 - **Style**: any of `Bold`, `Italic`, `Underline`, `Strike`.
-- **`&` hot keys**: in a button caption, `&` before a letter underlines it and makes it the key (`&&` is a literal `&`). In other text `&` is literal.
+- **`&` hot keys**: in a button caption, `&` before a letter underlines it and makes it the key (`&&` is a literal `&`); on a screen with a field to type in, the key is Alt+letter there, so letters typed outside a field press nothing. In other text `&` is literal.
 - **Faces** are logical names that TheaBBS maps to bundled fonts, so every member sees the same thing: `serif`, `sans`, `mono`, `symbol`, `dingbats`, `script`, `logotype`, plus any font the admin installs in `assets/fonts/`. The bundled fonts (`assets/fonts/README.md`): Liberation Serif, Sans and Mono; Noto Sans Math for `symbol`; Noto Sans Symbols 2 for `dingbats`; Great Vibes for `script`; Cinzel for `logotype`.
 - **Placeholders** in `{...}` are filled in on the server before sending (section 10). `{{` and `}}` are literal braces.
 - **Languages**: `text` is the system default; `lang` gives translations by language tag. The member sees their own language when there is one.
@@ -223,9 +223,9 @@ Button(rect: (300, 940, 140, 120), style: Flat(caption: "Chat"),
 Button(rect: (460, 960, 64, 64), style: Raised(caption: ""), tip: "Mail",
        icon: Some(Icon(src: "img/icons/mail.png", size: 32)), actions: [Mail]),
 ```
-- **Label** (optional, D-95): what a screen reader says for the button. Left out, a captioned button is read by its caption; a `Hotspot` or `ImageButton` has nothing to read, so give it one. The screen builder won't publish a screen with a button or field it can't read out.
+- **Label** (optional, D-95): what a screen reader says for the button. Left out, a captioned button is read by its caption; a `Hotspot` or `ImageButton` has nothing to read, so give it one. The screen builder won't publish a screen with a button or field it can't read out, and neither does the board when a draft's set time comes.
 - **Tab order** (optional, D-95): `tab: Some(n)` gives the button its place when Tab moves between buttons and fields, lowest first; those without one come after, in list order. Fields take `tab` too.
-- **Overlap**: where buttons overlap, the one **earlier** in the list wins.
+- **Overlap**: where buttons overlap, the one **earlier** in the list wins, even where a later one is drawn over it (the builder's Try it does the same).
 - **Actions** run in order when the button is pressed. They may contain `If` groups, which the server checks at the moment of the press.
 - A button may be inside an `If`. Then it exists only for members for whom the condition holds.
 

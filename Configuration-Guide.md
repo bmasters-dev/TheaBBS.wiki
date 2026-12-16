@@ -1,10 +1,13 @@
-*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `e5eef74`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/conf.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/conf.md) in the repository (commit `1714e04`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Setting up a TheaBBS board: the configuration guide
 
 This guide is for the **admin**. It covers `thea-conf`, the
 configuration app, as of milestone M11: one window where you
-set up the whole board without typing a command. The admin guide
+set up nearly the whole board without typing a command. A few things are
+still only in `thea-admin`: making an account (`user create`, for a
+walled garden), choosing the template new members get (`join template`),
+and the profile pictures you give members. The admin guide
 ([`admin.md`](Admin-Guide)) explains what each thing does and gives the `thea-admin`
 command for it. This guide says where to find it in the window.
 
@@ -60,7 +63,7 @@ How people join and connect, the time, and the settings file.
   a photo that has them.
 - **Invitations**, for the invite way of joining: **Make an invitation**
   for so many joins and so many days (0: no end date) and **Make one**.
-  The new code is shown at the top, with its number, until you leave the
+  The new code is shown under **Make one**, with its number, until you leave the
   page: give it to whoever you invite. The codes still good are listed
   by number, each with **Revoke**.
 - **Time**: the board's **Time zone** (a name such as
@@ -70,7 +73,11 @@ How people join and connect, the time, and the settings file.
 - **The settings file**: every setting of `thea-server.toml`, section by
   section (`[board]`, `[server]`, `[files]`, `[time]` and so on). A change
   is checked the way the board checks the file and saved with your
-  comments kept. These are used the **next time the board starts**:
+  comments kept: numbers must be whole numbers, percents 0 to 100, and a
+  **home** screen that isn't in the screens folder is saved but said in
+  red at once (the board warns of it at each start too, and `thea-admin
+  screen check` lists it). The `[paths]` section is shown, not changed:
+  edit those by hand with the board stopped. These are used the **next time the board starts**:
   restart it from the launcher (**5) Restart the board**).
 
 ## 3. Members
@@ -130,14 +137,18 @@ Three tabs at the top.
   - **Ratios**: download ratio by size and by files (`3:1`), and the free
     start before each counts.
   A change reaches every member on the template. **Remove…** takes a
-  template away: its members lose its flags and allowances and keep their
-  own. It says first who is on it. The templates for joining, approval and
+  template away: its members lose its flags and its allowances, and with
+  them its limits (a member on a template that allowed 5 MB a day has no
+  download limit afterwards, unless their own allowances set one); they
+  keep their own. It says first how many members are on it. The templates for joining, approval and
   guests, and the one ended accounts move to, can't be removed.
 - **Flags**: the **Defined flags**, each with **Change…**, and **Define a
   flag, or change one**: its name, **What it means**, and **Who has it**
   (**everyone has it**; **screens may set it**). **Remove…** takes a flag
   away from its definition and from every member and template that has
-  it, after saying who does; the `admin` flag stays.
+  it, after saying how many members and templates have it (and whether
+  it is given to everyone); the `admin` flag stays. Screens that test it
+  find it off afterwards.
 - **Permissions**: who may do what on the whole board. **Admin powers**
   (`admin.users`, `admin.files`, `admin.forums`, `admin.screens`,
   `admin.settings`, `admin.chat`, `admin.monitor`) and **Files and
@@ -156,16 +167,18 @@ rooms**.
   its libraries, and **Who may, in this forum** (read, write, start
   topics, delete). **Remove…** deletes the forum with its topics and
   messages, after asking; a forum that still has libraries can't go, so
-  move or remove them first.
+  move them (**Forum** on each library's page) or remove them first.
 - **Libraries**: make one (name, title, forum, **members may
   upload**); its folder is `files/<name>` in the board folder, to change
-  on the library's page. Choose one for its title and description, **Members**
+  on the library's page. Choose one for its title, description, folder
+  and **Forum** (moving a library takes its files, counts, ratings and
+  permissions along; those it leaves unset follow the new forum), **Members**
   (**Uploads**; **Uploads wait for approval**; **Shown as** a list or a
   gallery at first), **Who may, in this library** (view, download, upload
   and the rest, each a condition, empty to follow the forum),
   **Folder and library** (**Scan** reads the folder for new and
   changed files, in the background; **Remove…** forgets the library but
-  keeps the folder), and **Files**. Choose a file (**Open…**) for its
+  keeps the folder, after saying how many files' records go), and **Files**. Choose a file (**Open…**) for its
   details: title and description (**Save the description**), **Price and
   uploader**, and **Approve or remove**. **Back to the library** (Alt+Left) goes
   back.
@@ -183,8 +196,8 @@ rooms**.
 - **Broadcast**: a **Message** (up to 500 characters) **To** one member
   or, left empty, everyone who's online now; **Send**. Members who come
   later don't see it.
-- **Left for you**: what members left when nobody answered "Page the
-  admin", newest first, each with **Delete…**.
+- **Left for you**: what members left when nobody answered "Ask the
+  admin to chat", newest first, each with **Delete…**.
 
 ## 7. Documents and screens
 
@@ -207,7 +220,7 @@ rooms**.
 
 ## 8. Statistics
 
-Views, streams and downloads of the board's files. Choose what about
+Views, streams, songs and downloads of the board's files. Choose what about
 (**the whole board**, **one member** by username, or **one file** as
 `library/file`, such as `main/welcome.txt`), how far back the lists go
 (ever, or the last 7, 30 or 365 days),
@@ -273,7 +286,9 @@ grant it (the admin guide, section 18).
   file, or **Choose a file…**, then **Install**. A newer version by the
   same author replaces the one installed; for anything else with the
   same name (an older version, or another author's) it asks **Install it
-  anyway?** first, and another author's starts with nothing granted.
+  anyway?** first. Another author's starts afresh: off, with nothing
+  granted and none of the old one's settings or notes, and the old one
+  stops at once.
 - Each add-on in the list shows its name and version, who made it, and
   **It asks to:** what it wants to do, in words. Read that before you
   grant it.
