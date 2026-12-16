@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `6ac3dee`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `221c408`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the admin, when you are back at the machine
 
@@ -321,6 +321,15 @@ Items are deleted as they're done (tell Claude, which keeps this file).
 
 ## Choices made for you (check when convenient)
 
+- **Fill patterns by name, our own (#2, M11).** The screen format used
+  to promise numbered pattern sets (`classic2-01` and on, some in 16
+  colors) that were never drawn. Now there are 25 two-color patterns
+  of our own with plain names: dots in five densities and `confetti`,
+  two checkers, grids and stripes, `bricks`, `weave`, `basket`,
+  `zigzag`, `diamonds`, `scales`, `waves`, `crosses`, `rings`, `hearts`
+  and `triangles`. Any other name is a problem when the screen is
+  checked. No 16-color patterns: a picture does that better. Say if
+  you'd like more patterns or other names.
 - **Removing a member (#62, D-74), as you said: my recommendation, with
   the law in mind.** **Members → Remove…** asks: **Remove** (posts and
   uploads stay, shown as by "a former member"; their mail, keys and the
