@@ -1,4 +1,4 @@
-*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `06efc0e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/addons.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/addons.md) in the repository (commit `e6f258c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Writing add-ons
 
