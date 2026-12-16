@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `e6f258c`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `c228df1`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -10,6 +10,8 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Added
 
+- **Screens kept between visits** (#22): a screen marked `cache: Persistent` is shown from the
+  terminal's cache on later visits instead of being sent again (protocol 1.2).
 - **Certificates checked by name** (#20, D-08): a board with a certificate for its name from an
   authority the computer trusts (Let's Encrypt and the like) is checked the usual way, not pinned,
   so a renewal with a new key doesn't warn; the board list says "checked by name". Such a board
