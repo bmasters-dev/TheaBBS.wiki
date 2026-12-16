@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `b38862e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `bdf4a5a`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -55,6 +55,10 @@ The terminal opens on your **board list**.
   **Notes**. Then **Save**.
 - **Connect** calls the board. **Edit** changes its entry.
   **Remove** asks again before it removes the board.
+- **Export…** saves your list in a `.theaboards` file to give a friend:
+  the names and addresses only, never your sign-ins or the boards' keys.
+  **Import…** adds the boards from such a file that aren't on your list
+  yet.
 - **Someone else** shows once this computer remembers your sign-in
   (section 3). It calls without it, so another member at the same
   computer can sign in; your remembered sign-in stays for next time.
