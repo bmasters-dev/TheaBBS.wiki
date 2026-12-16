@@ -1,4 +1,4 @@
-*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `89af96d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `3129e48`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS screen format, version 1 (draft)
 

@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `89af96d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `3129e48`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -10,6 +10,10 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Added
 
+- **Camera notes left out of uploads** (#76): **Send a file** offers to leave out the notes a
+  camera writes into a photo (where and when it was taken), ticked by default; the picture is
+  copied, not encoded again. An admin can keep them board-wide (`thea-admin camera-notes keep`,
+  or **Board → Uploads** in `thea-conf`); members are then warned before sending one.
 - **Removing forums, chat rooms, templates and flags** (#62): `thea-admin forum|room|template|flag
   remove` and **Remove…** in `thea-conf`, each saying first what goes with it.
 - **Fill patterns** (#2): 25 named two-color patterns of our own (`dots-25`, `bricks`, `waves`,
