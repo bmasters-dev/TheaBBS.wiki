@@ -1,4 +1,4 @@
-*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/expressions.md) in the repository (commit `3129e48`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/expressions.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/expressions.md) in the repository (commit `d20b8ae`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS expression language (draft)
 
@@ -84,7 +84,7 @@ list       = "[" (expr ("," expr)*)? "]"
 | `user.remembered.list` | text | those computers, one per line, newest first: "thea-term 0.6.0 on Linux, last here December 14, 2026" (at most six) |
 | `user.may.admin.<power>` | boolean | the member holds that admin power ([`accounts.md`](Accounts) §4.2): `users`, `files`, `forums`, `screens`, `settings`, `chat` or `monitor` |
 
-`<resource>` is `minutes`, `download_bytes`, `download_files`, `stream_bytes` (bytes of video watched in the viewer) or `view_files` (pictures opened in the viewer); `<period>` is `call`, `day`, `week`, `month` or `ever`. Example: `user.left.minutes` is the time the member has left right now.
+`<resource>` is `minutes`, `download_bytes`, `download_files`, `stream_bytes` (bytes of video watched in the viewer), `music_bytes` (bytes of music played, D-103) or `view_files` (pictures opened in the viewer); `<period>` is `call`, `day`, `week`, `month` or `ever`. Example: `user.left.minutes` is the time the member has left right now.
 
 ### 3.2 The session: `session.*`
 

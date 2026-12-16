@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `3129e48`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `d20b8ae`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the admin, when you are back at the machine
 
@@ -320,6 +320,16 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   computer only, beside the keys.
 
 ## Choices made for you (check when convenient)
+
+- **The music player is a bar in the Files window (#123, M11).** Songs
+  stream over the Files window's connection, like videos, so the player
+  lives along the bottom of that window rather than in a window of its
+  own: cover, song and artist, previous, pause, next, seek, volume and a
+  **Queue** list. It keeps playing while you use forums, chat and the
+  rest, and stops when you close the Files window. A video starting
+  pauses the music. Clicking a song plays it and the ones after it in
+  the list. Say if you'd rather have a separate window that outlives
+  the Files window (more plumbing, same features).
 
 - **Fill patterns by name, our own (#2, M11).** The screen format used
   to promise numbered pattern sets (`classic2-01` and on, some in 16
