@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `ec814ea`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `787ba57`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -1543,7 +1543,9 @@ current value beside the icon. Boxes that ask first keep their words.
   turns the list round.
 - With nothing selected, **Selected** shows the screen's own
   settings: its title, canvas size, background color or picture,
-  the margin color round a canvas of another shape, how members'
+  the margin color round a canvas of another shape (left unset, a
+  picture background carries its own edge colors out into the
+  margins), how members'
   terminals keep it, the wipe it arrives with and how long that
   takes, and its menu bar and timers as screen format.
 - The **history** button (the clock beside undo and redo) lists

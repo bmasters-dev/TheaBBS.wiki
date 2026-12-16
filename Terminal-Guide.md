@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `ec814ea`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `787ba57`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -169,7 +169,10 @@ the admin to turn it off for you: you can't turn it off yourself.
     remembers it, and you can set it before you connect.
   - **Go → Back, Forward, Home** (Alt+Left, Alt+Right, Alt+Home) move
     between screens like a web browser.
-  - **Window** lists the windows you have open ("No windows open" when
+  - **Window → Full screen** (F11) gives the whole display to the board's
+    screen, with no menu bar and no status bar; F11 again brings them back.
+    On a wide (16:9) display the screen then fills it edge to edge.
+  - **Window** also lists the windows you have open ("No windows open" when
     there are none), and has **Bring all to
     the front**, **Keys and safety numbers** (section 11) and **Try the
     editor** (section 14).
