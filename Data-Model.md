@@ -1,4 +1,4 @@
-*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `1714e04`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `ec814ea`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS data model (draft)
 
