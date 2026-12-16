@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `bdf4a5a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `06efc0e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -319,6 +319,14 @@ stop_for_uploads = true     # the clock stops while a member uploads
 - `admin` is a display name. On the starter board, **Write to the
   admin** sends a letter to everyone holding the `admin` flag, unless
   `admin` is set to a member's username.
+- **The certificate.** A new board makes its own, and terminals remember
+  its key the first time they connect. If the board has a domain name and
+  a certificate for it from an authority such as Let's Encrypt, point
+  `certificate` at the full chain (`fullchain.pem`) and `key` at its key
+  (`privkey.pem`). Terminals that dial that name then check it the usual
+  way instead of remembering a key, so a renewed certificate never
+  warns them. The board reads the files when it opens: after a renewal,
+  close the board and open it again.
 
 ## 4. Who may connect and join
 

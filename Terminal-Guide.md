@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `bdf4a5a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `06efc0e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -67,6 +67,11 @@ The terminal opens on your **board list**.
   the first time it connects and checks it on every visit after that. If
   you want to be sure you reached the real board, compare the key with
   the one your admin published.
+- A board with a certificate for its name (as websites have) shows
+  **checked by name** there instead: the terminal checks it the usual
+  way on every visit, so the board can renew it without a warning. If
+  such a board ever can't show a valid one, the terminal doesn't
+  connect, and says why.
 - If a board ever shows a different key, you get a red warning,
   **"this board's key has changed"**. Someone may be pretending to be
   the board. Choose **Don't connect**, unless the admin told you the key

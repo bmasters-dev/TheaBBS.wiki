@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `bdf4a5a`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `06efc0e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -10,6 +10,10 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Added
 
+- **Certificates checked by name** (#20, D-08): a board with a certificate for its name from an
+  authority the computer trusts (Let's Encrypt and the like) is checked the usual way, not pinned,
+  so a renewal with a new key doesn't warn; the board list says "checked by name". Such a board
+  that later can't show a valid certificate is refused rather than learned afresh.
 - **Export and import the board list** (#26): Export… saves the names and addresses in a
   `.theaboards` file to give a friend, never sign-ins or keys; Import… adds the boards that aren't
   on the list yet.
