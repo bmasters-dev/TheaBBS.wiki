@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `5b5fc4d`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `4b0c4a3`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -325,8 +325,13 @@ stop_for_uploads = true     # the clock stops while a member uploads
   `certificate` at the full chain (`fullchain.pem`) and `key` at its key
   (`privkey.pem`). Terminals that dial that name then check it the usual
   way instead of remembering a key, so a renewed certificate never
-  warns them. The board reads the files when it opens: after a renewal,
-  close the board and open it again.
+  warns them. Members who visited before the switch remembered the old
+  key, so they see the red **"this board's key has changed"** warning
+  once: tell them beforehand, with the new key (the board's window
+  shows it as **board key:** when it opens), so they can choose **Trust
+  the new key**. The board reads
+  the files when it opens: after a renewal, close the board and open it
+  again.
 
 ## 4. Who may connect and join
 
@@ -773,9 +778,10 @@ thea-admin camera-notes [keep | leave-out]
 - **Search** finds files, forum messages, documents and members, each
   only for members who may see it. Documents have no permissions of their
   own, so every document in the documents folder can be found, except
-  those listed in `[search] hide_documents`. List there any document
-  meant for only some members (`"admin"`, or a folder such as
-  `"staff/"`); screens can still open them.
+  the admin notes (`admin`), which Search never shows, and those listed
+  in `[search] hide_documents`. List there any other document meant for
+  only some members (a name, or a folder such as `"staff/"`); screens
+  can still open them.
 - The starter board's main menu shows "N new" on the Files tile
   (`{user.new.files}`). A library counts as seen when the member opens it.
 
