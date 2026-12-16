@@ -1,4 +1,4 @@
-*This page is published from [`docs/architecture.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/architecture.md) in the repository (commit `221c408`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/architecture.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/architecture.md) in the repository (commit `8ff2689`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS architecture (draft)
 
