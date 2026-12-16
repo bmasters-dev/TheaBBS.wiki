@@ -1,4 +1,4 @@
-*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `787ba57`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/FOR-YOU.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/FOR-YOU.md) in the repository (commit `e538119`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # For the admin, when you are back at the machine
 
@@ -13,7 +13,7 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   [`docs/DECISIONS.md`](Decisions) lists them (music songs that don't fit aren't started, command-line
   removals now need `--yes` in scripts, names like "staff" or "support" can't be joined with,
   and so on). Say if any should go the other way.
-- [ ] **This week (0.11.0, D-108): a key to sign the packages (D-86, question 2).** When
+- [ ] **Later, not needed for 0.11.0 (D-110): a key to sign the packages (D-86, question 2).** 0.11.0 installs from downloaded .debs without it; the key brings updates through apt. When
   you are at the machine, tell Claude and it walks you through it step
   by step: a new OpenPGP key for TheaBBS releases only, its main key
   saved to a USB stick that then lives in a drawer, and a signing
@@ -38,17 +38,18 @@ Items are deleted as they're done (tell Claude, which keeps this file).
   It adds libraries only, nothing that runs; Claude does the rest
   (`scripts/build-debs.sh arm64`). If you'd rather not, a Raspberry Pi
   with Debian 13 can build them itself; tell Claude which you prefer.
-- [ ] **This week (0.11.0, D-108): switching on GitHub Pages for the package source (D-86,
+- [ ] **Later, after the key (D-110): switching on GitHub Pages for the package source (D-86,
   question 1).** The package source lives on a branch called
-  `gh-pages`, which the first 0.11 release makes. GitHub serves it only
+  `gh-pages`, which the first release with the key makes. GitHub serves it only
   once Pages is switched on: on GitHub, **Settings → Pages → Build and
   deployment**, Source "Deploy from a branch", branch `gh-pages`,
   folder `/ (root)`, Save. It's a repository setting, so Claude hasn't
   touched it; if you'd rather Claude did it for you, just say so. Nothing
   is needed before the release.
-- [ ] **High priority, whenever you get to it: Windows support for the
-  terminal.** Not a milestone; nothing waits for it (roadmap,
-  "Whenever"). Development stays on Debian: the terminal is
+- [ ] **Low priority, some day (decided 2026-12-16): Windows support for the
+  terminal, then perhaps the board (#148).** Not a milestone; nothing waits for it (roadmap,
+  "Whenever"). Rough size: the terminal in 2–3 working sessions, the board about as much
+  again; the slow part is the first GTK + GStreamer build for Windows. Development stays on Debian: the terminal is
   cross-compiled for Windows here, and a Windows 11 guest in VirtualBox
   is needed only to try the result. When you're ready to start, say so
   and we plan it together: the build, an installer, and how it gets its
