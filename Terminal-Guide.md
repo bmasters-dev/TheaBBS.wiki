@@ -1,12 +1,18 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `2ef6f5e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `5b5fc4d`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
 This guide is for members: the people who use a board. It covers
-`thea-term`, the program you connect with, as of milestone M10.
+`thea-term`, the program you connect with, as of milestone M11.
 Board screens differ from board to board. This guide describes the
 **starter board** every new board begins with, so your board's menus may
 look different.
+
+**Buttons show icons.** The terminal's own windows (Files, Mail, Forums, the editor and the rest) have buttons are small squares with an icon and no
+words. Rest the pointer on one to see its name and what it does: the
+names in **bold** in this guide are those names. Screen readers say them
+too. Boxes that ask before something hard to undo keep their words, with
+an icon beside each.
 
 ## 1. Getting the terminal
 
