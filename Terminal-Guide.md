@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `c228df1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `6ac3dee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -138,7 +138,9 @@ the admin to turn it off for you: you can't turn it off yourself.
 - The bar along the bottom: **Back** (Backspace), **F2 Main menu**,
   **F3 Mail**, **F4 Who's online**, **F5 Chat with admin** and **F10 Sign out**.
 - The menu bar at the top:
-  - **Terminal → Disconnect** hangs up.
+  - **Terminal → Disconnect** hangs up. **Terminal → Play sounds**
+    turns the boards' sounds on or off (on at first); the terminal
+    remembers it, and you can set it before you connect.
   - **Go → Back, Forward, Home** (Alt+Left, Alt+Right, Alt+Home) move
     between screens like a web browser.
   - **Window** lists the windows you have open ("No windows open" when
@@ -579,6 +581,7 @@ names):
 
 - your board list (`boards.ron`) and window sizes;
 - your spelling choice (`spelling.ron`) and own words (`my-words.txt`);
+- whether sounds play (`sounds.ron`);
 - your download queue for each board (`transfers/`) and gallery choices
   (`galleries/`); mail attachments are never kept in the queue, since they
   carry their keys;
@@ -592,6 +595,6 @@ and as `127.0.0.1`, or after it moves to a new host name, finds the same
 keys. A new entry or a changed address learns the board key again on its
 first visit (section 2), so check it then as for any new board.
 
-Pictures and screens the boards send are cached in `~/.cache/theabbs`
+Pictures, sounds and screens the boards send are cached in `~/.cache/theabbs`
 (or `cache/` inside the `THEA_TERM_HOME` folder). That cache can be
 deleted at any time.

@@ -1,4 +1,4 @@
-*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `c228df1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `6ac3dee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS terminal, `thea-term` (draft)
 
@@ -43,7 +43,7 @@ The program opens on a **board list**, like a dialing directory: name, address (
 - **GTK4** (the `gtk4` crate) for the program's own interface: board list, menus, slot windows, forms, the status bar (**D-65**, replacing egui from **D-24**), like the admin's other programs. The screen itself is still drawn by `thea-render` into a GTK drawing area (`thea-canvas`).
 - **GStreamer** plays videos in the Files viewer (an app sink hands RGBA frames to the window).
 - **Tokio** with `tokio-rustls` for the connection, on a background thread.
-- **rodio** for sounds (Ogg Vorbis, WAV, MP3, FLAC).
+- **GStreamer** also plays screens' sounds (Ogg Vorbis, WAV, MP3, FLAC) from memory (#121).
 - The screen renderer is a separate crate, so the user interface could move to another toolkit later without touching screen drawing.
 
 Alternatives considered (D-24): iced (cleaner architecture, more work for custom drawing and floating windows); Slint (polished, declarative, less suited to free-form MDI windows); fully custom on winit + wgpu (total control of the look, by far the most work).

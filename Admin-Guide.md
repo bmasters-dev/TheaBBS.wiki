@@ -1,4 +1,4 @@
-*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `c228df1`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/admin.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/admin.md) in the repository (commit `6ac3dee`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Running a TheaBBS board: the admin guide
 
@@ -1276,8 +1276,10 @@ draft the board published at its set time.
   inside the screen, and land on the grid. Each is looked at first: a
   file that isn't really a picture or a sound is refused. (A screen's
   own fonts aren't drawn yet, so fonts are refused too; choose one of
-  the faces under **Typeface**. Sounds travel with the screen, but
-  the terminal doesn't play them yet.)
+  the faces under **Typeface**.) A sound put on the screen plays
+  while the screen is shown; tick **Over and over** for music that
+  loops. A button step **Play a sound** plays one once. Members who
+  turned sounds off hear neither.
 
 ### Arranging and changing
 
