@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m4.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m4.md) in the repository (commit `d745307`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m4.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m4.md) in the repository (commit `2ef6f5e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M4 work plan: talk
 

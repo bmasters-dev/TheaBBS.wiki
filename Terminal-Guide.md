@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `d745307`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `2ef6f5e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -114,8 +114,8 @@ close, and you sign in again.
   lets you leave the admin a message.
 - Some boards let you **visit as a guest**, without an account: choose
   **Visit as a guest**, with the username and password left empty. Guests
-  can read but not write. Their **F5 Chat with admin** leaves the admin a
-  message.
+  can read but not write: **Mail** and **Chat** are gray for them ("for
+  members"). Their **F5 Chat with admin** leaves the admin a message.
 - If the admin has reset your password, the board asks you to choose a
   new one when you sign in.
 
