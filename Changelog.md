@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `bfc540c`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `b38862e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -105,6 +105,9 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Changed
 
+- **Local-only ends outside connections** (#27): switching the board to `access local` ends the
+  connections from outside its own network at once, telling each member why; before, they stayed
+  until they left.
 - A board notices a screen replaced by an older file of the same name and size (as when a
   version is put back), not only newer files.
 - The launcher (`TheaBBS.sh`) runs the board in a window of its own that shows its log.
