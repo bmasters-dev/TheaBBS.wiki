@@ -1,4 +1,4 @@
-*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `d20b8ae`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/data-model.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/data-model.md) in the repository (commit `dd41291`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS data model (draft)
 
@@ -110,6 +110,7 @@ Templates are used for new members (per listener or board setting), for guests, 
 - `upload_credits(file_id, downloader_id, at, bytes)` (0017): credit an uploader earned when another member downloaded their file, once per member and file, up to `[files] credit_cap`; the credit itself is a negative row in `file_downloads` (D-61).
 - `files_fts`: full-text search over each file's name, title and description (FTS5, rowid = file id), kept by the store.
 - `file_downloads(file_id, user_id, at, bytes)` for statistics and "what did I download". With `media_charges` (views and streams), it is what the admin's statistics read (D-60; migration 0016 indexes both by time and by file).
+- `file_ratings(file_id, user_id, stars, at)` (migration 0034, D-105): one rating of 1 to 5 stars per member and file, gone with either. A file's rating is Σ stars² ÷ Σ stars over its rows.
 - `media_charges(user_id, file_id, at, kind, amount)`: what the viewer used, `kind` `view` (pictures, amount 1), `stream` (video bytes) or `music` (music bytes), counted against `view_files`, `stream_bytes` and `music_bytes` (D-57, D-103). `files.music` (migration 0033) marks a song: `media` stays NULL for it, so older code reading the table sees a plain file.
 - `library_seen(user_id, library_id, seen_until)`: for "new files since your last visit".
 - `transfer_progress(user_id, file_id, confirmed)`: the furthest a download was confirmed, so a resumed one is never charged twice ([`protocol.md`](Protocol) §8).

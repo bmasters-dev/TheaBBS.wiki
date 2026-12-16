@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `d20b8ae`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `dd41291`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -10,6 +10,10 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Added
 
+- **Star ratings** (#124, D-105): members give pictures, videos and songs 1 to 5 stars from the
+  details, the viewer or the music bar; files show their rating and how many rated them, with a
+  **Rating** column to sort by. Ratings are weighted by their stars, so a few 1-star ratings can't
+  sink a file most members like. `thea-admin file ratings` and `file clear-ratings`.
 - **Music** (#123, D-103): songs in the libraries play in a music bar along the bottom of the
   Files window, with **Play all**, **Add to queue**, a queue, the song's cover (from its tags,
   as its thumbnail) and its title and artist. Music counts against its own allowance,
