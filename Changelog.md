@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `7ac8187`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `040307f`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -49,6 +49,10 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ### Fixed
 
+- **Add-on windows no longer drop quick clicks and keys** (#150): a click or key made just
+  before the window's next screen arrived (games redraw every second) was lost, and counted
+  against the visit as a message that made no sense; enough of them ended it. Input on the
+  window's last few screens now counts, and older input is let go quietly.
 - **"database is locked" now and then** (#147): every database transaction takes the write
   lock as it starts, so one that read first and wrote later waits for another writer instead
   of failing.
