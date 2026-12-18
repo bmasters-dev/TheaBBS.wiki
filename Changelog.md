@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `040307f`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `3eb54a6`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -34,6 +34,13 @@ The newest is first. While a version is being made, its notes collect under **Un
   clues after each try, scores and streaks, played with buttons or the keyboard; and
   **Greeter** (`greeter`), which has no window and welcomes new members with a letter,
   credits and a flag, and members back after a long time away.
+
+- **Pictures dragged from a web browser into the screen builder**: drop a picture from
+  Firefox, Brave, Chrome and the like onto the canvas, and the builder fetches it, checks
+  it is a picture, adds it to the screen's files named after its address, and puts it where
+  it fell, as a file from the file manager. A picture that is also a link comes in as the
+  picture, not the page it links to; `data:` pictures and pictures other programs hand over
+  as themselves work too.
 
 ### Changed
 
