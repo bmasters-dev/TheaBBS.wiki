@@ -1,4 +1,4 @@
-*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `a0a8a6e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/screen-format.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/screen-format.md) in the repository (commit `426f6ab`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS screen format, version 1 (draft)
 
@@ -340,7 +340,7 @@ Actions appear in buttons, menu items, timers and `If` blocks inside them.
 |---|---|
 | `Goto(screen)` | Show another screen; pushes history |
 | `Back`, `Forward`, `Home` | Move through the session's screen history |
-| `Bookmark`, `Bookmarks` | Save the current screen, open the list |
+| `Bookmark`, `Bookmarks` | Bookmark the screen on display; show the member's bookmarks sidebar (members only; D-118) |
 | `Jump` | Ask for a keyword and go to its screen (keywords in the screen index) |
 | `Message(text)` | A message box with OK |
 | `Confirm(text: "Sure?", yes: [...], no: [...])` (`no` may be left out) | Yes/no question, then actions |

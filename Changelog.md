@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `a0a8a6e`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `426f6ab`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -35,6 +35,17 @@ The newest is first. While a version is being made, its notes collect under **Un
   **Greeter** (`greeter`), which has no window and welcomes new members with a letter,
   credits and a flag, and members back after a long time away.
 
+- **Bookmarks** (D-118, protocol 1.4): members keep bookmarks on each board, in a sidebar on
+  the left of the terminal's main window, in categories they make, accordion style. A screen
+  (Ctrl+D), a forum, a topic, one forum message, a file library, a file, a document or a
+  chat room can be bookmarked, and opens where it was. Bookmarks are dragged between
+  categories and into order, renamed and removed; the board keeps them under the account,
+  so they follow the member to any computer and each board has its own. Ctrl+B shows or
+  hides the sidebar, and **Terminal → Bookmarks sidebar** puts it beside the screen, over
+  it, or hidden until the pointer reaches the window's left edge. The admin sets the
+  starter bookmarks new members begin with, in `thea-conf` (Members, **Starter
+  bookmarks…**) or with `thea-admin bookmarks starter`. Screens' `Bookmark` and `Bookmarks`
+  actions now work.
 - **Animated pictures play** (GIF, PNG and WebP): on screens, in add-on windows, as
   backgrounds and on picture buttons, over and over, as web browsers play them. Each
   picture's new **Animation** setting in the screen builder (`animate: Hover` in the screen
