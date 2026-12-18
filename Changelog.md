@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `426f6ab`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `5942517`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -7,6 +7,21 @@ What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaB
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
 
 ## [Unreleased]
+
+### Changed
+
+- **The pretend board holds an add-on to its `addon.toml`**: in `cargo test`, a call that
+  needs a capability the add-on doesn't ask for fails the test and names the capability to
+  add, as a board would refuse the add-on, and only the flags it lists may be set. Before,
+  only `thea-admin addon check` found that.
+- **Kinder words from `addon check` and `addon install`**: "This add-on uses users.credits,
+  which its addon.toml does not ask for", not "This add-on: it uses …". A new project's
+  window says "Clicked once." rather than "Clicked 1 times."
+- **`screen check` reports a button or field that is off the screen**: one wholly outside
+  the screen's canvas, which nobody can see or click, was passed as fine.
+- **"+1 credit from …"**: an add-on's credit notice said "+1 credits".
+
+## [0.12.0] - 2026-12-18
 
 ### Added
 
@@ -34,7 +49,6 @@ The newest is first. While a version is being made, its notes collect under **Un
   clues after each try, scores and streaks, played with buttons or the keyboard; and
   **Greeter** (`greeter`), which has no window and welcomes new members with a letter,
   credits and a flag, and members back after a long time away.
-
 - **Bookmarks** (D-118, protocol 1.4): members keep bookmarks on each board, in a sidebar on
   the left of the terminal's main window, in categories they make, accordion style. A screen
   (Ctrl+D), a forum, a topic, one forum message, a file library, a file, a document or a
