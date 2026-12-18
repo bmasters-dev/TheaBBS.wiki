@@ -1,4 +1,4 @@
-*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `8dc04bc`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/DECISIONS.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/DECISIONS.md) in the repository (commit `8641791`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS decisions
 
@@ -1119,3 +1119,16 @@ find the board. Following the README on the clean test VM found why:
 - The README says there are two packages, stresses signing out and in after the setup, and
   says how to open the demo in the admin app.
 Released at once as 0.11.1, a fix to 0.11.0 (D-77).
+
+### D-112 Each program has its own icon (decided 2026-12-17)
+
+The admin found every TheaBBS program showing the same icon in the menu, on the desktop and in
+the panel, so it was hard to pick the right window.
+- Thea stays on every icon, but each program gets its **own background color** and a small
+  **badge** in the bottom-right corner: the terminal keeps the plain midnight Thea
+  (`theabbs`); the admin app is teal with a gear (`theabbs-conf`), the screen builder purple
+  with a pencil (`theabbs-build`), the board red with a power sign (`theabbs-board`), the
+  screen viewer olive with an eye (`theabbs-view`). The color tells them apart at panel size;
+  the badge says which is which up close.
+- `scripts/make-icons.py` draws them all; the menu entries and each program's window name
+  their own. The board runs in the system's terminal, so its panel button is the terminal's.
