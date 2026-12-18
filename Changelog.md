@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `e46f471`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `fe0249c`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -8,11 +8,27 @@ The newest is first. While a version is being made, its notes collect under **Un
 
 ## [Unreleased]
 
+### Added
+
+- **Pictures and sounds in add-on windows** (M12, add-on interface 1.1, #149): an add-on's
+  package may carry `img/` and `sound/` folders. Its windows show its own pictures (`Image`
+  items, image backgrounds, `ImageButton` cards, button icons), and `ui.play-sound` plays one
+  of its sounds for a member. The terminal fetches and caches them by hash, like a screen's.
+  Add-ons built against interface 1.0 load and run unchanged.
+
 ### Changed
 
 - **A perpetual alpha, as is** (D-117): TheaBBS stays at `0.x` with no 1.0, and is offered
   without support; the README, CONTRIBUTING.md and SECURITY.md say so, and that forks are
   welcome. The planned plumbing for others' payment, age and legal add-ons is dropped.
+
+### Fixed
+
+- **"database is locked" now and then** (#147): every database transaction takes the write
+  lock as it starts, so one that read first and wrote later waits for another writer instead
+  of failing.
+- **An add-on that keeps running away no longer costs memory each restart** (#146, S26): its
+  compiled code is kept and reused instead of compiled again.
 
 ## [0.11.1] - 2026-12-17
 
