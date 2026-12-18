@@ -1,4 +1,4 @@
-*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `0e62779`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/plan-m9.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/plan-m9.md) in the repository (commit `2970a73`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS M9 work plan: easy to install, easy to keep up to date
 

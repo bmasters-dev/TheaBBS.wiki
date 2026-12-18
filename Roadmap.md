@@ -1,4 +1,4 @@
-*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `0e62779`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/roadmap.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/roadmap.md) in the repository (commit `2970a73`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS roadmap (draft)
 
@@ -25,6 +25,8 @@ TheaBBS is for **small hobby boards** run on the admin's own computer, not for c
 From the end of M4, each milestone ends with its two guides (terminal and admin) brought up to date and a test session by the most capable model working from them (**D-46**).
 
 ### M9: questions to settle before it starts
+
+*Since 2026-12-17 (D-114, D-115) TheaBBS installs from the GitHub release page and updates from its programs' **Check for updates**; the signed package source, `install.sh` and updates through the system's updater below were dropped.*
 
 *All answered by 2026-12-15 (D-87, D-90); the plan is [`plan-m9.md`](Plan-M9).* Asked for on 2026-12-14; to discuss, one at a time, when M9 begins:
 

@@ -1,4 +1,4 @@
-*This page is published from [`docs/tests/m6-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m6-guide-test.md) in the repository (commit `0e62779`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/tests/m6-guide-test.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/tests/m6-guide-test.md) in the repository (commit `2970a73`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # End-of-M6 test session (D-46)
 
