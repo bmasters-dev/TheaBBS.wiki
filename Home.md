@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `c160d00`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `0e62779`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -94,8 +94,11 @@ side, open **TheaBBS Configuration**, choose **Open board…** (Ctrl+O) and pick
 `cloud-nine` folder in your home folder; it remembers it from then on. (The demo doesn't need
 `theabbs-setup`: that makes a board of your own, in `/var/lib/theabbs`.)
 
-**To update**, download the newer `.deb` files from the releases page and install them the
-same way. (Updates through your system's own updater come in a later release.)
+**To update**, choose **Check for updates…**: in the terminal's **Help** menu, or the main
+menu (☰) of TheaBBS Configuration or the screen builder. It shows what's new, and **Update**
+downloads, checks and installs the new version (your computer asks for your password); then
+close the program and open it again. Or download the newer `.deb` files from the releases page
+and install them the same way as before. (0.11.0 has no such menu: update it by hand once.)
 
 ## Build
 

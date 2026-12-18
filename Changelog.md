@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `c160d00`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `0e62779`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -9,7 +9,8 @@ The newest is first. While a version is being made, its notes collect under **Un
 ## [0.11.1] - 2026-12-17
 
 Fixes to 0.11.0 (D-111), found by following the install steps on a fresh Debian 13, each
-program's own icon (D-112) and video boxes on screens (D-113).
+program's own icon (D-112), video boxes on screens (D-113) and checking for updates from the
+apps (D-114).
 
 ### Added
 
@@ -19,6 +20,13 @@ program's own icon (D-112) and video boxes on screens (D-113).
   the member's streaming allowance. A bar along the bottom plays, pauses, seeks and mutes;
   `autoplay`, `repeat`, `muted` and `no_controls` change how it starts. The screen builder's
   toolbox has a **Video** tool. Older terminals are sent the poster as a picture.
+
+- **Check for updates** (D-114): the terminal's new **Help** menu, and the main menu (☰) of
+  TheaBBS Configuration and the screen builder, ask GitHub for a newer TheaBBS when chosen and
+  show what's new. **Update** downloads its packages, checks them against GitHub's checksums,
+  installs them with the system's installer (asking for the password), and offers **Reopen
+  now**. Never in the background; off on a walled-garden board. What's new in TheaBBS
+  Configuration moved into the same menu.
 
 ### Fixed
 
@@ -32,6 +40,8 @@ program's own icon (D-112) and video boxes on screens (D-113).
 - **Each program has its own icon** (D-112): Thea on the program's own color with a badge (a
   gear for the admin app, a pencil for the screen builder, a power sign for the board, an eye
   for the viewer), so the menu and the panel tell them apart. The terminal keeps the plain one.
+- **Seeking in a video lands where you click.** It snapped to the nearest key frame, which in
+  a short clip can be ten seconds away.
 - **The README's install steps** say there are two packages, that signing out and in after the
   setup matters, and how to open the demo in the admin app.
 
