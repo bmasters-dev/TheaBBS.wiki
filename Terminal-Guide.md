@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `3eb54a6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `a0a8a6e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -162,6 +162,10 @@ the admin to turn it off for you: you can't turn it off yourself.
 - On other screens a button's underlined letter is its key. Where a
   screen has boxes to type in (sign-in, Settings), it is **Alt** and the
   letter, so typing that misses a box presses nothing.
+- Animated pictures on a board's screens play; some play only while the
+  pointer is over them (the admin says which). If your desktop has
+  animations turned off (in GNOME, Accessibility → Reduce Animation),
+  they stay still.
 - The bar along the bottom: **Back** (Backspace), **F2 Main menu**,
   **F3 Mail**, **F4 Who's online**, **F5 Chat with admin** and **F10 Sign out**.
 - The menu bar at the top:

@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `3eb54a6`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `a0a8a6e`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -35,6 +35,14 @@ The newest is first. While a version is being made, its notes collect under **Un
   **Greeter** (`greeter`), which has no window and welcomes new members with a letter,
   credits and a flag, and members back after a long time away.
 
+- **Animated pictures play** (GIF, PNG and WebP): on screens, in add-on windows, as
+  backgrounds and on picture buttons, over and over, as web browsers play them. Each
+  picture's new **Animation** setting in the screen builder (`animate: Hover` in the screen
+  file) can make it play only while the pointer is over it. A desktop with animations
+  turned off keeps them still. They are decoded a frame at a time, so a long animation
+  costs one frame of memory, and still pictures are now scaled once and kept, so a screen
+  that is drawn again for each frame stays light. Before this, only the first frame
+  showed, though the screen format said GIFs were animated.
 - **Pictures dragged from a web browser into the screen builder**: drop a picture from
   Firefox, Brave, Chrome and the like onto the canvas, and the builder fetches it, checks
   it is a picture, adds it to the screen's files named after its address, and puts it where
