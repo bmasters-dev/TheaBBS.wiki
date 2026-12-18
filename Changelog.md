@@ -1,4 +1,4 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `5942517`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `32199a0`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
@@ -7,6 +7,14 @@ What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaB
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
 
 ## [Unreleased]
+
+### Added
+
+- **Add-on boxes** (D-119, protocol 1.5): `AddOn(rect, name, args)` on a screen runs an
+  add-on's window live in a box there, so a game is played right on the screen. It opens
+  when the member comes to the screen and closes when they leave; a button on it takes it
+  out into a window of its own that stays open. The screen builder has an **Add-on box**
+  tool. Add-ons need no change.
 
 ### Changed
 
@@ -20,6 +28,8 @@ The newest is first. While a version is being made, its notes collect under **Un
 - **`screen check` reports a button or field that is off the screen**: one wholly outside
   the screen's canvas, which nobody can see or click, was passed as fine.
 - **"+1 credit from …"**: an add-on's credit notice said "+1 credits".
+- **The Cloud Nine demo has all the sample games**: its Games corner now has Five Tricks and
+  Daily Code beside Trivia and the poll, and Greeter welcomes anyone who joins.
 
 ## [0.12.0] - 2026-12-18
 

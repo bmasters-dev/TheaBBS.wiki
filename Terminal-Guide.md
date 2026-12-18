@@ -1,4 +1,4 @@
-*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `5942517`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`guides/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/guides/terminal.md) in the repository (commit `32199a0`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Calling a TheaBBS board: the terminal guide
 
@@ -213,6 +213,13 @@ the admin to turn it off for you: you can't turn it off yourself.
   from an add-on start with its name ("Trivia: Bob won …"), and when one
   gives or takes credits you get a notice with the reason. Add-on windows need this
   version of the terminal or later; an older one is told to update.
+  Some screens run an add-on right on the screen, in a box. It closes
+  when you leave that screen; to keep playing while you go elsewhere,
+  press the small window button in its top right corner, and it moves
+  into a window of its own. It goes back into its box the next time
+  you come to that screen. Add-on windows are separate windows on your
+  desktop, so you can move a game aside, or onto another monitor, and
+  keep using the terminal; **Window** lists the open ones.
 
 **Bookmarks.** Members (not guests) keep bookmarks on each board, in a
 sidebar on the left of the main window. They are kept by the board, under
