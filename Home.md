@@ -1,4 +1,4 @@
-*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `e538119`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`README.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/README.md) in the repository (commit `8dc04bc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 <p align="center"><img src="theabbs.svg" width="128" alt="Thea, the TheaBBS mascot: a pixel-art goddess with a crown of light"></p>
 
@@ -58,6 +58,9 @@ TheaBBS 0.11 runs on **Debian 13** (64-bit PCs, amd64; Raspberry Pi comes later)
 is on the [latest release](https://github.com/bmasters-dev/TheaBBS/releases/latest) page,
 under **Assets**. Download the files there, then open a terminal in your Downloads folder.
 
+There are two packages: **`theabbs-terminal`** is for visiting boards, and **`theabbs`** is for
+running one (the board, its admin tools and the setup). A board needs both.
+
 **To visit boards**, install the terminal:
 
     sudo apt install ./theabbs-terminal_0.11.0_amd64.deb
@@ -69,8 +72,10 @@ Then open **TheaBBS Terminal** from your menu, or type `thea-term`.
     sudo apt install ./theabbs-terminal_0.11.0_amd64.deb ./theabbs_0.11.0_amd64.deb
     sudo theabbs-setup
 
-The setup asks for the board's name, your username and password. Sign out and in again
-after it, then open **TheaBBS Board** from your menu: the board runs while its window is open.
+The setup asks for the board's name, your username and password. **Sign out and in again
+after it**: until you do, your account can't open the board. Then open **TheaBBS Board** from
+your menu (the board runs while its window is open) and **TheaBBS Configuration** to look
+after it.
 The [admin guide](Admin-Guide), section 1, has the details.
 
 **To try the Cloud Nine demo** (the board in the screenshots), install both packages as
@@ -84,7 +89,10 @@ Leave that running, and in another terminal call it:
     thea-term localhost:28930
 
 Sign in as `Skywatcher` (the admin) or `Visitor` (a member), both with the password
-`cloud nine demo`. Ctrl+C in the first terminal stops the board.
+`cloud nine demo`. Ctrl+C in the first terminal stops the board. To look at the demo's admin
+side, open **TheaBBS Configuration**, choose **Open board…** (Ctrl+O) and pick the
+`cloud-nine` folder in your home folder; it remembers it from then on. (The demo doesn't need
+`theabbs-setup`: that makes a board of your own, in `/var/lib/theabbs`.)
 
 **To update**, download the newer `.deb` files from the releases page and install them the
 same way. (Updates through your system's own updater come in a later release.)

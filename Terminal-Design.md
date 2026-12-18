@@ -1,4 +1,4 @@
-*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `e538119`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`docs/terminal.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/docs/terminal.md) in the repository (commit `8dc04bc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # TheaBBS terminal, `thea-term` (draft)
 

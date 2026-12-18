@@ -1,10 +1,26 @@
-*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `e538119`). Edit the file there: an edit made here is copied back before the next publish.*
+*This page is published from [`CHANGELOG.md`](https://github.com/bmasters-dev/TheaBBS/blob/main/CHANGELOG.md) in the repository (commit `8dc04bc`). Edit the file there: an edit made here is copied back before the next publish.*
 
 # Changelog
 
 What changed in each TheaBBS release. Versions are `0.MILESTONE.FIX` while TheaBBS is alpha
 (decision D-77): 0.6.0 is the end of milestone M6, 0.6.1 a fix to it, 0.7.0 the end of M7.
 The newest is first. While a version is being made, its notes collect under **Unreleased**.
+
+## [0.11.1] - 2026-12-17
+
+A fix to 0.11.0 (D-111), found by following the install steps on a fresh Debian 13.
+
+### Fixed
+
+- **`thea-admin` opens the packaged board** without `--config`: it found the board through
+  `/etc/theabbs/thea-server.toml` but looked for the database beside that link, and failed with
+  "Permission denied".
+- **TheaBBS Configuration says what's missing** when no board opens: run `sudo theabbs-setup`,
+  sign out and in again after it, or join the `theabbs` group; or open a board folder such as
+  the Cloud Nine demo's. It used to give the source folder's commands. `thea-admin` says how to
+  join the group when the board keeps it out.
+- **The README's install steps** say there are two packages, that signing out and in after the
+  setup matters, and how to open the demo in the admin app.
 
 ## [0.11.0] - 2026-12-16
 
